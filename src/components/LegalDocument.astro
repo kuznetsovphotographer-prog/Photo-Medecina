@@ -1,0 +1,46 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Icon from './Icon.astro';
+import documents from '../data/legal-documents.json';
+import '../styles/legal.css';
+interface Props { kind: 'privacy' | 'consent' }
+const { kind } = Astro.props;
+const document = documents[kind];
+const privacy = kind === 'privacy';
+const shortTitle = privacy ? 'Политика обработки данных' : 'Согласие на обработку';
+---
+<BaseLayout title={`${shortTitle} — Александр Кузнецов`} description={document.title} noindex>
+  <section class="legal-page container" aria-labelledby="legal-title">
+    <nav class="legal-breadcrumbs" aria-label="Хлебные крошки"><a href="/">Главная</a><span aria-hidden="true">/</span><span>{shortTitle}</span></nav>
+    <header class="legal-heading"><p class="section-label">Персональные данные</p><h1 id="legal-title">{document.title}</h1><p class="legal-summary">{privacy ? 'Как обрабатываются данные из заявки на съёмку и как связаться по вопросам их защиты.' : 'Условия, с которыми вы соглашаетесь при отправке заявки на фотосъёмку.'}</p><p class="legal-edition">Редакция от {document.date}<span>Версия {document.version}</span></p></header>
+    <div class="legal-layout">
+      <aside class="legal-sidebar" aria-label="Документы и содержание">
+        <nav class="legal-documents" aria-label="Документы"><a href="/privacy/" aria-current={privacy ? 'page' : undefined}>Политика обработки данных</a><a href="/consent/" aria-current={!privacy ? 'page' : undefined}>Согласие на обработку</a></nav>
+        <details class="legal-toc"><summary>Содержание <Icon name="plus" size={18}/></summary><nav aria-label="Содержание документа">{document.sections.map(section => <a href={`#${section.id}`}>{section.title}</a>)}</nav></details>
+        <p class="legal-question">Вопросы о ваших данных<a href="mailto:thealexmay@yandex.ru">thealexmay@yandex.ru</a></p>
+      </aside>
+      <article class="legal-body" aria-label={document.title}>
+        {document.intro.map(block => <p set:html={block.html}/>)}
+        {document.sections.map(section => (
+          <section id={section.id} class="legal-section" aria-labelledby={`${section.id}-title`}>
+            {privacy && section.id === 'section-11' ? (
+              <div class="legal-storage-heading">
+                <h2 id={`${section.id}-title`}>{section.title}</h2>
+                <a href="/" class="button button-outline legal-home-link" data-tooltip-disabled>
+                  <Icon name="arrow" size={18} title="На главную" />
+                  На главную
+                </a>
+              </div>
+            ) : <h2 id={`${section.id}-title`}>{section.title}</h2>}
+            {section.blocks.map(block => block.tag === 'ul' ? <ul set:html={block.html}/> : <p set:html={block.html}/>)}
+          </section>
+        ))}
+        <nav class="legal-bottom-nav" aria-label="Продолжить чтение"><a class="text-link" href={privacy ? '/consent/' : '/privacy/'}>{privacy ? 'Согласие на обработку' : 'Политика обработки данных'}<Icon name="diagonal" size={20}/></a><a href="/" class="text-link">Вернуться на сайт<Icon name="arrow" size={20}/></a></nav>
+      </article>
+    </div>
+  </section>
+</BaseLayout>
+<script>
+  import { initFaq } from '../scripts/faq';
+  initFaq();
+</script>

@@ -1,0 +1,33 @@
+---
+import AnimatedGlyph from './AnimatedGlyph.astro';
+import Icon from './Icon.astro';
+import '../styles/faq.css';
+import '../styles/preparation.css';
+interface Props { items: { title: string; text: string }[]; }
+const { items } = Astro.props;
+const glyphs = ['planning', 'focus', 'camera', 'document'];
+---
+<section class="preparation-section faq-section" aria-labelledby="preparation-heading">
+  <header class="faq-heading">
+    <span class="section-label">Перед встречей</span>
+    <h2 id="preparation-heading">Подготовим съёмку вместе.</h2>
+  </header>
+  <div class="faq-list preparation-list">
+    {items.map((item, index) => <details class="faq-item glyph-trigger" data-faq-item data-preparation-item>
+      <summary id={`preparation-question-${index + 1}`} aria-controls={`preparation-answer-${index + 1}`}>
+        <span class="preparation-topic">
+          <AnimatedGlyph name={glyphs[index % glyphs.length]} size={21} />
+          <span class="preparation-topic-text"><span class="preparation-number">0{index + 1}</span><span class="preparation-title">{item.title}</span></span>
+        </span>
+        <Icon name="plus" size={22} />
+      </summary>
+      <div class="faq-answer" id={`preparation-answer-${index + 1}`} aria-labelledby={`preparation-question-${index + 1}`}>
+        <div class="faq-answer-inner"><p>{item.text}</p></div>
+      </div>
+    </details>)}
+  </div>
+</section>
+<script>
+  import { initFaq } from '../scripts/faq';
+  initFaq();
+</script>

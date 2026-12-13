@@ -1,0 +1,39 @@
+---
+import { packages } from '../data/content';
+import Icon from './Icon.astro';
+import ExposureField from './ExposureField';
+import SectionPulse from './SectionPulse.astro';
+import '../styles/pricing.css';
+import { packageDetails } from '../data/package-details';
+const { compact = false } = Astro.props;
+---
+<section id="stoimost" class:list={['pricing-section section-space light-graphics-section section-with-pulse', { 'pricing-compact': compact }]}>
+  <SectionPulse phase={.22} />
+  <ExposureField tone="light" client:visible />
+  <div class="container">
+    <div class="section-intro"><div><span class="section-label">Стоимость и состав</span><h2>Понятный объём.<br />Открытая стоимость.</h2></div><p>Начнём с вашей задачи: какие фотографии нужны, сколько врачей участвует и где снимаем. Заранее согласуем объём и все дополнительные расходы.</p></div>
+    <div class="price-grid">{packages.map((pack) => <article class:list={['price-card', { 'price-featured': pack.id === 'base' }]} data-package-card={pack.id}>
+      <div class="price-card-top"><h3>{pack.name}</h3><span><Icon name="clock" size={17}/>{pack.hours} {pack.hours === 1 ? 'час' : 'часа'}</span></div>
+      <p class="price-value">{new Intl.NumberFormat('ru-RU').format(pack.price)}<span> ₽</span></p>
+      <p class="price-description">{pack.description}</p>
+      <dl class="price-deliverables"><div><dt>Базовая обработка</dt><dd>до <strong>{pack.photos}</strong> фото</dd></div><div><dt>Ретушь</dt><dd>до <strong>{pack.retouch}</strong> фото</dd></div></dl>
+      <details class="price-disclosure" data-price-details>
+        <summary id={`package-${pack.id}-summary`} aria-controls={`package-${pack.id}-details`} aria-label={`Что входит в пакет «${pack.name}»`}><span class="price-disclosure-open">Что входит в пакет</span><span class="price-disclosure-close">Свернуть подробности</span><Icon name="plus" size={20}/></summary>
+        <div class="faq-answer price-expanded" id={`package-${pack.id}-details`} aria-labelledby={`package-${pack.id}-summary`}><div class="faq-answer-inner price-expanded-content"><ul>{packageDetails(pack).map(item => <li><Icon name={item.icon} size={21}/><div><h4>{item.title}</h4><p>{item.text}</p></div></li>)}</ul><p class="price-extra-note">Доплаты и сроки — в условиях под пакетами.</p></div></div>
+      </details>
+      <a href="#zayavka" data-lead data-package={pack.id} data-tooltip-disabled class="button button-outline">Выбрать пакет <Icon name="diagonal" size={19} /></a>
+    </article>)}</div>
+    <div class="price-included"><p>В каждом пакете</p><span><Icon name="light" size={22}/>Профессиональный свет и оборудование</span><span><Icon name="focus" size={22}/>Подготовка и помощь в кадре</span></div>
+    <div class="price-details"><div><h3><Icon name="clock" size={22}/>Сроки</h3><p>Цветокоррекция — в течение недели после съёмки. Ретушь — в течение 7 дней после вашего отбора. Фотографии передаю через приватную галерею в полном и веб-разрешении.</p></div><div><h3><Icon name="plus" size={22}/>Дополнительно</h3><p>Аренда студии в Москве — в среднем 3 500 ₽/час, но может стоить дешевле или дороже. Оплачивается отдельно, точную стоимость согласуем до бронирования. Дополнительный час съёмки — от 10 000 ₽. Ретушь — от 500 ₽/кадр. Срочная обработка — от 5 000 ₽. Визажист и стилист — по согласованной смете.</p></div><div><h3><Icon name="document" size={22}/>Документы и оплата</h3><p>Работаю как самозанятый. Возможен договор, предоставляю счёт и чек. При оплате от юридического лица — +6% к стоимости. Дату бронируем после согласования и задатка.</p></div></div>
+  </div>
+</section>
+<script>
+  import { initFaq } from '../scripts/faq';
+  initFaq();
+  document.querySelectorAll<HTMLElement>('[data-package-card]').forEach(card => {
+    card.addEventListener('click', event => {
+      if (event.defaultPrevented || !(event.target instanceof Element) || event.target.closest('a,button,input,select,textarea,summary,details') || window.getSelection()?.toString()) return;
+      card.querySelector<HTMLElement>('.price-disclosure summary')?.click();
+    });
+  });
+</script>

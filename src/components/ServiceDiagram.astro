@@ -1,0 +1,11 @@
+---
+const { service } = Astro.props;
+---
+<svg class="service-diagram" viewBox="0 0 160 120" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  {service === 'portrety-vrachey' && <><path d="M24 36V20h24m64 0h24v16m0 48v16h-24m-64 0H24V84" /><ellipse cx="80" cy="48" rx="17" ry="22" /><path d="M45 100V88c0-15 16-21 35-21s35 6 35 21v12M70 74l10 10 10-10" /><path class="diagram-blue" d="M12 60h12m112 0h12M80 8v12m0 80v12" /></>}
+  {service === 'komandnaya-semka' && <><circle cx="80" cy="35" r="15" /><circle cx="34" cy="44" r="12" /><circle cx="126" cy="44" r="12" /><path d="M54 104V81c0-18 52-18 52 0v23M10 104V85c0-18 43-18 43 0m54 0c0-18 43-18 43 0v19" /><path class="diagram-blue" d="M21 15h118M21 10v10m59-10v10m59-10v10M70 101h20" /></>}
+  {service === 'reklamnaya-semka' && <><circle cx="45" cy="29" r="13" /><path d="M23 92V59c0-18 44-18 44 0v16M32 61l26 21h45" /><path d="m82 60 34 19 15 27H77L62 91M92 105v9m-23 0h46" /><circle cx="116" cy="58" r="10" /><path d="M126 20h22v24M125 21l-22 26" /><path class="diagram-blue" d="M13 15h12m-12 0v12M148 94v14h-14" /></>}
+  {service === 'oborudovanie' && <><path d="M45 105h78M57 105V82h44l16 23M88 82V53l-22-16M57 27l19 11-11 20-19-11 11-20Zm19 11 19-11 16 9-18 28-16-9M95 27V12h28v13h-12M123 12l13-7" /><circle cx="87" cy="67" r="8" /><path class="diagram-blue" d="M19 19h15m-15 0v15M137 75v15h-15M18 78h25m-25-6v12" /></>}
+  {service === 'interery' && <><path d="M17 99V20h126v79H17Zm0-43h55m0-36v79m36-79v39h35M37 99V76h35m36 23V77h35" /><path d="M75 59c17 0 30 14 30 30H75M108 60h24v14" stroke-dasharray="3 4" /><path class="diagram-blue" d="M17 10h126m-126-4v8m126-8v8M7 20v79m-4-79h8m-8 79h8" /></>}
+  {service === 'studiynaya-semka' && <><path d="M44 99V19h72v80M44 82h72M32 108h95M16 47l20-7-6-22-20 7 6 22Zm128 0-20-7 6-22 20 7-6 22ZM23 46v58m-10 0h20m104-58v58m-10 0h20" /><circle cx="80" cy="50" r="11" /><path d="M62 82V72c0-13 36-13 36 0v10" /><path class="diagram-blue" d="m35 33 19 8m71-8-19 8M77 9h6m-3-3v6" /></>}
+</svg>

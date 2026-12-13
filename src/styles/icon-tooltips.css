@@ -1,0 +1,35 @@
+.icon-tooltip {
+  display: none;
+  position: fixed;
+  inset: auto;
+  z-index: 2147483647;
+  box-sizing: border-box;
+  width: max-content;
+  max-width: min(320px, calc(100vw - 24px));
+  margin: 0;
+  padding: 9px 13px;
+  border: 1px solid rgba(137, 165, 220, .26);
+  border-radius: 7px;
+  background: #10213af5;
+  color: #f8fbff;
+  box-shadow: 0 5px 20px rgba(15, 31, 55, .12);
+  font: 400 12px/1.5 var(--font-body, sans-serif);
+  text-align: center;
+  text-wrap: balance;
+  overflow-wrap: anywhere;
+  pointer-events: none;
+}
+
+.icon-tooltip:popover-open,
+.icon-tooltip[data-visible] { display: block; }
+
+html:not(.js) .control-tooltip { display: none; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .icon-tooltip[data-visible] { animation: icon-tooltip-reveal 130ms ease-out; }
+  @keyframes icon-tooltip-reveal {
+    from { opacity: 0; transform: translateY(2px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+}
+.has-tooltip[data-tooltip-suppressed]>.control-tooltip{display:none}

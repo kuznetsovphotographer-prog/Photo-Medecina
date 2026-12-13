@@ -1,0 +1,22 @@
+---
+import Icon from './Icon.astro';
+import '../styles/legal-dialog.css';
+---
+<dialog class="legal-dialog" aria-labelledby="legal-dialog-title">
+  <div class="legal-dialog-shell">
+    <header class="legal-dialog-header">
+      <p class="legal-dialog-eyebrow">Персональные данные</p>
+      <button class="legal-dialog-close" type="button" data-legal-close aria-label="Закрыть документ"><Icon name="close" size={22}/></button>
+      <h2 id="legal-dialog-title" tabindex="-1">Политика обработки данных</h2>
+      <nav class="legal-dialog-tabs" aria-label="Выбрать документ">
+        <button type="button" data-legal-kind="privacy" aria-pressed="true">Политика обработки данных</button>
+        <button type="button" data-legal-kind="consent" aria-pressed="false">Согласие на обработку</button>
+      </nav>
+    </header>
+    <article class="legal-dialog-body" tabindex="0" aria-label="Текст документа"></article>
+    <footer class="legal-dialog-footer"><button type="button" data-legal-close>Закрыть документ <Icon name="close" size={18}/></button></footer>
+  </div>
+</dialog>
+<script>
+  import '../scripts/legal-dialog';
+</script>

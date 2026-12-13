@@ -1,0 +1,20 @@
+---
+import { photoById, imageUrl, photoSrcset, photoFraming, photoPreviewStyle, type Photo } from '../lib/photos';
+interface Props {
+  id?: number; photo?: Photo; class?: string; imageClass?: string; sizes?: string;
+  eager?: boolean; gallery?: string; caption?: string; card?: boolean;
+}
+const { id, photo: givenPhoto, class: className = '', imageClass, sizes = '(min-width: 1200px) 46vw, 100vw', eager = false, gallery, caption, card = false } = Astro.props;
+const photo = givenPhoto || photoById(id!);
+const alt = caption || photo.alt;
+const framing = photoFraming(photo);
+const previewStyle = `aspect-ratio:${photo.width}/${photo.height}${photoPreviewStyle(photo)}`;
+---
+{gallery ? (
+  <a href={imageUrl(photo.src)} class:list={['photo-link', className, { 'portrait-photo': photo.height > photo.width, 'portrait-person': photo.height > photo.width && /портрет|сотрудник|команд|врач|пациент/i.test(alt) }]} data-gallery={gallery} data-srcset={photoSrcset(photo, false)} data-thumb={imageUrl(photo.thumbSrc)} data-caption={alt} data-width={photo.width} data-height={photo.height} data-position={framing?.position} data-preview-fit={framing?.fit} aria-label={`Открыть фотографию: ${alt}`}>
+    <img class={imageClass} src={imageUrl(card ? photo.thumbSrc : photo.mobileSrc)} srcset={photoSrcset(photo)} sizes={sizes} width={photo.width} height={photo.height} style={previewStyle} data-photo-id={photo.id} alt={alt} loading={eager ? 'eager' : 'lazy'} decoding="async" fetchpriority={eager ? 'high' : 'auto'} />
+    <span class="photo-zoom" aria-hidden="true">+</span>
+  </a>
+) : (
+  <img class={className} src={imageUrl(card ? photo.thumbSrc : photo.mobileSrc)} srcset={photoSrcset(photo)} sizes={sizes} width={photo.width} height={photo.height} style={previewStyle} data-photo-id={photo.id} alt={alt} loading={eager ? 'eager' : 'lazy'} decoding="async" fetchpriority={eager ? 'high' : 'auto'} />
+)}

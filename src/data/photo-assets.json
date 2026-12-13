@@ -1,0 +1,2270 @@
+[
+  {
+    "id": 1,
+    "projectSlug": "dental-smile",
+    "group": "Inter-er",
+    "originalRelative": "Dental Smile/Inter-er/dental-smile-dental-room-chair-window-001.jpg",
+    "archiveRelative": "Dental Smile/Inter-er/dental-smile-dental-room-chair-window-001.avif",
+    "alt": "Стоматологический кабинет Dental Smile с тёмным креслом у окна и чёрной рабочей тумбой",
+    "excluded": false
+  },
+  {
+    "id": 2,
+    "projectSlug": "dental-smile",
+    "group": "Inter-er",
+    "originalRelative": "Dental Smile/Inter-er/dental-smile-dental-chair-blue-bib-tray-002.jpg",
+    "archiveRelative": "Dental Smile/Inter-er/dental-smile-dental-chair-blue-bib-tray-002.avif",
+    "alt": "Бирюзовый нагрудник на тёмном кресле и блок стоматологических инструментов в Dental Smile",
+    "excluded": false
+  },
+  {
+    "id": 3,
+    "projectSlug": "dental-smile",
+    "group": "Inter-er",
+    "originalRelative": "Dental Smile/Inter-er/dental-smile-dental-instrument-unit-monitor-003.jpg",
+    "archiveRelative": "Dental Smile/Inter-er/dental-smile-dental-instrument-unit-monitor-003.avif",
+    "alt": "Монитор и блок инструментов над стоматологическим креслом у окна в Dental Smile",
+    "excluded": false
+  },
+  {
+    "id": 4,
+    "projectSlug": "dental-smile",
+    "group": "Inter-er",
+    "originalRelative": "Dental Smile/Inter-er/dental-smile-consultation-desk-white-chair-004.jpg",
+    "archiveRelative": "Dental Smile/Inter-er/dental-smile-consultation-desk-white-chair-004.avif",
+    "alt": "Белый компьютерный стол и стул рядом со стеклянной дверью в кабинете Dental Smile",
+    "excluded": false
+  },
+  {
+    "id": 5,
+    "projectSlug": "dental-smile",
+    "group": "Inter-er",
+    "originalRelative": "Dental Smile/Inter-er/dental-smile-black-dental-cabinets-wall-monitor-005.jpg",
+    "archiveRelative": "Dental Smile/Inter-er/dental-smile-black-dental-cabinets-wall-monitor-005.avif",
+    "alt": "Чёрные тумбы с раковиной и настенный монитор на серой стене кабинета Dental Smile",
+    "excluded": false
+  },
+  {
+    "id": 6,
+    "projectSlug": "dental-smile",
+    "group": "Inter-er",
+    "originalRelative": "Dental Smile/Inter-er/dental-smile-cordless-dental-instruments-charging-006.jpg",
+    "archiveRelative": "Dental Smile/Inter-er/dental-smile-cordless-dental-instruments-charging-006.avif",
+    "alt": "Три беспроводных стоматологических прибора на зарядных подставках в кабинете Dental Smile",
+    "excluded": false
+  },
+  {
+    "id": 7,
+    "projectSlug": "dental-smile",
+    "group": "Inter-er",
+    "originalRelative": "Dental Smile/Inter-er/dental-smile-dental-chair-front-room-view-007.jpg",
+    "archiveRelative": "Dental Smile/Inter-er/dental-smile-dental-chair-front-room-view-007.avif",
+    "alt": "Стоматологическое кресло Dental Smile по центру кабинета, вид со стороны входа",
+    "excluded": false
+  },
+  {
+    "id": 8,
+    "projectSlug": "dental-smile",
+    "group": "Inter-er",
+    "originalRelative": "Dental Smile/Inter-er/dental-smile-dental-room-door-desk-chair-008.jpg",
+    "archiveRelative": "Dental Smile/Inter-er/dental-smile-dental-room-door-desk-chair-008.avif",
+    "alt": "Проход между креслом, рабочими тумбами и компьютерным столом в кабинете Dental Smile",
+    "excluded": false
+  },
+  {
+    "id": 9,
+    "projectSlug": "dental-smile",
+    "group": "Inter-er",
+    "originalRelative": "Dental Smile/Inter-er/dental-smile-dental-rinse-bowl-blue-cups-009.jpg",
+    "archiveRelative": "Dental Smile/Inter-er/dental-smile-dental-rinse-bowl-blue-cups-009.avif",
+    "alt": "Блок инструментов, чаша для полоскания и бирюзовые стаканчики в кабинете Dental Smile",
+    "excluded": false
+  },
+  {
+    "id": 10,
+    "projectSlug": "dental-smile",
+    "group": "Inter-er",
+    "originalRelative": "Dental Smile/Inter-er/dental-smile-dental-chair-side-window-view-010.jpg",
+    "archiveRelative": "Dental Smile/Inter-er/dental-smile-dental-chair-side-window-view-010.avif",
+    "alt": "Стоматологическая установка Dental Smile у окна, вид сбоку на кресло и рабочие тумбы",
+    "excluded": false
+  },
+  {
+    "id": 11,
+    "projectSlug": "dental-smile",
+    "group": "Inter-er",
+    "originalRelative": "Dental Smile/Inter-er/dental-smile-dental-room-circular-ceiling-light-011.jpg",
+    "archiveRelative": "Dental Smile/Inter-er/dental-smile-dental-room-circular-ceiling-light-011.avif",
+    "alt": "Кабинет Dental Smile с креслом, микроскопом и круглым потолочным светильником",
+    "excluded": false
+  },
+  {
+    "id": 12,
+    "projectSlug": "dental-smile",
+    "group": "Inter-er",
+    "originalRelative": "Dental Smile/Inter-er/dental-smile-dental-room-sink-wide-view-012.jpg",
+    "archiveRelative": "Dental Smile/Inter-er/dental-smile-dental-room-sink-wide-view-012.avif",
+    "alt": "Общий вид кабинета Dental Smile: раковина слева, кресло у окон и кольцевой светильник",
+    "excluded": false
+  },
+  {
+    "id": 13,
+    "projectSlug": "dental-smile",
+    "group": "Inter-er",
+    "originalRelative": "Dental Smile/Inter-er/dental-smile-dental-chair-microscope-window-013.jpg",
+    "archiveRelative": "Dental Smile/Inter-er/dental-smile-dental-chair-microscope-window-013.avif",
+    "alt": "Тёмное стоматологическое кресло и микроскоп с синими ручками у окна в Dental Smile",
+    "excluded": false
+  },
+  {
+    "id": 14,
+    "projectSlug": "dental-smile",
+    "group": "Inter-er",
+    "originalRelative": "Dental Smile/Inter-er/dental-smile-dental-microscope-blue-handles-closeup-014.jpg",
+    "archiveRelative": "Dental Smile/Inter-er/dental-smile-dental-microscope-blue-handles-closeup-014.avif",
+    "alt": "Стоматологический микроскоп с синими ручками крупным планом на фоне жалюзи в Dental Smile",
+    "excluded": false
+  },
+  {
+    "id": 15,
+    "projectSlug": "dental-smile",
+    "group": "Inter-er",
+    "originalRelative": "Dental Smile/Inter-er/dental-smile-dental-suction-controls-closeup-015.jpg",
+    "archiveRelative": "Dental Smile/Inter-er/dental-smile-dental-suction-controls-closeup-015.avif",
+    "alt": "Панель управления и шланги стоматологической установки Dental Smile, вид сверху под углом",
+    "excluded": false
+  },
+  {
+    "id": 16,
+    "projectSlug": "dental-smile",
+    "group": "Inter-er",
+    "originalRelative": "Dental Smile/Inter-er/dental-smile-dental-microscope-arm-side-view-016.jpg",
+    "archiveRelative": "Dental Smile/Inter-er/dental-smile-dental-microscope-arm-side-view-016.avif",
+    "alt": "Крепление и корпус стоматологического микроскопа Dental Smile рядом с монитором у окна",
+    "excluded": false
+  },
+  {
+    "id": 17,
+    "projectSlug": "dental-smile",
+    "group": "Inter-er",
+    "originalRelative": "Dental Smile/Inter-er/dental-smile-dental-cabinet-sink-chair-back-017.jpg",
+    "archiveRelative": "Dental Smile/Inter-er/dental-smile-dental-cabinet-sink-chair-back-017.avif",
+    "alt": "Рабочие тумбы с раковиной и монитором за спинкой стоматологического кресла Dental Smile",
+    "excluded": false
+  },
+  {
+    "id": 18,
+    "projectSlug": "dental-smile",
+    "group": "Inter-er",
+    "originalRelative": "Dental Smile/Inter-er/dental-smile-dental-workstation-black-cabinets-018.jpg",
+    "archiveRelative": "Dental Smile/Inter-er/dental-smile-dental-workstation-black-cabinets-018.avif",
+    "alt": "Чёрные тумбы, компьютерный стол и настенный монитор в кабинете Dental Smile, вертикальный кадр",
+    "excluded": false
+  },
+  {
+    "id": 19,
+    "projectSlug": "dental-smile",
+    "group": "Inter-er",
+    "originalRelative": "Dental Smile/Inter-er/dental-smile-dental-xray-room-protective-aprons-019.jpg",
+    "archiveRelative": "Dental Smile/Inter-er/dental-smile-dental-xray-room-protective-aprons-019.avif",
+    "alt": "Рентген-кабинет Dental Smile с панорамным аппаратом, табуретом и бирюзовыми защитными фартуками",
+    "excluded": false
+  },
+  {
+    "id": 20,
+    "projectSlug": "dental-smile",
+    "group": "Inter-er",
+    "originalRelative": null,
+    "archiveRelative": "Dental Smile/Inter-er/dental-smile-panoramic-dental-xray-room-020.avif",
+    "alt": "Панорамный рентгеновский аппарат Dental Smile у стены со схемой зубов",
+    "excluded": true
+  },
+  {
+    "id": 21,
+    "projectSlug": "dental-smile",
+    "group": "Inter-er",
+    "originalRelative": "Dental Smile/Inter-er/dental-smile-panoramic-dental-xray-wall-021.jpg",
+    "archiveRelative": "Dental Smile/Inter-er/dental-smile-panoramic-dental-xray-wall-021.avif",
+    "alt": "Панорамный стоматологический рентгеновский аппарат на фоне схемы зубов в Dental Smile",
+    "excluded": false
+  },
+  {
+    "id": 22,
+    "projectSlug": "dental-smile",
+    "group": "Inter-er",
+    "originalRelative": "Dental Smile/Inter-er/dental-smile-reception-counter-clinic-wall-sign-022.jpg",
+    "archiveRelative": "Dental Smile/Inter-er/dental-smile-reception-counter-clinic-wall-sign-022.avif",
+    "alt": "Стойка регистрации Dental Smile с чёрной столешницей, логотипом на стене и белыми цветами",
+    "excluded": false
+  },
+  {
+    "id": 23,
+    "projectSlug": "dental-smile",
+    "group": "Sotrudniki",
+    "originalRelative": "Dental Smile/Sotrudniki/dental-smile-dentist-loupes-patient-examination-023.jpg",
+    "archiveRelative": "Dental Smile/Sotrudniki/dental-smile-dentist-loupes-patient-examination-023.avif",
+    "alt": "Сотрудница Dental Smile в маске и увеличительных очках осматривает пациентку в кресле",
+    "excluded": false
+  },
+  {
+    "id": 24,
+    "projectSlug": "dental-smile",
+    "group": "Sotrudniki",
+    "originalRelative": "Dental Smile/Sotrudniki/dental-smile-dentist-patient-smiling-thumbs-up-024.jpg",
+    "archiveRelative": "Dental Smile/Sotrudniki/dental-smile-dentist-patient-smiling-thumbs-up-024.avif",
+    "alt": "Улыбающаяся пациентка и сотрудница Dental Smile с поднятым большим пальцем в кабинете",
+    "excluded": false
+  },
+  {
+    "id": 25,
+    "projectSlug": "dental-smile",
+    "group": "Sotrudniki",
+    "originalRelative": "Dental Smile/Sotrudniki/dental-smile-dental-staff-patient-clipboard-025.jpg",
+    "archiveRelative": "Dental Smile/Sotrudniki/dental-smile-dental-staff-patient-clipboard-025.avif",
+    "alt": "Две сотрудницы Dental Smile рядом с пациенткой: одна у кресла, другая держит планшет с бумагами",
+    "excluded": false
+  },
+  {
+    "id": 26,
+    "projectSlug": "dental-smile",
+    "group": "Sotrudniki",
+    "originalRelative": "Dental Smile/Sotrudniki/dental-smile-dental-consultation-clipboard-patient-026.jpg",
+    "archiveRelative": "Dental Smile/Sotrudniki/dental-smile-dental-consultation-clipboard-patient-026.avif",
+    "alt": "Двое сотрудников Dental Smile рассматривают планшет с бумагами рядом с пациенткой в кресле",
+    "excluded": false
+  },
+  {
+    "id": 27,
+    "projectSlug": "dental-smile",
+    "group": "Sotrudniki",
+    "originalRelative": "Dental Smile/Sotrudniki/dental-smile-dental-team-records-treatment-background-027.jpg",
+    "archiveRelative": "Dental Smile/Sotrudniki/dental-smile-dental-team-records-treatment-background-027.avif",
+    "alt": "Сотрудники Dental Smile обсуждают записи, пока на заднем плане идёт приём у кресла",
+    "excluded": false
+  },
+  {
+    "id": 28,
+    "projectSlug": "dental-smile",
+    "group": "Sotrudniki",
+    "originalRelative": "Dental Smile/Sotrudniki/dental-smile-dentist-microscope-reclined-patient-028.jpg",
+    "archiveRelative": "Dental Smile/Sotrudniki/dental-smile-dentist-microscope-reclined-patient-028.avif",
+    "alt": "Сотрудница Dental Smile смотрит в микроскоп во время работы с пациенткой в кресле",
+    "excluded": false
+  },
+  {
+    "id": 29,
+    "projectSlug": "dental-smile",
+    "group": "Sotrudniki",
+    "originalRelative": "Dental Smile/Sotrudniki/dental-smile-dental-microscope-chair-team-work-029.jpg",
+    "archiveRelative": "Dental Smile/Sotrudniki/dental-smile-dental-microscope-chair-team-work-029.avif",
+    "alt": "Сотрудница Dental Smile работает у микроскопа, рядом коллега у блока инструментов и пациентка",
+    "excluded": false
+  },
+  {
+    "id": 30,
+    "projectSlug": "dental-smile",
+    "group": "Sotrudniki",
+    "originalRelative": "Dental Smile/Sotrudniki/dental-smile-woman-dental-microscope-seated-portrait-030.jpg",
+    "archiveRelative": "Dental Smile/Sotrudniki/dental-smile-woman-dental-microscope-seated-portrait-030.avif",
+    "alt": "Портрет сотрудницы Dental Smile с тёмными волосами рядом со стоматологическим микроскопом",
+    "excluded": false
+  },
+  {
+    "id": 31,
+    "projectSlug": "dental-smile",
+    "group": "Sotrudniki",
+    "originalRelative": "Dental Smile/Sotrudniki/dental-smile-dental-team-group-reception-portrait-031.jpg",
+    "archiveRelative": "Dental Smile/Sotrudniki/dental-smile-dental-team-group-reception-portrait-031.avif",
+    "alt": "Групповой портрет команды Dental Smile: сотрудники сидят и стоят у стойки регистрации",
+    "excluded": false
+  },
+  {
+    "id": 32,
+    "projectSlug": "dental-smile",
+    "group": "Sotrudniki",
+    "originalRelative": "Dental Smile/Sotrudniki/dental-smile-woman-resting-arms-dental-chair-032.jpg",
+    "archiveRelative": "Dental Smile/Sotrudniki/dental-smile-woman-resting-arms-dental-chair-032.avif",
+    "alt": "Сотрудница Dental Smile со светлыми волосами опирается руками на кресло рядом с микроскопом",
+    "excluded": false
+  },
+  {
+    "id": 33,
+    "projectSlug": "dental-smile",
+    "group": "Sotrudniki",
+    "originalRelative": "Dental Smile/Sotrudniki/dental-smile-dental-colleagues-computer-desk-portrait-033.jpg",
+    "archiveRelative": "Dental Smile/Sotrudniki/dental-smile-dental-colleagues-computer-desk-portrait-033.avif",
+    "alt": "Двое сотрудников Dental Smile позируют у белого компьютерного стола в кабинете",
+    "excluded": false
+  },
+  {
+    "id": 34,
+    "projectSlug": "dental-smile",
+    "group": "Sotrudniki",
+    "originalRelative": "Dental Smile/Sotrudniki/dental-smile-dental-photography-patient-camera-034.jpg",
+    "archiveRelative": "Dental Smile/Sotrudniki/dental-smile-dental-photography-patient-camera-034.avif",
+    "alt": "Фотограф с камерой снимает пациентку, лежащую в стоматологическом кресле Dental Smile",
+    "excluded": false
+  },
+  {
+    "id": 35,
+    "projectSlug": "dental-smile",
+    "group": "Sotrudniki",
+    "originalRelative": "Dental Smile/Sotrudniki/dental-smile-dental-team-patient-chair-instruments-035.jpg",
+    "archiveRelative": "Dental Smile/Sotrudniki/dental-smile-dental-team-patient-chair-instruments-035.avif",
+    "alt": "Двое сотрудников Dental Smile в масках работают с инструментами у пациентки в кресле",
+    "excluded": false
+  },
+  {
+    "id": 36,
+    "projectSlug": "dental-smile",
+    "group": "Sotrudniki",
+    "originalRelative": "Dental Smile/Sotrudniki/dental-smile-dental-colleagues-records-patient-background-036.jpg",
+    "archiveRelative": "Dental Smile/Sotrudniki/dental-smile-dental-colleagues-records-patient-background-036.avif",
+    "alt": "Две сотрудницы Dental Smile с планшетом для бумаг на фоне приёма пациента в кресле",
+    "excluded": false
+  },
+  {
+    "id": 37,
+    "projectSlug": "dental-smile",
+    "group": "Sotrudniki",
+    "originalRelative": "Dental Smile/Sotrudniki/dental-smile-smiling-man-seated-dental-chair-037.jpg",
+    "archiveRelative": "Dental Smile/Sotrudniki/dental-smile-smiling-man-seated-dental-chair-037.avif",
+    "alt": "Улыбающийся сотрудник Dental Smile сидит рядом со стоматологическим креслом у окна",
+    "excluded": false
+  },
+  {
+    "id": 38,
+    "projectSlug": "dental-smile",
+    "group": "Sotrudniki",
+    "originalRelative": "Dental Smile/Sotrudniki/dental-smile-dental-colleagues-standing-chair-portrait-038.jpg",
+    "archiveRelative": "Dental Smile/Sotrudniki/dental-smile-dental-colleagues-standing-chair-portrait-038.avif",
+    "alt": "Двое сотрудников Dental Smile в чёрной форме стоят рядом у стоматологического кресла",
+    "excluded": false
+  },
+  {
+    "id": 39,
+    "projectSlug": "dental-smile",
+    "group": "Sotrudniki",
+    "originalRelative": "Dental Smile/Sotrudniki/dental-smile-dental-chair-disinfection-spray-wipe-039.jpg",
+    "archiveRelative": "Dental Smile/Sotrudniki/dental-smile-dental-chair-disinfection-spray-wipe-039.avif",
+    "alt": "Сотрудница Dental Smile в маске протирает стоматологическое кресло и держит распылитель",
+    "excluded": false
+  },
+  {
+    "id": 40,
+    "projectSlug": "dental-smile",
+    "group": "Sotrudniki",
+    "originalRelative": "Dental Smile/Sotrudniki/dental-smile-dental-team-patient-protective-glasses-040.jpg",
+    "archiveRelative": "Dental Smile/Sotrudniki/dental-smile-dental-team-patient-protective-glasses-040.avif",
+    "alt": "Сотрудники Dental Smile рядом с пациентом в защитных очках, сидящим в стоматологическом кресле",
+    "excluded": false
+  },
+  {
+    "id": 41,
+    "projectSlug": "dental-smile",
+    "group": "Sotrudniki",
+    "originalRelative": "Dental Smile/Sotrudniki/dental-smile-dentist-assistant-chair-treatment-scene-041.jpg",
+    "archiveRelative": "Dental Smile/Sotrudniki/dental-smile-dentist-assistant-chair-treatment-scene-041.avif",
+    "alt": "Сотрудник Dental Smile в увеличительных очках и коллега в шапочке работают у кресла пациента",
+    "excluded": false
+  },
+  {
+    "id": 42,
+    "projectSlug": "dental-smile",
+    "group": "Sotrudniki",
+    "originalRelative": "Dental Smile/Sotrudniki/dental-smile-dentist-explaining-dental-model-patient-042.jpg",
+    "archiveRelative": "Dental Smile/Sotrudniki/dental-smile-dentist-explaining-dental-model-patient-042.avif",
+    "alt": "Сотрудник Dental Smile показывает модель зубов улыбающемуся пациенту в кресле",
+    "excluded": false
+  },
+  {
+    "id": 43,
+    "projectSlug": "dental-smile",
+    "group": "Sotrudniki",
+    "originalRelative": "Dental Smile/Sotrudniki/dental-smile-dental-instrument-pouch-heat-sealing-043.jpg",
+    "archiveRelative": "Dental Smile/Sotrudniki/dental-smile-dental-instrument-pouch-heat-sealing-043.avif",
+    "alt": "Сотрудница Dental Smile в шапочке и маске запаивает пакет для инструментов на упаковочном аппарате",
+    "excluded": false
+  },
+  {
+    "id": 44,
+    "projectSlug": "satori-dent",
+    "group": "Общая",
+    "originalRelative": "Satori Dent/satori-dent-reception-desk-tall-white-cabinets-044.jpg",
+    "archiveRelative": "Satori Dent/satori-dent-reception-desk-tall-white-cabinets-044.avif",
+    "alt": "Зона регистрации Satori Dent с мраморной стойкой, высокими белыми шкафами и местами для ожидания",
+    "excluded": false
+  },
+  {
+    "id": 45,
+    "projectSlug": "satori-dent",
+    "group": "Общая",
+    "originalRelative": "Satori Dent/satori-dent-reception-counter-lamp-close-view-045.jpg",
+    "archiveRelative": "Satori Dent/satori-dent-reception-counter-lamp-close-view-045.avif",
+    "alt": "Мраморная стойка регистрации Satori Dent с чёрной столешницей и лампой, вид под углом",
+    "excluded": false
+  },
+  {
+    "id": 46,
+    "projectSlug": "satori-dent",
+    "group": "Общая",
+    "originalRelative": "Satori Dent/satori-dent-reception-desk-doors-wide-view-046.jpg",
+    "archiveRelative": "Satori Dent/satori-dent-reception-desk-doors-wide-view-046.avif",
+    "alt": "Стойка регистрации Satori Dent между дверями кабинетов, на стене над ней чёрный экран",
+    "excluded": false
+  },
+  {
+    "id": 47,
+    "projectSlug": "satori-dent",
+    "group": "Общая",
+    "originalRelative": "Satori Dent/satori-dent-reception-counter-waiting-bench-047.jpg",
+    "archiveRelative": "Satori Dent/satori-dent-reception-counter-waiting-bench-047.avif",
+    "alt": "Стойка регистрации Satori Dent и чёрная скамья для ожидания у высокого окна с жалюзи",
+    "excluded": false
+  },
+  {
+    "id": 48,
+    "projectSlug": "satori-dent",
+    "group": "Общая",
+    "originalRelative": "Satori Dent/satori-dent-waiting-area-bench-tall-window-048.jpg",
+    "archiveRelative": "Satori Dent/satori-dent-waiting-area-bench-tall-window-048.avif",
+    "alt": "Чёрные сиденья в зоне ожидания Satori Dent под высоким окном с вертикальными жалюзи",
+    "excluded": false
+  },
+  {
+    "id": 49,
+    "projectSlug": "satori-dent",
+    "group": "Общая",
+    "originalRelative": "Satori Dent/satori-dent-dental-room-chair-desk-microscope-049.jpg",
+    "archiveRelative": "Satori Dent/satori-dent-dental-room-chair-desk-microscope-049.avif",
+    "alt": "Узкий кабинет Satori Dent со стоматологическим креслом, микроскопом и компьютерным столом",
+    "excluded": false
+  },
+  {
+    "id": 50,
+    "projectSlug": "satori-dent",
+    "group": "Общая",
+    "originalRelative": "Satori Dent/satori-dent-dental-chair-front-microscope-window-050.jpg",
+    "archiveRelative": "Satori Dent/satori-dent-dental-chair-front-microscope-window-050.avif",
+    "alt": "Тёмное стоматологическое кресло Satori Dent и микроскоп у окна, вид со стороны спинки",
+    "excluded": false
+  },
+  {
+    "id": 51,
+    "projectSlug": "satori-dent",
+    "group": "Общая",
+    "originalRelative": "Satori Dent/satori-dent-dental-microscope-horizontal-arm-closeup-051.jpg",
+    "archiveRelative": "Satori Dent/satori-dent-dental-microscope-horizontal-arm-closeup-051.avif",
+    "alt": "Стоматологический микроскоп Satori Dent с окулярами и длинным горизонтальным креплением у окна",
+    "excluded": false
+  },
+  {
+    "id": 52,
+    "projectSlug": "satori-dent",
+    "group": "Общая",
+    "originalRelative": "Satori Dent/satori-dent-dental-chair-side-microscope-stand-052.jpg",
+    "archiveRelative": "Satori Dent/satori-dent-dental-chair-side-microscope-stand-052.avif",
+    "alt": "Стоматологическое кресло Satori Dent сбоку и микроскоп на напольной стойке у жалюзи",
+    "excluded": false
+  },
+  {
+    "id": 53,
+    "projectSlug": "satori-dent",
+    "group": "Общая",
+    "originalRelative": "Satori Dent/satori-dent-dental-cabinet-sink-storage-front-053.jpg",
+    "archiveRelative": "Satori Dent/satori-dent-dental-cabinet-sink-storage-front-053.avif",
+    "alt": "Серые медицинские шкафы с раковиной, полками и ящиками в кабинете Satori Dent, вид спереди",
+    "excluded": false
+  },
+  {
+    "id": 54,
+    "projectSlug": "satori-dent",
+    "group": "Общая",
+    "originalRelative": "Satori Dent/satori-dent-compact-dental-device-cabinet-shelf-054.jpg",
+    "archiveRelative": "Satori Dent/satori-dent-compact-dental-device-cabinet-shelf-054.avif",
+    "alt": "Компактный аппарат Assistina в открытой нише серого медицинского шкафа Satori Dent",
+    "excluded": false
+  },
+  {
+    "id": 55,
+    "projectSlug": "satori-dent",
+    "group": "Общая",
+    "originalRelative": "Satori Dent/satori-dent-cordless-dental-handpiece-display-device-055.jpg",
+    "archiveRelative": "Satori Dent/satori-dent-cordless-dental-handpiece-display-device-055.avif",
+    "alt": "Беспроводной стоматологический наконечник на подставке и прибор с экраном на столешнице Satori Dent",
+    "excluded": false
+  },
+  {
+    "id": 56,
+    "projectSlug": "satori-dent",
+    "group": "Общая",
+    "originalRelative": "Satori Dent/satori-dent-dental-suction-handpieces-control-panel-056.jpg",
+    "archiveRelative": "Satori Dent/satori-dent-dental-suction-handpieces-control-panel-056.avif",
+    "alt": "Наконечники со шлангами и панель управления стоматологической установкой Satori Dent крупным планом",
+    "excluded": false
+  },
+  {
+    "id": 57,
+    "projectSlug": "satori-dent",
+    "group": "Общая",
+    "originalRelative": "Satori Dent/satori-dent-dental-microscope-eyepieces-vertical-view-057.jpg",
+    "archiveRelative": "Satori Dent/satori-dent-dental-microscope-eyepieces-vertical-view-057.avif",
+    "alt": "Окуляры и корпус стоматологического микроскопа Satori Dent на фоне серых шкафов, вертикальный кадр",
+    "excluded": false
+  },
+  {
+    "id": 58,
+    "projectSlug": "satori-dent",
+    "group": "Общая",
+    "originalRelative": "Satori Dent/satori-dent-dental-room-blue-chair-wide-view-058.jpg",
+    "archiveRelative": "Satori Dent/satori-dent-dental-room-blue-chair-wide-view-058.avif",
+    "alt": "Кабинет Satori Dent с синим стоматологическим креслом, серыми шкафами и большим окном",
+    "excluded": false
+  },
+  {
+    "id": 59,
+    "projectSlug": "satori-dent",
+    "group": "Общая",
+    "originalRelative": "Satori Dent/satori-dent-dental-instrument-console-over-blue-chair-059.jpg",
+    "archiveRelative": "Satori Dent/satori-dent-dental-instrument-console-over-blue-chair-059.avif",
+    "alt": "Блок стоматологических инструментов над синим креслом Satori Dent, ракурс сверху под углом",
+    "excluded": false
+  },
+  {
+    "id": 60,
+    "projectSlug": "satori-dent",
+    "group": "Общая",
+    "originalRelative": "Satori Dent/satori-dent-dental-xray-room-computer-desk-060.jpg",
+    "archiveRelative": "Satori Dent/satori-dent-dental-xray-room-computer-desk-060.avif",
+    "alt": "Рентген-кабинет Satori Dent с панорамным аппаратом и белым компьютерным столом у стены",
+    "excluded": false
+  },
+  {
+    "id": 61,
+    "projectSlug": "satori-dent",
+    "group": "Общая",
+    "originalRelative": "Satori Dent/satori-dent-panoramic-dental-xray-full-height-061.jpg",
+    "archiveRelative": "Satori Dent/satori-dent-panoramic-dental-xray-full-height-061.avif",
+    "alt": "Панорамный стоматологический рентгеновский аппарат Satori Dent целиком на фоне светлой стены",
+    "excluded": false
+  },
+  {
+    "id": 62,
+    "projectSlug": "satori-dent",
+    "group": "Общая",
+    "originalRelative": "Satori Dent/satori-dent-panoramic-dental-xray-side-view-062.jpg",
+    "archiveRelative": "Satori Dent/satori-dent-panoramic-dental-xray-side-view-062.avif",
+    "alt": "Панорамный рентгеновский аппарат Satori Dent сбоку, рядом раковина и настенные дозаторы",
+    "excluded": false
+  },
+  {
+    "id": 63,
+    "projectSlug": "satori-dent",
+    "group": "Общая",
+    "originalRelative": "Satori Dent/satori-dent-dental-xray-patient-positioning-closeup-063.jpg",
+    "archiveRelative": "Satori Dent/satori-dent-dental-xray-patient-positioning-closeup-063.avif",
+    "alt": "Опоры для головы и оранжевые направляющие внутри панорамного рентгеновского аппарата Satori Dent",
+    "excluded": false
+  },
+  {
+    "id": 64,
+    "projectSlug": "simpla-dental",
+    "group": "Portrety-sotrudnikov",
+    "originalRelative": "Simpla Dental/Portrety-sotrudnikov/simpla-dental-smiling-woman-crossed-arms-portrait-064.jpg",
+    "archiveRelative": "Simpla Dental/Portrety-sotrudnikov/simpla-dental-smiling-woman-crossed-arms-portrait-064.avif",
+    "alt": "Сотрудница Simpla Dental со светлыми волосами улыбается, скрестив руки на фоне белых жалюзи",
+    "excluded": false
+  },
+  {
+    "id": 65,
+    "projectSlug": "simpla-dental",
+    "group": "Portrety-sotrudnikov",
+    "originalRelative": "Simpla Dental/Portrety-sotrudnikov/simpla-dental-dark-haired-woman-folded-hands-portrait-065.jpg",
+    "archiveRelative": "Simpla Dental/Portrety-sotrudnikov/simpla-dental-dark-haired-woman-folded-hands-portrait-065.avif",
+    "alt": "Сотрудница Simpla Dental с тёмными волнистыми волосами держит руки перед собой рядом с установкой",
+    "excluded": false
+  },
+  {
+    "id": 66,
+    "projectSlug": "simpla-dental",
+    "group": "Portrety-sotrudnikov",
+    "originalRelative": "Simpla Dental/Portrety-sotrudnikov/simpla-dental-short-haired-woman-hands-pockets-portrait-066.jpg",
+    "archiveRelative": "Simpla Dental/Portrety-sotrudnikov/simpla-dental-short-haired-woman-hands-pockets-portrait-066.avif",
+    "alt": "Улыбающаяся сотрудница Simpla Dental с короткой стрижкой стоит, убрав руки в карманы чёрной формы",
+    "excluded": false
+  },
+  {
+    "id": 67,
+    "projectSlug": "simpla-dental",
+    "group": "Portrety-sotrudnikov",
+    "originalRelative": "Simpla Dental/Portrety-sotrudnikov/simpla-dental-woman-clasped-hands-white-badge-067.jpg",
+    "archiveRelative": "Simpla Dental/Portrety-sotrudnikov/simpla-dental-woman-clasped-hands-white-badge-067.avif",
+    "alt": "Сотрудница Simpla Dental с белым бейджем стоит лицом к камере, сложив руки перед собой",
+    "excluded": false
+  },
+  {
+    "id": 68,
+    "projectSlug": "simpla-dental",
+    "group": "Portrety-sotrudnikov",
+    "originalRelative": "Simpla Dental/Portrety-sotrudnikov/simpla-dental-smiling-blonde-woman-pockets-portrait-068.jpg",
+    "archiveRelative": "Simpla Dental/Portrety-sotrudnikov/simpla-dental-smiling-blonde-woman-pockets-portrait-068.avif",
+    "alt": "Сотрудница Simpla Dental со светлым каре улыбается у стоматологической установки, руки в карманах",
+    "excluded": false
+  },
+  {
+    "id": 69,
+    "projectSlug": "simpla-dental",
+    "group": "Portrety-sotrudnikov",
+    "originalRelative": "Simpla Dental/Portrety-sotrudnikov/simpla-dental-man-black-uniform-pocket-portrait-069.jpg",
+    "archiveRelative": "Simpla Dental/Portrety-sotrudnikov/simpla-dental-man-black-uniform-pocket-portrait-069.avif",
+    "alt": "Сотрудник Simpla Dental в чёрной форме стоит вполоборота с рукой в кармане на фоне жалюзи",
+    "excluded": false
+  },
+  {
+    "id": 70,
+    "projectSlug": "simpla-dental",
+    "group": "Portrety-sotrudnikov",
+    "originalRelative": "Simpla Dental/Portrety-sotrudnikov/simpla-dental-smiling-woman-side-pose-portrait-070.jpg",
+    "archiveRelative": "Simpla Dental/Portrety-sotrudnikov/simpla-dental-smiling-woman-side-pose-portrait-070.avif",
+    "alt": "Сотрудница Simpla Dental с собранными волосами улыбается, повернувшись боком к камере",
+    "excluded": false
+  },
+  {
+    "id": 71,
+    "projectSlug": "simpla-dental",
+    "group": "Portrety-sotrudnikov",
+    "originalRelative": "Simpla Dental/Portrety-sotrudnikov/simpla-dental-red-haired-woman-clasped-hands-portrait-071.jpg",
+    "archiveRelative": "Simpla Dental/Portrety-sotrudnikov/simpla-dental-red-haired-woman-clasped-hands-portrait-071.avif",
+    "alt": "Сотрудница Simpla Dental с прямыми рыжими волосами держит руки перед собой на фоне светлых жалюзи",
+    "excluded": false
+  },
+  {
+    "id": 72,
+    "projectSlug": "simpla-dental",
+    "group": "Portrety-sotrudnikov",
+    "originalRelative": "Simpla Dental/Portrety-sotrudnikov/simpla-dental-bearded-man-hand-chin-portrait-072.jpg",
+    "archiveRelative": "Simpla Dental/Portrety-sotrudnikov/simpla-dental-bearded-man-hand-chin-portrait-072.avif",
+    "alt": "Бородатый сотрудник Simpla Dental улыбается и держит руку у подбородка рядом со стоматологической установкой",
+    "excluded": false
+  },
+  {
+    "id": 73,
+    "projectSlug": "simpla-dental",
+    "group": "Portrety-sotrudnikov",
+    "originalRelative": "Simpla Dental/Portrety-sotrudnikov/simpla-dental-dark-haired-woman-white-trousers-portrait-073.jpg",
+    "archiveRelative": "Simpla Dental/Portrety-sotrudnikov/simpla-dental-dark-haired-woman-white-trousers-portrait-073.avif",
+    "alt": "Сотрудница Simpla Dental в чёрном топе и белых брюках стоит вполоборота у стоматологической установки",
+    "excluded": false
+  },
+  {
+    "id": 74,
+    "projectSlug": "simpla-dental",
+    "group": "Portrety-sotrudnikov",
+    "originalRelative": "Simpla Dental/Portrety-sotrudnikov/simpla-dental-long-haired-woman-pockets-portrait-074.jpg",
+    "archiveRelative": "Simpla Dental/Portrety-sotrudnikov/simpla-dental-long-haired-woman-pockets-portrait-074.avif",
+    "alt": "Сотрудница Simpla Dental с длинными волнистыми волосами позирует с руками в карманах чёрной формы",
+    "excluded": false
+  },
+  {
+    "id": 75,
+    "projectSlug": "simpla-dental",
+    "group": "Portrety-sotrudnikov",
+    "originalRelative": "Simpla Dental/Portrety-sotrudnikov/simpla-dental-smiling-man-hand-chin-portrait-075.jpg",
+    "archiveRelative": "Simpla Dental/Portrety-sotrudnikov/simpla-dental-smiling-man-hand-chin-portrait-075.avif",
+    "alt": "Улыбающийся сотрудник Simpla Dental держит одну руку у подбородка, другую сложил на груди",
+    "excluded": false
+  },
+  {
+    "id": 76,
+    "projectSlug": "simpla-dental",
+    "group": "Reklamnye-foto",
+    "originalRelative": "Simpla Dental/Reklamnye-foto/simpla-dental-dental-team-five-people-group-076.jpg",
+    "archiveRelative": "Simpla Dental/Reklamnye-foto/simpla-dental-dental-team-five-people-group-076.avif",
+    "alt": "Пять сотрудников Simpla Dental позируют вместе на фоне деревянных реек и светлых жалюзи",
+    "excluded": false
+  },
+  {
+    "id": 77,
+    "projectSlug": "simpla-dental",
+    "group": "Reklamnye-foto",
+    "originalRelative": "Simpla Dental/Reklamnye-foto/simpla-dental-dental-team-taking-group-selfie-077.jpg",
+    "archiveRelative": "Simpla Dental/Reklamnye-foto/simpla-dental-dental-team-taking-group-selfie-077.avif",
+    "alt": "Команда Simpla Dental делает общее селфи: сотрудник слева держит телефон в поднятой руке",
+    "excluded": false
+  },
+  {
+    "id": 78,
+    "projectSlug": "simpla-dental",
+    "group": "Reklamnye-foto",
+    "originalRelative": "Simpla Dental/Reklamnye-foto/simpla-dental-dentist-consultation-woman-chair-clipboard-078.jpg",
+    "archiveRelative": "Simpla Dental/Reklamnye-foto/simpla-dental-dentist-consultation-woman-chair-clipboard-078.avif",
+    "alt": "Сотрудник Simpla Dental с планшетом для бумаг беседует с пациенткой в стоматологическом кресле",
+    "excluded": false
+  },
+  {
+    "id": 79,
+    "projectSlug": "simpla-dental",
+    "group": "Reklamnye-foto",
+    "originalRelative": "Simpla Dental/Reklamnye-foto/simpla-dental-dental-colleagues-reviewing-clipboard-079.jpg",
+    "archiveRelative": "Simpla Dental/Reklamnye-foto/simpla-dental-dental-colleagues-reviewing-clipboard-079.avif",
+    "alt": "Сотрудник и сотрудница Simpla Dental улыбаются, рассматривая записи на синем планшете для бумаг",
+    "excluded": false
+  },
+  {
+    "id": 80,
+    "projectSlug": "simpla-dental",
+    "group": "Reklamnye-foto",
+    "originalRelative": "Simpla Dental/Reklamnye-foto/simpla-dental-dental-consultation-teeth-monitor-patient-back-080.jpg",
+    "archiveRelative": "Simpla Dental/Reklamnye-foto/simpla-dental-dental-consultation-teeth-monitor-patient-back-080.avif",
+    "alt": "Сотрудники Simpla Dental обсуждают фотографию зубов на мониторе рядом с пациентом, вид со спины",
+    "excluded": false
+  },
+  {
+    "id": 81,
+    "projectSlug": "simpla-dental",
+    "group": "Reklamnye-foto",
+    "originalRelative": "Simpla Dental/Reklamnye-foto/simpla-dental-dental-consultation-monitor-clipboard-notes-081.jpg",
+    "archiveRelative": "Simpla Dental/Reklamnye-foto/simpla-dental-dental-consultation-monitor-clipboard-notes-081.avif",
+    "alt": "Сотрудник Simpla Dental указывает на зубы на экране, коллега делает записи рядом с пациентом",
+    "excluded": false
+  },
+  {
+    "id": 82,
+    "projectSlug": "simpla-dental",
+    "group": "Reklamnye-foto",
+    "originalRelative": "Simpla Dental/Reklamnye-foto/simpla-dental-smiling-woman-dental-mirror-closeup-082.jpg",
+    "archiveRelative": "Simpla Dental/Reklamnye-foto/simpla-dental-smiling-woman-dental-mirror-closeup-082.avif",
+    "alt": "Улыбающаяся пациентка Simpla Dental и стоматологическое зеркало у её лица, крупный план",
+    "excluded": false
+  },
+  {
+    "id": 83,
+    "projectSlug": "simpla-dental",
+    "group": "Reklamnye-foto",
+    "originalRelative": "Simpla Dental/Reklamnye-foto/simpla-dental-dark-haired-patient-mirror-portrait-083.jpg",
+    "archiveRelative": "Simpla Dental/Reklamnye-foto/simpla-dental-dark-haired-patient-mirror-portrait-083.avif",
+    "alt": "Пациентка Simpla Dental с тёмными волосами в кресле, рядом с лицом зеркало и руки в чёрных перчатках",
+    "excluded": false
+  },
+  {
+    "id": 84,
+    "projectSlug": "simpla-dental",
+    "group": "Reklamnye-foto",
+    "originalRelative": "Simpla Dental/Reklamnye-foto/simpla-dental-dental-consultation-woman-chair-monitor-084.jpg",
+    "archiveRelative": "Simpla Dental/Reklamnye-foto/simpla-dental-dental-consultation-woman-chair-monitor-084.avif",
+    "alt": "Двое сотрудников Simpla Dental беседуют с пациенткой у монитора с фотографией зубов",
+    "excluded": false
+  },
+  {
+    "id": 85,
+    "projectSlug": "simpla-dental",
+    "group": "Reklamnye-foto",
+    "originalRelative": "Simpla Dental/Reklamnye-foto/simpla-dental-dental-staff-protective-glasses-tools-portrait-085.jpg",
+    "archiveRelative": "Simpla Dental/Reklamnye-foto/simpla-dental-dental-staff-protective-glasses-tools-portrait-085.avif",
+    "alt": "Сотрудник Simpla Dental в защитных очках и чёрных перчатках держит стоматологические инструменты",
+    "excluded": false
+  },
+  {
+    "id": 86,
+    "projectSlug": "simpla-dental",
+    "group": "Reklamnye-foto",
+    "originalRelative": "Simpla Dental/Reklamnye-foto/simpla-dental-dental-colleagues-smiling-clipboard-close-view-086.jpg",
+    "archiveRelative": "Simpla Dental/Reklamnye-foto/simpla-dental-dental-colleagues-smiling-clipboard-close-view-086.avif",
+    "alt": "Сотрудник Simpla Dental и улыбающаяся коллега рассматривают синий планшет с бумагами, вид по пояс",
+    "excluded": false
+  },
+  {
+    "id": 87,
+    "projectSlug": "simpla-dental",
+    "group": "Reklamnye-foto",
+    "originalRelative": "Simpla Dental/Reklamnye-foto/simpla-dental-dental-consultation-teeth-screen-lounge-chair-087.jpg",
+    "archiveRelative": "Simpla Dental/Reklamnye-foto/simpla-dental-dental-consultation-teeth-screen-lounge-chair-087.avif",
+    "alt": "Консультация Simpla Dental у большого экрана с фотографией зубов, пациентка сидит в чёрном кресле",
+    "excluded": false
+  },
+  {
+    "id": 88,
+    "projectSlug": "simpla-dental",
+    "group": "Reklamnye-foto",
+    "originalRelative": "Simpla Dental/Reklamnye-foto/simpla-dental-smiling-woman-dental-microscope-portrait-088.jpg",
+    "archiveRelative": "Simpla Dental/Reklamnye-foto/simpla-dental-smiling-woman-dental-microscope-portrait-088.avif",
+    "alt": "Улыбающаяся сотрудница Simpla Dental сидит рядом с микроскопом и держится за его корпус",
+    "excluded": false
+  },
+  {
+    "id": 89,
+    "projectSlug": "simpla-dental",
+    "group": "Reklamnye-foto",
+    "originalRelative": "Simpla Dental/Reklamnye-foto/simpla-dental-woman-looking-through-dental-microscope-089.jpg",
+    "archiveRelative": "Simpla Dental/Reklamnye-foto/simpla-dental-woman-looking-through-dental-microscope-089.avif",
+    "alt": "Сотрудница Simpla Dental смотрит в стоматологический микроскоп и держится за ручки прибора",
+    "excluded": false
+  },
+  {
+    "id": 90,
+    "projectSlug": "simpla-dental",
+    "group": "Reklamnye-foto",
+    "originalRelative": "Simpla Dental/Reklamnye-foto/simpla-dental-smiling-man-holding-dental-model-090.jpg",
+    "archiveRelative": "Simpla Dental/Reklamnye-foto/simpla-dental-smiling-man-holding-dental-model-090.avif",
+    "alt": "Улыбающийся сотрудник Simpla Dental в чёрных перчатках показывает раскрытую модель зубов перед камерой",
+    "excluded": false
+  },
+  {
+    "id": 91,
+    "projectSlug": "weeksmile",
+    "group": "Интерьер",
+    "originalRelative": "Weeksmile/Интерьер/weeksmile-dental-chair-corner-window-091.jpg",
+    "archiveRelative": "Weeksmile/Интерьер/weeksmile-dental-chair-corner-window-091.avif",
+    "alt": "Стоматологический кабинет Weeksmile с чёрным креслом, монитором и окном с жалюзи",
+    "excluded": false
+  },
+  {
+    "id": 92,
+    "projectSlug": "weeksmile",
+    "group": "Интерьер",
+    "originalRelative": "Weeksmile/Интерьер/weeksmile-dental-chair-window-poster-092.jpg",
+    "archiveRelative": "Weeksmile/Интерьер/weeksmile-dental-chair-window-poster-092.avif",
+    "alt": "Чёрное стоматологическое кресло Weeksmile у окна с жалюзи и настенного постера",
+    "excluded": false
+  },
+  {
+    "id": 93,
+    "projectSlug": "weeksmile",
+    "group": "Интерьер",
+    "originalRelative": "Weeksmile/Интерьер/weeksmile-dental-unit-monitor-air-conditioner-093.jpg",
+    "archiveRelative": "Weeksmile/Интерьер/weeksmile-dental-unit-monitor-air-conditioner-093.avif",
+    "alt": "Стоматологическая установка и монитор в кабинете Weeksmile под настенным кондиционером",
+    "excluded": false
+  },
+  {
+    "id": 94,
+    "projectSlug": "weeksmile",
+    "group": "Интерьер",
+    "originalRelative": "Weeksmile/Интерьер/weeksmile-dental-room-chair-light-floor-094.jpg",
+    "archiveRelative": "Weeksmile/Интерьер/weeksmile-dental-room-chair-light-floor-094.avif",
+    "alt": "Общий вид кабинета Weeksmile с креслом, монитором и деревянным полом",
+    "excluded": false
+  },
+  {
+    "id": 95,
+    "projectSlug": "weeksmile",
+    "group": "Интерьер",
+    "originalRelative": "Weeksmile/Интерьер/weeksmile-white-cabinets-computer-sink-095.jpg",
+    "archiveRelative": "Weeksmile/Интерьер/weeksmile-white-cabinets-computer-sink-095.avif",
+    "alt": "Белые шкафы, раковина и компьютер на чёрной столешнице кабинета Weeksmile",
+    "excluded": false
+  },
+  {
+    "id": 96,
+    "projectSlug": "weeksmile",
+    "group": "Интерьер",
+    "originalRelative": "Weeksmile/Интерьер/weeksmile-reclined-chair-overhead-dental-lamp-096.jpg",
+    "archiveRelative": "Weeksmile/Интерьер/weeksmile-reclined-chair-overhead-dental-lamp-096.avif",
+    "alt": "Разложенное стоматологическое кресло под лампой в сером кабинете Weeksmile",
+    "excluded": false
+  },
+  {
+    "id": 97,
+    "projectSlug": "weeksmile",
+    "group": "Интерьер",
+    "originalRelative": "Weeksmile/Интерьер/weeksmile-clinic-corridor-white-doors-097.jpg",
+    "archiveRelative": "Weeksmile/Интерьер/weeksmile-clinic-corridor-white-doors-097.avif",
+    "alt": "Коридор Weeksmile с белыми дверями, лиловыми стенами и деревянным полом",
+    "excluded": false
+  },
+  {
+    "id": 98,
+    "projectSlug": "weeksmile",
+    "group": "Интерьер",
+    "originalRelative": "Weeksmile/Интерьер/weeksmile-consultation-room-couch-worktop-098.jpg",
+    "archiveRelative": "Weeksmile/Интерьер/weeksmile-consultation-room-couch-worktop-098.avif",
+    "alt": "Белая кушетка и рабочая столешница с компьютером в кабинете Weeksmile",
+    "excluded": false
+  },
+  {
+    "id": 99,
+    "projectSlug": "weeksmile",
+    "group": "Интерьер",
+    "originalRelative": "Weeksmile/Интерьер/weeksmile-black-chair-dental-unit-side-099.jpg",
+    "archiveRelative": "Weeksmile/Интерьер/weeksmile-black-chair-dental-unit-side-099.avif",
+    "alt": "Чёрное кресло и белая стоматологическая установка Weeksmile, вид сбоку",
+    "excluded": false
+  },
+  {
+    "id": 100,
+    "projectSlug": "weeksmile",
+    "group": "Интерьер",
+    "originalRelative": "Weeksmile/Интерьер/weeksmile-dental-instrument-console-window-100.jpg",
+    "archiveRelative": "Weeksmile/Интерьер/weeksmile-dental-instrument-console-window-100.avif",
+    "alt": "Блок стоматологических инструментов и лампа у окна с жалюзи в Weeksmile",
+    "excluded": false
+  },
+  {
+    "id": 101,
+    "projectSlug": "weeksmile",
+    "group": "Интерьер",
+    "originalRelative": "Weeksmile/Интерьер/weeksmile-waiting-room-screen-coffee-table-101.jpg",
+    "archiveRelative": "Weeksmile/Интерьер/weeksmile-waiting-room-screen-coffee-table-101.avif",
+    "alt": "Зона ожидания Weeksmile с большим экраном, креслом и овальным журнальным столом",
+    "excluded": false
+  },
+  {
+    "id": 102,
+    "projectSlug": "weeksmile",
+    "group": "Интерьер",
+    "originalRelative": "Weeksmile/Интерьер/weeksmile-waiting-room-sofa-round-mirrors-102.jpg",
+    "archiveRelative": "Weeksmile/Интерьер/weeksmile-waiting-room-sofa-round-mirrors-102.avif",
+    "alt": "Светлый диван, овальный стол и круглые зеркала в зоне ожидания Weeksmile",
+    "excluded": false
+  },
+  {
+    "id": 103,
+    "projectSlug": "weeksmile",
+    "group": "Интерьер",
+    "originalRelative": "Weeksmile/Интерьер/weeksmile-dental-laboratory-machine-blue-light-103.jpg",
+    "archiveRelative": "Weeksmile/Интерьер/weeksmile-dental-laboratory-machine-blue-light-103.avif",
+    "alt": "Зуботехническое оборудование с голубой подсветкой на чёрной столешнице Weeksmile",
+    "excluded": false
+  },
+  {
+    "id": 104,
+    "projectSlug": "weeksmile",
+    "group": "Интерьер",
+    "originalRelative": "Weeksmile/Интерьер/weeksmile-sterilization-room-equipment-white-cabinets-104.jpg",
+    "archiveRelative": "Weeksmile/Интерьер/weeksmile-sterilization-room-equipment-white-cabinets-104.avif",
+    "alt": "Техническое помещение Weeksmile с оборудованием, раковиной и белыми шкафами",
+    "excluded": false
+  },
+  {
+    "id": 105,
+    "projectSlug": "weeksmile",
+    "group": "Интерьер",
+    "originalRelative": "Weeksmile/Интерьер/weeksmile-panoramic-xray-machine-control-screen-105.jpg",
+    "archiveRelative": "Weeksmile/Интерьер/weeksmile-panoramic-xray-machine-control-screen-105.avif",
+    "alt": "Панорамный рентгеновский аппарат с сенсорной панелью в светлом помещении Weeksmile",
+    "excluded": false
+  },
+  {
+    "id": 106,
+    "projectSlug": "weeksmile",
+    "group": "Интерьер",
+    "originalRelative": "Weeksmile/Интерьер/weeksmile-reception-desk-wall-logo-106.jpg",
+    "archiveRelative": "Weeksmile/Интерьер/weeksmile-reception-desk-wall-logo-106.avif",
+    "alt": "Белая стойка ресепшен Weeksmile на фоне фактурной стены с логотипом",
+    "excluded": false
+  },
+  {
+    "id": 107,
+    "projectSlug": "weeksmile",
+    "group": "Съемка 1",
+    "originalRelative": "Weeksmile/Съемка 1/weeksmile-waiting-room-conversation-tablet-107.jpg",
+    "archiveRelative": "Weeksmile/Съемка 1/weeksmile-waiting-room-conversation-tablet-107.avif",
+    "alt": "Женщина с планшетом и мужчина с документами беседуют в зоне ожидания Weeksmile",
+    "excluded": false
+  },
+  {
+    "id": 108,
+    "projectSlug": "weeksmile",
+    "group": "Съемка 1",
+    "originalRelative": "Weeksmile/Съемка 1/weeksmile-consultation-large-screen-three-people-108.jpg",
+    "archiveRelative": "Weeksmile/Съемка 1/weeksmile-consultation-large-screen-three-people-108.avif",
+    "alt": "В Weeksmile обсуждают изображение зубов на большом экране рядом с зоной ожидания",
+    "excluded": false
+  },
+  {
+    "id": 109,
+    "projectSlug": "weeksmile",
+    "group": "Съемка 1",
+    "originalRelative": "Weeksmile/Съемка 1/weeksmile-patient-panoramic-xray-positioning-109.jpg",
+    "archiveRelative": "Weeksmile/Съемка 1/weeksmile-patient-panoramic-xray-positioning-109.avif",
+    "alt": "Пациентка у панорамного рентгеновского аппарата Weeksmile, рядом рука на панели управления",
+    "excluded": false
+  },
+  {
+    "id": 110,
+    "projectSlug": "weeksmile",
+    "group": "Съемка 1",
+    "originalRelative": "Weeksmile/Съемка 1/weeksmile-dental-xray-patient-head-position-110.jpg",
+    "archiveRelative": "Weeksmile/Съемка 1/weeksmile-dental-xray-patient-head-position-110.avif",
+    "alt": "Сотрудник Weeksmile поправляет положение головы пациентки в рентгеновском аппарате",
+    "excluded": false
+  },
+  {
+    "id": 111,
+    "projectSlug": "weeksmile",
+    "group": "Съемка 1",
+    "originalRelative": "Weeksmile/Съемка 1/weeksmile-computer-review-dental-xray-111.jpg",
+    "archiveRelative": "Weeksmile/Съемка 1/weeksmile-computer-review-dental-xray-111.avif",
+    "alt": "Сотрудник Weeksmile за компьютером показывает снимок стоящей рядом женщине",
+    "excluded": false
+  },
+  {
+    "id": 112,
+    "projectSlug": "weeksmile",
+    "group": "Съемка 1",
+    "originalRelative": "Weeksmile/Съемка 1/weeksmile-filming-setup-camera-lights-screen-112.jpg",
+    "archiveRelative": "Weeksmile/Съемка 1/weeksmile-filming-setup-camera-lights-screen-112.avif",
+    "alt": "Камера на штативе и свет перед женщиной у большого экрана в клинике Weeksmile",
+    "excluded": false
+  },
+  {
+    "id": 113,
+    "projectSlug": "weeksmile",
+    "group": "Съемка 1",
+    "originalRelative": "Weeksmile/Съемка 1/weeksmile-portrait-session-camera-led-panels-113.jpg",
+    "archiveRelative": "Weeksmile/Съемка 1/weeksmile-portrait-session-camera-led-panels-113.avif",
+    "alt": "Портретная съёмка в Weeksmile: женщина перед камерой между двумя световыми панелями",
+    "excluded": false
+  },
+  {
+    "id": 114,
+    "projectSlug": "weeksmile",
+    "group": "Съемка 1",
+    "originalRelative": "Weeksmile/Съемка 1/weeksmile-male-portrait-closed-black-folder-114.jpg",
+    "archiveRelative": "Weeksmile/Съемка 1/weeksmile-male-portrait-closed-black-folder-114.avif",
+    "alt": "Мужчина в чёрной форме с закрытой папкой у стоматологического кресла Weeksmile",
+    "excluded": false
+  },
+  {
+    "id": 115,
+    "projectSlug": "weeksmile",
+    "group": "Съемка 1",
+    "originalRelative": "Weeksmile/Съемка 1/weeksmile-gray-haired-man-black-folder-115.jpg",
+    "archiveRelative": "Weeksmile/Съемка 1/weeksmile-gray-haired-man-black-folder-115.avif",
+    "alt": "Седой мужчина в чёрной рубашке с папкой рядом со стоматологической установкой Weeksmile",
+    "excluded": false
+  },
+  {
+    "id": 116,
+    "projectSlug": "weeksmile",
+    "group": "Съемка 1",
+    "originalRelative": "Weeksmile/Съемка 1/weeksmile-woman-portrait-folder-clasped-hands-116.jpg",
+    "archiveRelative": "Weeksmile/Съемка 1/weeksmile-woman-portrait-folder-clasped-hands-116.avif",
+    "alt": "Женщина в чёрной форме держит папку перед собой в стоматологическом кабинете Weeksmile",
+    "excluded": false
+  },
+  {
+    "id": 117,
+    "projectSlug": "weeksmile",
+    "group": "Съемка 1",
+    "originalRelative": "Weeksmile/Съемка 1/weeksmile-bearded-man-portrait-black-folder-117.jpg",
+    "archiveRelative": "Weeksmile/Съемка 1/weeksmile-bearded-man-portrait-black-folder-117.avif",
+    "alt": "Бородатый мужчина в чёрной форме с папкой стоит рядом с креслом в Weeksmile",
+    "excluded": false
+  },
+  {
+    "id": 118,
+    "projectSlug": "weeksmile",
+    "group": "Съемка 1",
+    "originalRelative": "Weeksmile/Съемка 1/weeksmile-dark-bob-woman-open-folder-118.jpg",
+    "archiveRelative": "Weeksmile/Съемка 1/weeksmile-dark-bob-woman-open-folder-118.avif",
+    "alt": "Улыбающаяся женщина с тёмным каре держит раскрытую папку в кабинете Weeksmile",
+    "excluded": false
+  },
+  {
+    "id": 119,
+    "projectSlug": "weeksmile",
+    "group": "Съемка 1",
+    "originalRelative": "Weeksmile/Съемка 1/weeksmile-brunette-woman-clasped-hands-119.jpg",
+    "archiveRelative": "Weeksmile/Съемка 1/weeksmile-brunette-woman-clasped-hands-119.avif",
+    "alt": "Женщина в чёрной форме со сложенными руками рядом со стоматологической установкой Weeksmile",
+    "excluded": false
+  },
+  {
+    "id": 120,
+    "projectSlug": "weeksmile",
+    "group": "Съемка 1",
+    "originalRelative": "Weeksmile/Съемка 1/weeksmile-young-man-open-white-folder-120.jpg",
+    "archiveRelative": "Weeksmile/Съемка 1/weeksmile-young-man-open-white-folder-120.avif",
+    "alt": "Молодой мужчина в чёрной форме с раскрытой белой папкой в кабинете Weeksmile",
+    "excluded": false
+  },
+  {
+    "id": 121,
+    "projectSlug": "weeksmile",
+    "group": "Съемка 1",
+    "originalRelative": "Weeksmile/Съемка 1/weeksmile-male-portrait-tablet-stylus-121.jpg",
+    "archiveRelative": "Weeksmile/Съемка 1/weeksmile-male-portrait-tablet-stylus-121.avif",
+    "alt": "Мужчина с планшетом и стилусом опирается на спинку стоматологического кресла Weeksmile",
+    "excluded": false
+  },
+  {
+    "id": 122,
+    "projectSlug": "weeksmile",
+    "group": "Съемка 1",
+    "originalRelative": "Weeksmile/Съемка 1/weeksmile-digital-dental-model-workstation-122.jpg",
+    "archiveRelative": "Weeksmile/Съемка 1/weeksmile-digital-dental-model-workstation-122.avif",
+    "alt": "Сотрудник Weeksmile работает за монитором с цветной цифровой моделью зубов",
+    "excluded": false
+  },
+  {
+    "id": 123,
+    "projectSlug": "weeksmile",
+    "group": "Съемка 1",
+    "originalRelative": "Weeksmile/Съемка 1/weeksmile-dental-model-explanation-side-view-123.jpg",
+    "archiveRelative": "Weeksmile/Съемка 1/weeksmile-dental-model-explanation-side-view-123.avif",
+    "alt": "Стоматолог Weeksmile показывает цифровую модель зубов пациенту в кресле, вид сбоку",
+    "excluded": false
+  },
+  {
+    "id": 124,
+    "projectSlug": "weeksmile",
+    "group": "Съемка 1",
+    "originalRelative": "Weeksmile/Съемка 1/weeksmile-patient-chair-dental-model-discussion-124.jpg",
+    "archiveRelative": "Weeksmile/Съемка 1/weeksmile-patient-chair-dental-model-discussion-124.avif",
+    "alt": "Обсуждение цифровой модели зубов в Weeksmile, вид из-за спинки кресла пациента",
+    "excluded": false
+  },
+  {
+    "id": 125,
+    "projectSlug": "weeksmile",
+    "group": "Съемка 1",
+    "originalRelative": "Weeksmile/Съемка 1/weeksmile-two-staff-patient-dental-model-125.jpg",
+    "archiveRelative": "Weeksmile/Съемка 1/weeksmile-two-staff-patient-dental-model-125.avif",
+    "alt": "Двое сотрудников Weeksmile рядом с пациентом и монитором с цифровой моделью зубов",
+    "excluded": false
+  },
+  {
+    "id": 126,
+    "projectSlug": "weeksmile",
+    "group": "Съемка 1",
+    "originalRelative": "Weeksmile/Съемка 1/weeksmile-patient-reclined-staff-tablets-126.jpg",
+    "archiveRelative": "Weeksmile/Съемка 1/weeksmile-patient-reclined-staff-tablets-126.avif",
+    "alt": "Двое сотрудников Weeksmile с планшетами рядом с пациентом в разложенном кресле",
+    "excluded": false
+  },
+  {
+    "id": 127,
+    "projectSlug": "weeksmile",
+    "group": "Съемка 1",
+    "originalRelative": "Weeksmile/Съемка 1/weeksmile-staff-discussion-reclined-patient-127.jpg",
+    "archiveRelative": "Weeksmile/Съемка 1/weeksmile-staff-discussion-reclined-patient-127.avif",
+    "alt": "Сотрудники Weeksmile обсуждают записи на планшете возле пациента в кресле",
+    "excluded": false
+  },
+  {
+    "id": 128,
+    "projectSlug": "weeksmile",
+    "group": "Съемка 1",
+    "originalRelative": "Weeksmile/Съемка 1/weeksmile-two-staff-reviewing-tablet-128.jpg",
+    "archiveRelative": "Weeksmile/Съемка 1/weeksmile-two-staff-reviewing-tablet-128.avif",
+    "alt": "Мужчина со стилусом и женщина с папкой обсуждают планшет в кабинете Weeksmile",
+    "excluded": false
+  },
+  {
+    "id": 129,
+    "projectSlug": "weeksmile",
+    "group": "Съемка 1",
+    "originalRelative": "Weeksmile/Съемка 1/weeksmile-smiling-man-leaning-chair-129.jpg",
+    "archiveRelative": "Weeksmile/Съемка 1/weeksmile-smiling-man-leaning-chair-129.avif",
+    "alt": "Улыбающийся мужчина в чёрной форме опирается на спинку кресла в кабинете Weeksmile",
+    "excluded": false
+  },
+  {
+    "id": 130,
+    "projectSlug": "weeksmile",
+    "group": "Съемка 1",
+    "originalRelative": "Weeksmile/Съемка 1/weeksmile-dental-scan-screen-pointing-130.jpg",
+    "archiveRelative": "Weeksmile/Съемка 1/weeksmile-dental-scan-screen-pointing-130.avif",
+    "alt": "Стоматолог Weeksmile у рабочей столешницы указывает на снимок зубов на мониторе",
+    "excluded": false
+  },
+  {
+    "id": 131,
+    "projectSlug": "weeksmile",
+    "group": "Съемка 1",
+    "originalRelative": "Weeksmile/Съемка 1/weeksmile-large-dental-screen-consultation-131.jpg",
+    "archiveRelative": "Weeksmile/Съемка 1/weeksmile-large-dental-screen-consultation-131.avif",
+    "alt": "Сотрудник Weeksmile указывает на изображение зубов на большом экране перед пациентом",
+    "excluded": false
+  },
+  {
+    "id": 132,
+    "projectSlug": "weeksmile",
+    "group": "Съемка 1",
+    "originalRelative": "Weeksmile/Съемка 1/weeksmile-two-staff-reception-documents-132.jpg",
+    "archiveRelative": "Weeksmile/Съемка 1/weeksmile-two-staff-reception-documents-132.avif",
+    "alt": "Двое сотрудников Weeksmile с документами и папкой позируют у стойки ресепшен",
+    "excluded": false
+  },
+  {
+    "id": 133,
+    "projectSlug": "weeksmile",
+    "group": "Съемка 1",
+    "originalRelative": "Weeksmile/Съемка 1/weeksmile-blonde-woman-reception-folder-133.jpg",
+    "archiveRelative": "Weeksmile/Съемка 1/weeksmile-blonde-woman-reception-folder-133.avif",
+    "alt": "Светловолосая женщина с чёрной папкой за стойкой ресепшен Weeksmile",
+    "excluded": false
+  },
+  {
+    "id": 134,
+    "projectSlug": "weeksmile",
+    "group": "Съемка 2",
+    "originalRelative": "Weeksmile/Съемка 2/weeksmile-gray-haired-man-open-folder-134.jpg",
+    "archiveRelative": "Weeksmile/Съемка 2/weeksmile-gray-haired-man-open-folder-134.avif",
+    "alt": "Седой мужчина в чёрной форме держит раскрытую папку рядом с креслом Weeksmile",
+    "excluded": false
+  },
+  {
+    "id": 135,
+    "projectSlug": "weeksmile",
+    "group": "Съемка 2",
+    "originalRelative": "Weeksmile/Съемка 2/weeksmile-dental-team-patient-overhead-light-135.jpg",
+    "archiveRelative": "Weeksmile/Съемка 2/weeksmile-dental-team-patient-overhead-light-135.avif",
+    "alt": "Стоматолог в очках с лупами и ассистент рядом с пациенткой под лампой Weeksmile",
+    "excluded": false
+  },
+  {
+    "id": 136,
+    "projectSlug": "weeksmile",
+    "group": "Съемка 2",
+    "originalRelative": "Weeksmile/Съемка 2/weeksmile-dental-tablet-patient-explanation-136.jpg",
+    "archiveRelative": "Weeksmile/Съемка 2/weeksmile-dental-tablet-patient-explanation-136.avif",
+    "alt": "Стоматолог Weeksmile показывает пациентке изображение зубов на планшете у кресла",
+    "excluded": false
+  },
+  {
+    "id": 137,
+    "projectSlug": "weeksmile",
+    "group": "Съемка 2",
+    "originalRelative": "Weeksmile/Съемка 2/weeksmile-dentist-loupes-adjusting-overhead-lamp-137.jpg",
+    "archiveRelative": "Weeksmile/Съемка 2/weeksmile-dentist-loupes-adjusting-overhead-lamp-137.avif",
+    "alt": "Стоматолог Weeksmile в очках с лупами держит лампу над пациенткой в кресле",
+    "excluded": false
+  },
+  {
+    "id": 138,
+    "projectSlug": "weeksmile",
+    "group": "Съемка 2",
+    "originalRelative": "Weeksmile/Съемка 2/weeksmile-dental-photography-ring-flash-138.jpg",
+    "archiveRelative": "Weeksmile/Съемка 2/weeksmile-dental-photography-ring-flash-138.avif",
+    "alt": "Камера с кольцевой вспышкой в руках стоматолога у кресла пациентки в Weeksmile",
+    "excluded": false
+  },
+  {
+    "id": 139,
+    "projectSlug": "weeksmile",
+    "group": "Съемка 2",
+    "originalRelative": "Weeksmile/Съемка 2/weeksmile-dental-camera-patient-assistant-139.jpg",
+    "archiveRelative": "Weeksmile/Съемка 2/weeksmile-dental-camera-patient-assistant-139.avif",
+    "alt": "Стоматолог Weeksmile с камерой и ассистент рядом с пациенткой в разложенном кресле",
+    "excluded": false
+  },
+  {
+    "id": 140,
+    "projectSlug": "weeksmile",
+    "group": "Съемка 2",
+    "originalRelative": "Weeksmile/Съемка 2/weeksmile-dental-team-patient-orange-glasses-140.jpg",
+    "archiveRelative": "Weeksmile/Съемка 2/weeksmile-dental-team-patient-orange-glasses-140.avif",
+    "alt": "Стоматолог и ассистент Weeksmile рядом с пациенткой в оранжевых защитных очках",
+    "excluded": false
+  },
+  {
+    "id": 141,
+    "projectSlug": "weeksmile",
+    "group": "Съемка 2",
+    "originalRelative": "Weeksmile/Съемка 2/weeksmile-smiling-dentist-digital-model-screen-141.jpg",
+    "archiveRelative": "Weeksmile/Съемка 2/weeksmile-smiling-dentist-digital-model-screen-141.avif",
+    "alt": "Улыбающийся стоматолог Weeksmile показывает пациенту цифровую модель зубов на экране",
+    "excluded": false
+  },
+  {
+    "id": 142,
+    "projectSlug": "weeksmile",
+    "group": "Съемка 2",
+    "originalRelative": "Weeksmile/Съемка 2/weeksmile-dentist-tablet-patient-assistant-142.jpg",
+    "archiveRelative": "Weeksmile/Съемка 2/weeksmile-dentist-tablet-patient-assistant-142.avif",
+    "alt": "Стоматолог Weeksmile с планшетом и ассистент возле пациента в белом кресле",
+    "excluded": false
+  },
+  {
+    "id": 143,
+    "projectSlug": "weeksmile",
+    "group": "Съемка 2",
+    "originalRelative": "Weeksmile/Съемка 2/weeksmile-intraoral-scanner-dentist-assistant-patient-143.jpg",
+    "archiveRelative": "Weeksmile/Съемка 2/weeksmile-intraoral-scanner-dentist-assistant-patient-143.avif",
+    "alt": "Стоматолог Weeksmile со сканером и ассистент рядом с пациентом и монитором",
+    "excluded": false
+  },
+  {
+    "id": 144,
+    "projectSlug": "weeksmile",
+    "group": "Съемка 2",
+    "originalRelative": "Weeksmile/Съемка 2/weeksmile-intraoral-scan-patient-closeup-144.jpg",
+    "archiveRelative": "Weeksmile/Съемка 2/weeksmile-intraoral-scan-patient-closeup-144.avif",
+    "alt": "Внутриротовой сканер у рта пациента в стоматологическом кресле Weeksmile крупным планом",
+    "excluded": false
+  },
+  {
+    "id": 145,
+    "projectSlug": "weeksmile",
+    "group": "Съемка 2",
+    "originalRelative": "Weeksmile/Съемка 2/weeksmile-patient-dentist-tablet-discussion-145.jpg",
+    "archiveRelative": "Weeksmile/Съемка 2/weeksmile-patient-dentist-tablet-discussion-145.avif",
+    "alt": "Стоматолог Weeksmile обсуждает планшет с улыбающимся пациентом, рядом стоит ассистент",
+    "excluded": false
+  },
+  {
+    "id": 146,
+    "projectSlug": "weeksmile",
+    "group": "Съемка 2",
+    "originalRelative": "Weeksmile/Съемка 2/weeksmile-patient-red-glasses-dental-team-146.jpg",
+    "archiveRelative": "Weeksmile/Съемка 2/weeksmile-patient-red-glasses-dental-team-146.avif",
+    "alt": "Пациент в красных защитных очках рядом со стоматологом и ассистентом Weeksmile",
+    "excluded": false
+  },
+  {
+    "id": 147,
+    "projectSlug": "weeksmile",
+    "group": "Съемка 2",
+    "originalRelative": "Weeksmile/Съемка 2/weeksmile-assistant-offering-patient-protective-glasses-147.jpg",
+    "archiveRelative": "Weeksmile/Съемка 2/weeksmile-assistant-offering-patient-protective-glasses-147.avif",
+    "alt": "Ассистент Weeksmile держит защитные очки перед пациентом в стоматологическом кресле",
+    "excluded": false
+  },
+  {
+    "id": 148,
+    "projectSlug": "weeksmile",
+    "group": "Съемка 2",
+    "originalRelative": "Weeksmile/Съемка 2/weeksmile-dentist-explaining-patient-assistant-148.jpg",
+    "archiveRelative": "Weeksmile/Съемка 2/weeksmile-dentist-explaining-patient-assistant-148.avif",
+    "alt": "Стоматолог Weeksmile жестом обращается к пациенту в кресле, рядом стоит ассистент",
+    "excluded": false
+  },
+  {
+    "id": 149,
+    "projectSlug": "weeksmile",
+    "group": "Съемка 2",
+    "originalRelative": "Weeksmile/Съемка 2/weeksmile-dentist-raised-gloved-hand-patient-149.jpg",
+    "archiveRelative": "Weeksmile/Съемка 2/weeksmile-dentist-raised-gloved-hand-patient-149.avif",
+    "alt": "Стоматолог Weeksmile с поднятой рукой в чёрной перчатке рядом с улыбающимся пациентом",
+    "excluded": false
+  },
+  {
+    "id": 150,
+    "projectSlug": "weeksmile",
+    "group": "Съемка 2",
+    "originalRelative": "Weeksmile/Съемка 2/weeksmile-ceramic-crown-block-gloved-palm-150.jpg",
+    "archiveRelative": "Weeksmile/Съемка 2/weeksmile-ceramic-crown-block-gloved-palm-150.avif",
+    "alt": "Коронка и керамический блок на ладони в перчатке перед цифровой моделью зубов Weeksmile",
+    "excluded": false
+  },
+  {
+    "id": 151,
+    "projectSlug": "weeksmile",
+    "group": "Съемка 2",
+    "originalRelative": "Weeksmile/Съемка 2/weeksmile-dentist-ceramic-blocks-tray-151.jpg",
+    "archiveRelative": "Weeksmile/Съемка 2/weeksmile-dentist-ceramic-blocks-tray-151.avif",
+    "alt": "Сотрудник Weeksmile в чёрных перчатках рассматривает керамические заготовки на подставке",
+    "excluded": false
+  },
+  {
+    "id": 152,
+    "projectSlug": "weeksmile",
+    "group": "Съемка 2",
+    "originalRelative": "Weeksmile/Съемка 2/weeksmile-ceramic-blocks-holder-closeup-152.jpg",
+    "archiveRelative": "Weeksmile/Съемка 2/weeksmile-ceramic-blocks-holder-closeup-152.avif",
+    "alt": "Керамические блоки на подставке в руках сотрудника Weeksmile крупным планом",
+    "excluded": false
+  },
+  {
+    "id": 153,
+    "projectSlug": "weeksmile",
+    "group": "Съемка 2",
+    "originalRelative": "Weeksmile/Съемка 2/weeksmile-dentist-intraoral-scanner-monitor-153.jpg",
+    "archiveRelative": "Weeksmile/Съемка 2/weeksmile-dentist-intraoral-scanner-monitor-153.avif",
+    "alt": "Сотрудник Weeksmile с внутриротовым сканером сидит у монитора с цифровой моделью зубов",
+    "excluded": false
+  },
+  {
+    "id": 154,
+    "projectSlug": "weeksmile",
+    "group": "Съемка 2",
+    "originalRelative": "Weeksmile/Съемка 2/weeksmile-gloved-hand-touchscreen-tooth-model-154.jpg",
+    "archiveRelative": "Weeksmile/Съемка 2/weeksmile-gloved-hand-touchscreen-tooth-model-154.avif",
+    "alt": "Рука в чёрной перчатке поворачивает модель зуба на сенсорном экране Weeksmile",
+    "excluded": false
+  },
+  {
+    "id": 155,
+    "projectSlug": "weeksmile",
+    "group": "Съемка 2",
+    "originalRelative": "Weeksmile/Съемка 2/weeksmile-dentist-touchscreen-digital-tooth-155.jpg",
+    "archiveRelative": "Weeksmile/Съемка 2/weeksmile-dentist-touchscreen-digital-tooth-155.avif",
+    "alt": "Стоматолог Weeksmile работает с моделью зуба на сенсорном экране, вид сбоку",
+    "excluded": false
+  },
+  {
+    "id": 156,
+    "projectSlug": "weeksmile",
+    "group": "Съемка 2",
+    "originalRelative": "Weeksmile/Съемка 2/weeksmile-gray-haired-man-computer-tablet-156.jpg",
+    "archiveRelative": "Weeksmile/Съемка 2/weeksmile-gray-haired-man-computer-tablet-156.avif",
+    "alt": "Мужчина в чёрной форме с планшетом сидит у компьютера со снимками зубов в Weeksmile",
+    "excluded": false
+  },
+  {
+    "id": 157,
+    "projectSlug": "weeksmile",
+    "group": "Съемка 2",
+    "originalRelative": "Weeksmile/Съемка 2/weeksmile-dental-xray-screen-pen-closeup-157.jpg",
+    "archiveRelative": "Weeksmile/Съемка 2/weeksmile-dental-xray-screen-pen-closeup-157.avif",
+    "alt": "Указка у монитора с панорамным снимком и срезами зубов в кабинете Weeksmile",
+    "excluded": false
+  },
+  {
+    "id": 158,
+    "projectSlug": "weeksmile",
+    "group": "Съемка 2",
+    "originalRelative": "Weeksmile/Съемка 2/weeksmile-dentist-reviewing-panoramic-xray-158.jpg",
+    "archiveRelative": "Weeksmile/Съемка 2/weeksmile-dentist-reviewing-panoramic-xray-158.avif",
+    "alt": "Стоматолог Weeksmile изучает снимки на рабочем компьютере, держа указку в руке",
+    "excluded": false
+  },
+  {
+    "id": 159,
+    "projectSlug": "weeksmile",
+    "group": "Съемка 2",
+    "originalRelative": "Weeksmile/Съемка 2/weeksmile-patient-dentist-xray-consultation-159.jpg",
+    "archiveRelative": "Weeksmile/Съемка 2/weeksmile-patient-dentist-xray-consultation-159.avif",
+    "alt": "Стоматолог Weeksmile и пациент обсуждают снимки зубов за рабочим компьютером",
+    "excluded": false
+  },
+  {
+    "id": 160,
+    "projectSlug": "zubfeya",
+    "group": "Общая",
+    "originalRelative": "Зубфея/zubfeya-smiling-patient-white-headset-160.jpg",
+    "archiveRelative": "Зубфея/zubfeya-smiling-patient-white-headset-160.avif",
+    "alt": "Улыбающаяся пациентка с белым устройством на голове в кресле клиники «Зубфея»",
+    "excluded": false
+  },
+  {
+    "id": 161,
+    "projectSlug": "zubfeya",
+    "group": "Общая",
+    "originalRelative": "Зубфея/zubfeya-intraoral-scanner-patient-laptop-161.jpg",
+    "archiveRelative": "Зубфея/zubfeya-intraoral-scanner-patient-laptop-161.avif",
+    "alt": "Врач с внутриротовым сканером рядом с пациенткой и ноутбуком в клинике «Зубфея»",
+    "excluded": false
+  },
+  {
+    "id": 162,
+    "projectSlug": "zubfeya",
+    "group": "Общая",
+    "originalRelative": "Зубфея/zubfeya-dental-visit-patient-phone-mirror-glasses-162.jpg",
+    "archiveRelative": "Зубфея/zubfeya-dental-visit-patient-phone-mirror-glasses-162.avif",
+    "alt": "Пациентка «Зубфеи» с телефоном в руках и зеркальными очками во время работы стоматолога",
+    "excluded": false
+  },
+  {
+    "id": 163,
+    "projectSlug": "zubfeya",
+    "group": "Общая",
+    "originalRelative": "Зубфея/zubfeya-patient-dental-model-explanation-163.jpg",
+    "archiveRelative": "Зубфея/zubfeya-patient-dental-model-explanation-163.avif",
+    "alt": "Стоматолог показывает пациентке прозрачную модель зубов в оранжевом кресле «Зубфеи»",
+    "excluded": false
+  },
+  {
+    "id": 164,
+    "projectSlug": "zubfeya",
+    "group": "Общая",
+    "originalRelative": "Зубфея/zubfeya-dental-chair-touch-control-panel-164.jpg",
+    "archiveRelative": "Зубфея/zubfeya-dental-chair-touch-control-panel-164.avif",
+    "alt": "Рука выбирает положение кресла на сенсорной панели стоматологической установки «Зубфеи»",
+    "excluded": false
+  },
+  {
+    "id": 165,
+    "projectSlug": "zubfeya",
+    "group": "Общая",
+    "originalRelative": "Зубфея/zubfeya-dental-microscope-patient-overhead-view-165.jpg",
+    "archiveRelative": "Зубфея/zubfeya-dental-microscope-patient-overhead-view-165.avif",
+    "alt": "Микроскоп и руки в розовых перчатках над пациенткой «Зубфеи», вид сверху",
+    "excluded": false
+  },
+  {
+    "id": 166,
+    "projectSlug": "zubfeya",
+    "group": "Общая",
+    "originalRelative": "Зубфея/zubfeya-clinic-welcome-branded-gift-bag-166.jpg",
+    "archiveRelative": "Зубфея/zubfeya-clinic-welcome-branded-gift-bag-166.avif",
+    "alt": "Сотрудница «Зубфеи» передаёт пациентке фирменный пакет на фоне круглого логотипа",
+    "excluded": false
+  },
+  {
+    "id": 167,
+    "projectSlug": "zubfeya",
+    "group": "Общая",
+    "originalRelative": "Зубфея/zubfeya-patient-documents-coffee-waiting-room-167.jpg",
+    "archiveRelative": "Зубфея/zubfeya-patient-documents-coffee-waiting-room-167.avif",
+    "alt": "Сотрудница и пациентка «Зубфеи» обсуждают документы за чашкой кофе в зоне ожидания",
+    "excluded": false
+  },
+  {
+    "id": 168,
+    "projectSlug": "zubfeya",
+    "group": "Общая",
+    "originalRelative": "Зубфея/zubfeya-coffee-cup-patient-documents-closeup-168.jpg",
+    "archiveRelative": "Зубфея/zubfeya-coffee-cup-patient-documents-closeup-168.avif",
+    "alt": "Стеклянная чашка кофе в руках пациентки рядом с открытыми документами в «Зубфее»",
+    "excluded": false
+  },
+  {
+    "id": 169,
+    "projectSlug": "zubfeya",
+    "group": "Общая",
+    "originalRelative": "Зубфея/zubfeya-woman-brushing-teeth-neon-mirror-169.jpg",
+    "archiveRelative": "Зубфея/zubfeya-woman-brushing-teeth-neon-mirror-169.avif",
+    "alt": "Девушка чистит зубы перед зеркалом с розовой неоновой надписью в клинике «Зубфея»",
+    "excluded": false
+  },
+  {
+    "id": 170,
+    "projectSlug": "zubfeya",
+    "group": "Фотосъемка команды в студии",
+    "originalRelative": "Зубфея/Фотосъемка команды в студии/zubfeya-blonde-woman-pink-suit-portrait-170.jpg",
+    "archiveRelative": "Зубфея/Фотосъемка команды в студии/zubfeya-blonde-woman-pink-suit-portrait-170.avif",
+    "alt": "Студийный портрет сотрудницы «Зубфеи» в розовом костюме со сложенными у пояса руками",
+    "excluded": false
+  },
+  {
+    "id": 171,
+    "projectSlug": "zubfeya",
+    "group": "Фотосъемка команды в студии",
+    "originalRelative": "Зубфея/Фотосъемка команды в студии/zubfeya-dark-bob-woman-hand-waist-171.jpg",
+    "archiveRelative": "Зубфея/Фотосъемка команды в студии/zubfeya-dark-bob-woman-hand-waist-171.avif",
+    "alt": "Сотрудница «Зубфеи» с тёмным каре позирует в розовом костюме с рукой на поясе",
+    "excluded": false
+  },
+  {
+    "id": 172,
+    "projectSlug": "zubfeya",
+    "group": "Фотосъемка команды в студии",
+    "originalRelative": "Зубфея/Фотосъемка команды в студии/zubfeya-red-haired-woman-hand-chin-172.jpg",
+    "archiveRelative": "Зубфея/Фотосъемка команды в студии/zubfeya-red-haired-woman-hand-chin-172.avif",
+    "alt": "Рыжеволосая сотрудница «Зубфеи» в розовом костюме позирует с рукой у подбородка",
+    "excluded": false
+  },
+  {
+    "id": 173,
+    "projectSlug": "zubfeya",
+    "group": "Фотосъемка команды в студии",
+    "originalRelative": "Зубфея/Фотосъемка команды в студии/zubfeya-red-haired-woman-hands-waist-173.jpg",
+    "archiveRelative": "Зубфея/Фотосъемка команды в студии/zubfeya-red-haired-woman-hands-waist-173.avif",
+    "alt": "Студийный портрет рыжеволосой сотрудницы «Зубфеи» со сложенными перед собой руками",
+    "excluded": false
+  },
+  {
+    "id": 174,
+    "projectSlug": "zubfeya",
+    "group": "Фотосъемка команды в студии",
+    "originalRelative": "Зубфея/Фотосъемка команды в студии/zubfeya-woman-clear-aligner-frame-portrait-174.jpg",
+    "archiveRelative": "Зубфея/Фотосъемка команды в студии/zubfeya-woman-clear-aligner-frame-portrait-174.avif",
+    "alt": "Сотрудница «Зубфеи» с тёмным каре держит прозрачный элайнер в белой рамке у лица",
+    "excluded": false
+  },
+  {
+    "id": 175,
+    "projectSlug": "zubfeya",
+    "group": "Фотосъемка команды в студии",
+    "originalRelative": "Зубфея/Фотосъемка команды в студии/zubfeya-smiling-woman-clear-aligner-braces-175.jpg",
+    "archiveRelative": "Зубфея/Фотосъемка команды в студии/zubfeya-smiling-woman-clear-aligner-braces-175.avif",
+    "alt": "Улыбающаяся сотрудница «Зубфеи» с брекетами держит прозрачный элайнер у рельефной стены",
+    "excluded": false
+  },
+  {
+    "id": 176,
+    "projectSlug": "zubfeya",
+    "group": "Фотосъемка команды в студии",
+    "originalRelative": "Зубфея/Фотосъемка команды в студии/zubfeya-woman-blue-gloves-dental-loupes-176.jpg",
+    "archiveRelative": "Зубфея/Фотосъемка команды в студии/zubfeya-woman-blue-gloves-dental-loupes-176.avif",
+    "alt": "Сотрудница «Зубфеи» в синих перчатках держит бинокулярные лупы на бежевом фоне",
+    "excluded": false
+  },
+  {
+    "id": 177,
+    "projectSlug": "zubfeya",
+    "group": "Фотосъемка команды в студии",
+    "originalRelative": "Зубфея/Фотосъемка команды в студии/zubfeya-woman-anatomical-skull-model-177.jpg",
+    "archiveRelative": "Зубфея/Фотосъемка команды в студии/zubfeya-woman-anatomical-skull-model-177.avif",
+    "alt": "Рыжеволосая сотрудница «Зубфеи» держит анатомическую модель черепа рядом с лицом",
+    "excluded": false
+  },
+  {
+    "id": 178,
+    "projectSlug": "zubfeya",
+    "group": "Фотосъемка команды в студии",
+    "originalRelative": "Зубфея/Фотосъемка команды в студии/zubfeya-clinic-team-seated-studio-steps-178.jpg",
+    "archiveRelative": "Зубфея/Фотосъемка команды в студии/zubfeya-clinic-team-seated-studio-steps-178.avif",
+    "alt": "Команда «Зубфеи» в розовых костюмах сидит на ступенях и диване у рельефной стены",
+    "excluded": false
+  },
+  {
+    "id": 179,
+    "projectSlug": "zubfeya",
+    "group": "Фотосъемка команды в студии",
+    "originalRelative": "Зубфея/Фотосъемка команды в студии/zubfeya-clinic-team-hugging-studio-179.jpg",
+    "archiveRelative": "Зубфея/Фотосъемка команды в студии/zubfeya-clinic-team-hugging-studio-179.avif",
+    "alt": "Улыбающиеся сотрудницы «Зубфеи» обнимаются на групповой фотографии в светлой студии",
+    "excluded": false
+  },
+  {
+    "id": 180,
+    "projectSlug": "zubfeya",
+    "group": "Фотосъемка команды в студии",
+    "originalRelative": "Зубфея/Фотосъемка команды в студии/zubfeya-clinic-team-standing-studio-row-180.jpg",
+    "archiveRelative": "Зубфея/Фотосъемка команды в студии/zubfeya-clinic-team-standing-studio-row-180.avif",
+    "alt": "Команда «Зубфеи» в розовых костюмах стоит в ряд перед светлой рельефной стеной",
+    "excluded": false
+  },
+  {
+    "id": 181,
+    "projectSlug": "zubfeya",
+    "group": "Фотосъемка команды в студии",
+    "originalRelative": "Зубфея/Фотосъемка команды в студии/zubfeya-team-close-group-portrait-textured-wall-181.jpg",
+    "archiveRelative": "Зубфея/Фотосъемка команды в студии/zubfeya-team-close-group-portrait-textured-wall-181.avif",
+    "alt": "Команда «Зубфеи» в розовой одежде позирует плотной группой у рельефной стены в студии",
+    "excluded": false
+  },
+  {
+    "id": 182,
+    "projectSlug": "zubfeya",
+    "group": "Фотосъемка команды в студии",
+    "originalRelative": "Зубфея/Фотосъемка команды в студии/zubfeya-team-sunglasses-seated-studio-group-182.jpg",
+    "archiveRelative": "Зубфея/Фотосъемка команды в студии/zubfeya-team-sunglasses-seated-studio-group-182.avif",
+    "alt": "Команда «Зубфеи» в солнцезащитных очках сидит у бежевой стены и смотрит в сторону",
+    "excluded": false
+  },
+  {
+    "id": 183,
+    "projectSlug": "zubfeya",
+    "group": "Фотосъемка команды в студии",
+    "originalRelative": "Зубфея/Фотосъемка команды в студии/zubfeya-team-sunglasses-vertical-studio-portrait-183.jpg",
+    "archiveRelative": "Зубфея/Фотосъемка команды в студии/zubfeya-team-sunglasses-vertical-studio-portrait-183.avif",
+    "alt": "Вертикальный портрет команды «Зубфеи» в очках: сотрудницы сидят на диване и пуфах",
+    "excluded": false
+  },
+  {
+    "id": 184,
+    "projectSlug": "zubfeya",
+    "group": "Фотосъемка команды в студии",
+    "originalRelative": "Зубфея/Фотосъемка команды в студии/zubfeya-three-colleagues-embracing-on-sofa-184.jpg",
+    "archiveRelative": "Зубфея/Фотосъемка команды в студии/zubfeya-three-colleagues-embracing-on-sofa-184.avif",
+    "alt": "Три сотрудницы «Зубфеи» в розовых костюмах обнимаются и улыбаются на бежевом диване",
+    "excluded": false
+  },
+  {
+    "id": 185,
+    "projectSlug": "zubfeya",
+    "group": "Фотосъемка команды в студии",
+    "originalRelative": "Зубфея/Фотосъемка команды в студии/zubfeya-three-colleagues-adjusting-dark-sunglasses-185.jpg",
+    "archiveRelative": "Зубфея/Фотосъемка команды в студии/zubfeya-three-colleagues-adjusting-dark-sunglasses-185.avif",
+    "alt": "Три сотрудницы «Зубфеи» в розовых костюмах поправляют тёмные очки, сидя на диване",
+    "excluded": false
+  },
+  {
+    "id": 186,
+    "projectSlug": "zubfeya",
+    "group": "Фотосъемка команды в студии",
+    "originalRelative": "Зубфея/Фотосъемка команды в студии/zubfeya-two-colleagues-pink-suits-curtains-186.jpg",
+    "archiveRelative": "Зубфея/Фотосъемка команды в студии/zubfeya-two-colleagues-pink-suits-curtains-186.avif",
+    "alt": "Две сотрудницы «Зубфеи» в розовых костюмах позируют рядом на фоне бежевых штор",
+    "excluded": false
+  },
+  {
+    "id": 187,
+    "projectSlug": "zubfeya",
+    "group": "Фотосъемка команды в студии",
+    "originalRelative": "Зубфея/Фотосъемка команды в студии/zubfeya-two-colleagues-back-to-back-portrait-187.jpg",
+    "archiveRelative": "Зубфея/Фотосъемка команды в студии/zubfeya-two-colleagues-back-to-back-portrait-187.avif",
+    "alt": "Парный портрет сотрудниц «Зубфеи»: стоят спиной друг к другу со скрещёнными руками",
+    "excluded": false
+  },
+  {
+    "id": 188,
+    "projectSlug": "zubfeya",
+    "group": "Фотосъемка команды в студии",
+    "originalRelative": "Зубфея/Фотосъемка команды в студии/zubfeya-team-wide-portrait-around-curved-sofa-188.jpg",
+    "archiveRelative": "Зубфея/Фотосъемка команды в студии/zubfeya-team-wide-portrait-around-curved-sofa-188.avif",
+    "alt": "Команда «Зубфеи» в розовых костюмах расположилась вокруг изогнутого дивана в светлой студии",
+    "excluded": false
+  },
+  {
+    "id": 189,
+    "projectSlug": "zubfeya",
+    "group": "Фотосъемка команды в студии",
+    "originalRelative": "Зубфея/Фотосъемка команды в студии/zubfeya-team-circle-low-angle-sunglasses-189.jpg",
+    "archiveRelative": "Зубфея/Фотосъемка команды в студии/zubfeya-team-circle-low-angle-sunglasses-189.avif",
+    "alt": "Команда «Зубфеи» в очках склонилась над камерой: круговой групповой портрет снизу",
+    "excluded": false
+  },
+  {
+    "id": 190,
+    "projectSlug": "pavel-anesteziolog",
+    "group": "Общая",
+    "originalRelative": "Павел, врач-анестезиолог/pavel-anesteziolog-doctor-patient-operating-room-wide-view-190.jpg",
+    "archiveRelative": "Павел, врач-анестезиолог/pavel-anesteziolog-doctor-patient-operating-room-wide-view-190.avif",
+    "alt": "Врач в голубой защитной одежде стоит у пациента в операционной с С-образной рентгеновской дугой",
+    "excluded": false
+  },
+  {
+    "id": 191,
+    "projectSlug": "pavel-anesteziolog",
+    "group": "Общая",
+    "originalRelative": "Павел, врач-анестезиолог/pavel-anesteziolog-doctor-patient-headside-ultrasound-monitor-191.jpg",
+    "archiveRelative": "Павел, врач-анестезиолог/pavel-anesteziolog-doctor-patient-headside-ultrasound-monitor-191.avif",
+    "alt": "Врач стоит у головы лежащей пациентки, рядом видны ультразвуковой монитор и медицинское оборудование",
+    "excluded": false
+  },
+  {
+    "id": 192,
+    "projectSlug": "pavel-anesteziolog",
+    "group": "Общая",
+    "originalRelative": "Павел, врач-анестезиолог/pavel-anesteziolog-doctor-working-patient-ultrasound-side-view-192.jpg",
+    "archiveRelative": "Павел, врач-анестезиолог/pavel-anesteziolog-doctor-working-patient-ultrasound-side-view-192.avif",
+    "alt": "Врач в маске наклонился к пациентке на операционном столе; слева виден экран ультразвукового аппарата",
+    "excluded": false
+  },
+  {
+    "id": 193,
+    "projectSlug": "pavel-anesteziolog",
+    "group": "Общая",
+    "originalRelative": "Павел, врач-анестезиолог/pavel-anesteziolog-doctor-patient-procedure-ultrasound-front-view-193.jpg",
+    "archiveRelative": "Павел, врач-анестезиолог/pavel-anesteziolog-doctor-patient-procedure-ultrasound-front-view-193.avif",
+    "alt": "Врач в перчатках работает у лежащей пациентки между ультразвуковым монитором и настенным экраном",
+    "excluded": false
+  },
+  {
+    "id": 194,
+    "projectSlug": "pavel-anesteziolog",
+    "group": "Общая",
+    "originalRelative": "Павел, врач-анестезиолог/pavel-anesteziolog-doctor-patient-leg-ultrasound-wide-view-194.jpg",
+    "archiveRelative": "Павел, врач-анестезиолог/pavel-anesteziolog-doctor-patient-leg-ultrasound-wide-view-194.avif",
+    "alt": "Врач держит ультразвуковой датчик у ноги пациентки и смотрит на монитор в голубой операционной",
+    "excluded": false
+  },
+  {
+    "id": 195,
+    "projectSlug": "pavel-anesteziolog",
+    "group": "Общая",
+    "originalRelative": "Павел, врач-анестезиолог/pavel-anesteziolog-doctor-ultrasound-probe-patient-leg-closeup-195.jpg",
+    "archiveRelative": "Павел, врач-анестезиолог/pavel-anesteziolog-doctor-ultrasound-probe-patient-leg-closeup-195.avif",
+    "alt": "Крупный план работы врача с датчиком у ноги пациентки; на заднем плане два медицинских экрана",
+    "excluded": false
+  },
+  {
+    "id": 196,
+    "projectSlug": "pavel-anesteziolog",
+    "group": "Общая",
+    "originalRelative": "Павел, врач-анестезиолог/pavel-anesteziolog-doctor-seated-patient-back-procedure-196.jpg",
+    "archiveRelative": "Павел, врач-анестезиолог/pavel-anesteziolog-doctor-seated-patient-back-procedure-196.avif",
+    "alt": "Врач в маске работает у спины пациентки, которая сидит на операционном столе, наклонившись вперёд",
+    "excluded": false
+  },
+  {
+    "id": 197,
+    "projectSlug": "pavel-anesteziolog",
+    "group": "Общая",
+    "originalRelative": "Павел, врач-анестезиолог/pavel-anesteziolog-doctor-navy-scrubs-desk-spine-model-197.jpg",
+    "archiveRelative": "Павел, врач-анестезиолог/pavel-anesteziolog-doctor-navy-scrubs-desk-spine-model-197.avif",
+    "alt": "Врач в тёмно-синей форме сидит за столом рядом с монитором и анатомической моделью позвоночника",
+    "excluded": false
+  },
+  {
+    "id": 198,
+    "projectSlug": "pavel-anesteziolog",
+    "group": "Общая",
+    "originalRelative": "Павел, врач-анестезиолог/pavel-anesteziolog-doctor-chin-resting-hand-office-portrait-198.jpg",
+    "archiveRelative": "Павел, врач-анестезиолог/pavel-anesteziolog-doctor-chin-resting-hand-office-portrait-198.avif",
+    "alt": "Врач в тёмно-синей форме опирается подбородком на руку за столом с анатомическими моделями",
+    "excluded": false
+  },
+  {
+    "id": 199,
+    "projectSlug": "pavel-anesteziolog",
+    "group": "Общая",
+    "originalRelative": "Павел, врач-анестезиолог/pavel-anesteziolog-doctor-explaining-spine-model-to-patient-199.jpg",
+    "archiveRelative": "Павел, врач-анестезиолог/pavel-anesteziolog-doctor-explaining-spine-model-to-patient-199.avif",
+    "alt": "Врач в белом халате показывает пациентке модель позвонков во время беседы за рабочим столом",
+    "excluded": false
+  },
+  {
+    "id": 200,
+    "projectSlug": "pavel-anesteziolog",
+    "group": "Общая",
+    "originalRelative": "Павел, врач-анестезиолог/pavel-anesteziolog-doctor-blue-shirt-holding-vertebra-model-200.jpg",
+    "archiveRelative": "Павел, врач-анестезиолог/pavel-anesteziolog-doctor-blue-shirt-holding-vertebra-model-200.avif",
+    "alt": "Врач в голубой рубашке держит модель позвонков, сидя за столом рядом с моделью позвоночника",
+    "excluded": false
+  },
+  {
+    "id": 201,
+    "projectSlug": "stomalina",
+    "group": "Интерьер",
+    "originalRelative": "Стомалина/Интерьер/stomalina-waiting-room-armchairs-wall-television-201.jpg",
+    "archiveRelative": "Стомалина/Интерьер/stomalina-waiting-room-armchairs-wall-television-201.avif",
+    "alt": "Зона ожидания «Стомалины» с серыми креслами, настенным телевизором и низкой белой полкой",
+    "excluded": false
+  },
+  {
+    "id": 202,
+    "projectSlug": "stomalina",
+    "group": "Интерьер",
+    "originalRelative": "Стомалина/Интерьер/stomalina-white-medical-room-monitor-cart-window-202.jpg",
+    "archiveRelative": "Стомалина/Интерьер/stomalina-white-medical-room-monitor-cart-window-202.avif",
+    "alt": "Белый кабинет «Стомалины»: медицинская стойка с экранами справа, шкафы и мойка у дальней стены",
+    "excluded": false
+  },
+  {
+    "id": 203,
+    "projectSlug": "stomalina",
+    "group": "Интерьер",
+    "originalRelative": "Стомалина/Интерьер/stomalina-dental-chair-monitor-cart-wide-interior-203.jpg",
+    "archiveRelative": "Стомалина/Интерьер/stomalina-dental-chair-monitor-cart-wide-interior-203.avif",
+    "alt": "Общий вид кабинета «Стомалины» с серым стоматологическим креслом, лампой и стойкой с мониторами",
+    "excluded": false
+  },
+  {
+    "id": 204,
+    "projectSlug": "stomalina",
+    "group": "Интерьер",
+    "originalRelative": "Стомалина/Интерьер/stomalina-medical-monitor-cart-breathing-circuit-204.jpg",
+    "archiveRelative": "Стомалина/Интерьер/stomalina-medical-monitor-cart-breathing-circuit-204.avif",
+    "alt": "Медицинская стойка на колёсах с двумя экранами и дыхательным контуром в белом кабинете «Стомалины»",
+    "excluded": false
+  },
+  {
+    "id": 205,
+    "projectSlug": "stomalina",
+    "group": "Интерьер",
+    "originalRelative": "Стомалина/Интерьер/stomalina-panoramic-xray-unit-room-full-view-205.jpg",
+    "archiveRelative": "Стомалина/Интерьер/stomalina-panoramic-xray-unit-room-full-view-205.avif",
+    "alt": "Панорамный рентгеновский аппарат в отдельном кабинете «Стомалины»; рядом шкаф и стул у окна",
+    "excluded": false
+  },
+  {
+    "id": 206,
+    "projectSlug": "stomalina",
+    "group": "Интерьер",
+    "originalRelative": "Стомалина/Интерьер/stomalina-panoramic-xray-unit-blue-supports-closeup-206.jpg",
+    "archiveRelative": "Стомалина/Интерьер/stomalina-panoramic-xray-unit-blue-supports-closeup-206.avif",
+    "alt": "Верхняя часть панорамного рентгеновского аппарата «Стомалины» с синими опорами и белой колонной",
+    "excluded": false
+  },
+  {
+    "id": 207,
+    "projectSlug": "stomalina",
+    "group": "Интерьер",
+    "originalRelative": "Стомалина/Интерьер/stomalina-aquarium-in-clinic-waiting-area-207.jpg",
+    "archiveRelative": "Стомалина/Интерьер/stomalina-aquarium-in-clinic-waiting-area-207.avif",
+    "alt": "Аквариум и два серых кресла в светлой зоне ожидания Стомалины",
+    "excluded": true
+  },
+  {
+    "id": 208,
+    "projectSlug": "stomalina",
+    "group": "Интерьер",
+    "originalRelative": "Стомалина/Интерьер/stomalina-dental-chair-window-corner-interior-208.jpg",
+    "archiveRelative": "Стомалина/Интерьер/stomalina-dental-chair-window-corner-interior-208.avif",
+    "alt": "Серое стоматологическое кресло «Стомалины» рядом с окном, белой мебелью и настенным монитором",
+    "excluded": false
+  },
+  {
+    "id": 209,
+    "projectSlug": "stomalina",
+    "group": "Интерьер",
+    "originalRelative": "Стомалина/Интерьер/stomalina-dental-chair-instrument-console-front-view-209.jpg",
+    "archiveRelative": "Стомалина/Интерьер/stomalina-dental-chair-instrument-console-front-view-209.avif",
+    "alt": "Стоматологическое кресло «Стомалины» с подголовником, лампой и белой консолью инструментов справа",
+    "excluded": false
+  },
+  {
+    "id": 210,
+    "projectSlug": "stomalina",
+    "group": "Интерьер",
+    "originalRelative": "Стомалина/Интерьер/stomalina-waiting-armchairs-mirrored-wall-wide-view-210.jpg",
+    "archiveRelative": "Стомалина/Интерьер/stomalina-waiting-armchairs-mirrored-wall-wide-view-210.avif",
+    "alt": "Ряд серых кресел в зоне ожидания «Стомалины» напротив телевизора и белой полки с напитками",
+    "excluded": false
+  },
+  {
+    "id": 211,
+    "projectSlug": "stomalina",
+    "group": "Интерьер",
+    "originalRelative": "Стомалина/Интерьер/stomalina-waiting-room-television-refreshment-shelf-211.jpg",
+    "archiveRelative": "Стомалина/Интерьер/stomalina-waiting-room-television-refreshment-shelf-211.avif",
+    "alt": "Телевизор и белая полка с напитками в светлой зоне ожидания «Стомалины», вертикальный ракурс",
+    "excluded": false
+  },
+  {
+    "id": 212,
+    "projectSlug": "stomalina",
+    "group": "Ретушь",
+    "originalRelative": "Стомалина/Ретушь/stomalina-dental-photography-camera-patient-assistant-212.jpg",
+    "archiveRelative": "Стомалина/Ретушь/stomalina-dental-photography-camera-patient-assistant-212.avif",
+    "alt": "Сотрудница «Стомалины» держит фотоаппарат у стоматологического кресла с пациентом; рядом ассистентка",
+    "excluded": false
+  },
+  {
+    "id": 213,
+    "projectSlug": "stomalina",
+    "group": "Ретушь",
+    "originalRelative": "Стомалина/Ретушь/stomalina-staff-gray-suit-reception-clipboard-portrait-213.jpg",
+    "archiveRelative": "Стомалина/Ретушь/stomalina-staff-gray-suit-reception-clipboard-portrait-213.avif",
+    "alt": "Сотрудница «Стомалины» в сером костюме стоит у белой стойки и держит чёрную папку",
+    "excluded": false
+  },
+  {
+    "id": 214,
+    "projectSlug": "stomalina",
+    "group": "Ретушь",
+    "originalRelative": "Стомалина/Ретушь/stomalina-dental-team-patient-lamp-clipboard-214.jpg",
+    "archiveRelative": "Стомалина/Ретушь/stomalina-dental-team-patient-lamp-clipboard-214.avif",
+    "alt": "Сотрудники «Стомалины» беседуют у пациента: мужчина держит лампу, женщина смотрит в папку",
+    "excluded": false
+  },
+  {
+    "id": 215,
+    "projectSlug": "stomalina",
+    "group": "Ретушь",
+    "originalRelative": "Стомалина/Ретушь/stomalina-staff-clipboard-beside-reclining-patient-215.jpg",
+    "archiveRelative": "Стомалина/Ретушь/stomalina-staff-clipboard-beside-reclining-patient-215.avif",
+    "alt": "Сотрудница «Стомалины» в серой форме держит папку рядом с пациенткой в стоматологическом кресле",
+    "excluded": false
+  },
+  {
+    "id": 216,
+    "projectSlug": "stomalina",
+    "group": "Ретушь",
+    "originalRelative": "Стомалина/Ретушь/stomalina-dental-model-toothbrush-patient-discussion-216.jpg",
+    "archiveRelative": "Стомалина/Ретушь/stomalina-dental-model-toothbrush-patient-discussion-216.avif",
+    "alt": "Сотрудник «Стомалины» показывает зубную щётку и модель зубов пациентке; рядом коллега с папкой",
+    "excluded": false
+  },
+  {
+    "id": 217,
+    "projectSlug": "stomalina",
+    "group": "Ретушь",
+    "originalRelative": "Стомалина/Ретушь/stomalina-dental-model-open-jaws-patient-closeup-217.jpg",
+    "archiveRelative": "Стомалина/Ретушь/stomalina-dental-model-open-jaws-patient-closeup-217.avif",
+    "alt": "Крупный план модели зубов в руках сотрудника «Стомалины» рядом с пациенткой в кресле",
+    "excluded": false
+  },
+  {
+    "id": 218,
+    "projectSlug": "stomalina",
+    "group": "Ретушь",
+    "originalRelative": "Стомалина/Ретушь/stomalina-staff-demonstrating-dental-model-to-patient-218.jpg",
+    "archiveRelative": "Стомалина/Ретушь/stomalina-staff-demonstrating-dental-model-to-patient-218.avif",
+    "alt": "Сотрудница «Стомалины» в защитных очках показывает открытую модель зубов пациентке в кресле",
+    "excluded": false
+  },
+  {
+    "id": 219,
+    "projectSlug": "stomalina",
+    "group": "Ретушь",
+    "originalRelative": "Стомалина/Ретушь/stomalina-two-colleagues-clipboard-reclining-patient-219.jpg",
+    "archiveRelative": "Стомалина/Ретушь/stomalina-two-colleagues-clipboard-reclining-patient-219.avif",
+    "alt": "Две сотрудницы «Стомалины» рассматривают папку у стоматологического кресла с лежащим пациентом",
+    "excluded": false
+  },
+  {
+    "id": 220,
+    "projectSlug": "stomalina",
+    "group": "Ретушь",
+    "originalRelative": "Стомалина/Ретушь/stomalina-dental-photographer-ring-flash-team-patient-220.jpg",
+    "archiveRelative": "Стомалина/Ретушь/stomalina-dental-photographer-ring-flash-team-patient-220.avif",
+    "alt": "Сотрудник «Стомалины» держит фотоаппарат с кольцевой вспышкой, за ним коллеги и пациент в кресле",
+    "excluded": false
+  },
+  {
+    "id": 221,
+    "projectSlug": "stomalina",
+    "group": "Ретушь",
+    "originalRelative": "Стомалина/Ретушь/stomalina-dental-camera-review-patient-clinic-team-221.jpg",
+    "archiveRelative": "Стомалина/Ретушь/stomalina-dental-camera-review-patient-clinic-team-221.avif",
+    "alt": "Сотрудник «Стомалины» смотрит на фотоаппарат у сидящего пациента, две коллеги стоят рядом с папкой",
+    "excluded": false
+  },
+  {
+    "id": 222,
+    "projectSlug": "stomalina",
+    "group": "Ретушь",
+    "originalRelative": "Стомалина/Ретушь/stomalina-four-person-team-dental-chair-portrait-222.jpg",
+    "archiveRelative": "Стомалина/Ретушь/stomalina-four-person-team-dental-chair-portrait-222.avif",
+    "alt": "Четыре сотрудника «Стомалины» позируют у стоматологического кресла с фотоаппаратом и папкой",
+    "excluded": false
+  },
+  {
+    "id": 223,
+    "projectSlug": "stomalina",
+    "group": "Ретушь",
+    "originalRelative": "Стомалина/Ретушь/stomalina-two-colleagues-reviewing-clipboard-dental-room-223.jpg",
+    "archiveRelative": "Стомалина/Ретушь/stomalina-two-colleagues-reviewing-clipboard-dental-room-223.avif",
+    "alt": "Два сотрудника «Стомалины» вместе рассматривают чёрную папку на фоне кресла и жалюзи",
+    "excluded": false
+  },
+  {
+    "id": 224,
+    "projectSlug": "stomalina",
+    "group": "Ретушь",
+    "originalRelative": "Стомалина/Ретушь/stomalina-staff-holding-dental-microscope-portrait-224.jpg",
+    "archiveRelative": "Стомалина/Ретушь/stomalina-staff-holding-dental-microscope-portrait-224.avif",
+    "alt": "Сотрудница «Стомалины» в серой форме и перчатках позирует, держась за стоматологический микроскоп",
+    "excluded": false
+  },
+  {
+    "id": 225,
+    "projectSlug": "stomalina",
+    "group": "Ретушь",
+    "originalRelative": "Стомалина/Ретушь/stomalina-staff-dental-instruments-safety-glasses-portrait-225.jpg",
+    "archiveRelative": "Стомалина/Ретушь/stomalina-staff-dental-instruments-safety-glasses-portrait-225.avif",
+    "alt": "Улыбающийся сотрудник «Стомалины» в защитных очках и перчатках держит два стоматологических инструмента",
+    "excluded": false
+  },
+  {
+    "id": 226,
+    "projectSlug": "stomalina",
+    "group": "Ретушь",
+    "originalRelative": "Стомалина/Ретушь/stomalina-staff-showing-open-dental-model-closeup-226.jpg",
+    "archiveRelative": "Стомалина/Ретушь/stomalina-staff-showing-open-dental-model-closeup-226.avif",
+    "alt": "Сотрудник «Стомалины» в очках и перчатках показывает открытую модель зубов перед камерой",
+    "excluded": false
+  },
+  {
+    "id": 227,
+    "projectSlug": "stomalina",
+    "group": "Ретушь",
+    "originalRelative": "Стомалина/Ретушь/stomalina-two-colleagues-headphones-heart-shaped-displays-227.jpg",
+    "archiveRelative": "Стомалина/Ретушь/stomalina-two-colleagues-headphones-heart-shaped-displays-227.avif",
+    "alt": "Два сотрудника «Стомалины» с наушниками на шее держат демонстрационные наборы в форме сердца",
+    "excluded": false
+  },
+  {
+    "id": 228,
+    "projectSlug": "stomalina",
+    "group": "Ретушь",
+    "originalRelative": "Стомалина/Ретушь/stomalina-two-colleagues-dental-chair-crossed-arms-228.jpg",
+    "archiveRelative": "Стомалина/Ретушь/stomalina-two-colleagues-dental-chair-crossed-arms-228.avif",
+    "alt": "Парный портрет сотрудников «Стомалины»: мужчина сидит у кресла, женщина стоит со скрещёнными руками",
+    "excluded": false
+  },
+  {
+    "id": 229,
+    "projectSlug": "stomalina",
+    "group": "Ретушь",
+    "originalRelative": "Стомалина/Ретушь/stomalina-two-staff-masked-patient-dental-chair-229.jpg",
+    "archiveRelative": "Стомалина/Ретушь/stomalina-two-staff-masked-patient-dental-chair-229.avif",
+    "alt": "Две сотрудницы «Стомалины» в масках стоят по сторонам кресла с пациенткой и смотрят вниз",
+    "excluded": false
+  },
+  {
+    "id": 230,
+    "projectSlug": "stomalina",
+    "group": "Ретушь",
+    "originalRelative": "Стомалина/Ретушь/stomalina-dentist-microscope-patient-blue-handles-230.jpg",
+    "archiveRelative": "Стомалина/Ретушь/stomalina-dentist-microscope-patient-blue-handles-230.avif",
+    "alt": "Врач «Стомалины» смотрит в стоматологический микроскоп над пациентом и держит синие рукоятки",
+    "excluded": false
+  },
+  {
+    "id": 231,
+    "projectSlug": "stomalina",
+    "group": "Ретушь",
+    "originalRelative": "Стомалина/Ретушь/stomalina-dentist-microscope-patient-rear-side-view-231.jpg",
+    "archiveRelative": "Стомалина/Ретушь/stomalina-dentist-microscope-patient-rear-side-view-231.avif",
+    "alt": "Работа с микроскопом в «Стомалине», ракурс из-за плеча врача: пациент лежит в кресле",
+    "excluded": false
+  },
+  {
+    "id": 232,
+    "projectSlug": "stomalina",
+    "group": "Ретушь",
+    "originalRelative": "Стомалина/Ретушь/stomalina-two-colleagues-pointing-digital-dental-model-232.jpg",
+    "archiveRelative": "Стомалина/Ретушь/stomalina-two-colleagues-pointing-digital-dental-model-232.avif",
+    "alt": "Сотрудники «Стомалины» обсуждают цифровую модель зубов на экране; женщина указывает на изображение",
+    "excluded": false
+  },
+  {
+    "id": 233,
+    "projectSlug": "stomalina",
+    "group": "Ретушь",
+    "originalRelative": "Стомалина/Ретушь/stomalina-two-colleagues-dental-scanner-monitor-portrait-233.jpg",
+    "archiveRelative": "Стомалина/Ретушь/stomalina-two-colleagues-dental-scanner-monitor-portrait-233.avif",
+    "alt": "Два сотрудника «Стомалины» позируют рядом с экраном модели зубов; мужчина держит ручной сканер",
+    "excluded": false
+  },
+  {
+    "id": 234,
+    "projectSlug": "stomalina",
+    "group": "Ретушь",
+    "originalRelative": "Стомалина/Ретушь/stomalina-two-masked-staff-scanning-patient-teeth-234.jpg",
+    "archiveRelative": "Стомалина/Ретушь/stomalina-two-masked-staff-scanning-patient-teeth-234.avif",
+    "alt": "Два сотрудника «Стомалины» в масках и перчатках держат сканер у пациента в стоматологическом кресле",
+    "excluded": false
+  },
+  {
+    "id": 235,
+    "projectSlug": "stomalina",
+    "group": "Ретушь",
+    "originalRelative": "Стомалина/Ретушь/stomalina-staff-scanner-patient-digital-monitor-smile-235.jpg",
+    "archiveRelative": "Стомалина/Ретушь/stomalina-staff-scanner-patient-digital-monitor-smile-235.avif",
+    "alt": "Улыбающаяся сотрудница «Стомалины» держит сканер у пациента; рядом коллега и экран цифровой модели",
+    "excluded": false
+  },
+  {
+    "id": 236,
+    "projectSlug": "stomalina",
+    "group": "Ретушь",
+    "originalRelative": "Стомалина/Ретушь/stomalina-two-colleagues-clipboard-instruments-clinic-portrait-236.jpg",
+    "archiveRelative": "Стомалина/Ретушь/stomalina-two-colleagues-clipboard-instruments-clinic-portrait-236.avif",
+    "alt": "Два сотрудника «Стомалины» у кресла: женщина держит папку и ручку, мужчина — инструменты в перчатках",
+    "excluded": false
+  },
+  {
+    "id": 237,
+    "projectSlug": "stomalina",
+    "group": "Ретушь",
+    "originalRelative": "Стомалина/Ретушь/stomalina-dental-team-instruments-beside-reclining-patient-237.jpg",
+    "archiveRelative": "Стомалина/Ретушь/stomalina-dental-team-instruments-beside-reclining-patient-237.avif",
+    "alt": "Сотрудник «Стомалины» в перчатках держит инструменты у пациента, за креслом стоит коллега с папкой",
+    "excluded": false
+  },
+  {
+    "id": 238,
+    "projectSlug": "stomalina",
+    "group": "Ретушь",
+    "originalRelative": "Стомалина/Ретушь/stomalina-two-colleagues-clipboard-conversation-dental-room-238.jpg",
+    "archiveRelative": "Стомалина/Ретушь/stomalina-two-colleagues-clipboard-conversation-dental-room-238.avif",
+    "alt": "Два сотрудника «Стомалины» улыбаются друг другу у кресла; мужчина держит папку с документами",
+    "excluded": false
+  },
+  {
+    "id": 239,
+    "projectSlug": "stomalina",
+    "group": "Ретушь",
+    "originalRelative": "Стомалина/Ретушь/stomalina-staff-touching-medical-monitor-stethoscope-239.jpg",
+    "archiveRelative": "Стомалина/Ретушь/stomalina-staff-touching-medical-monitor-stethoscope-239.avif",
+    "alt": "Сотрудник «Стомалины» в очках со стетоскопом касается экрана медицинской стойки в кабинете",
+    "excluded": false
+  },
+  {
+    "id": 240,
+    "projectSlug": "stomalina",
+    "group": "Ретушь",
+    "originalRelative": "Стомалина/Ретушь/stomalina-patient-panoramic-xray-blue-protective-apron-240.jpg",
+    "archiveRelative": "Стомалина/Ретушь/stomalina-patient-panoramic-xray-blue-protective-apron-240.avif",
+    "alt": "Пациент в синем защитном фартуке стоит у панорамного рентгеновского аппарата «Стомалины»",
+    "excluded": false
+  },
+  {
+    "id": 241,
+    "projectSlug": "stomalina",
+    "group": "Сотрудники на белом фоне",
+    "originalRelative": "Стомалина/Сотрудники на белом фоне/stomalina-staff-long-dark-hair-clipboard-portrait-241.jpg",
+    "archiveRelative": "Стомалина/Сотрудники на белом фоне/stomalina-staff-long-dark-hair-clipboard-portrait-241.avif",
+    "alt": "Сотрудница «Стомалины» с длинными тёмными волосами держит чёрную папку на светлом фоне",
+    "excluded": false
+  },
+  {
+    "id": 242,
+    "projectSlug": "stomalina",
+    "group": "Сотрудники на белом фоне",
+    "originalRelative": "Стомалина/Сотрудники на белом фоне/stomalina-staff-adjusting-glasses-white-bow-portrait-242.jpg",
+    "archiveRelative": "Стомалина/Сотрудники на белом фоне/stomalina-staff-adjusting-glasses-white-bow-portrait-242.avif",
+    "alt": "Улыбающаяся сотрудница «Стомалины» в серой форме с белым бантом поправляет очки на светлом фоне",
+    "excluded": false
+  },
+  {
+    "id": 243,
+    "projectSlug": "stomalina",
+    "group": "Сотрудники на белом фоне",
+    "originalRelative": "Стомалина/Сотрудники на белом фоне/stomalina-staff-short-hair-adjusting-bow-portrait-243.jpg",
+    "archiveRelative": "Стомалина/Сотрудники на белом фоне/stomalina-staff-short-hair-adjusting-bow-portrait-243.avif",
+    "alt": "Сотрудница «Стомалины» с короткой стрижкой держится за белый бант на серой форме, светлый фон",
+    "excluded": false
+  },
+  {
+    "id": 244,
+    "projectSlug": "stomalina",
+    "group": "Сотрудники на белом фоне",
+    "originalRelative": "Стомалина/Сотрудники на белом фоне/stomalina-staff-hair-bun-holding-folder-portrait-244.jpg",
+    "archiveRelative": "Стомалина/Сотрудники на белом фоне/stomalina-staff-hair-bun-holding-folder-portrait-244.avif",
+    "alt": "Сотрудница «Стомалины» с собранными в пучок волосами и белым бантом держит чёрную папку",
+    "excluded": false
+  },
+  {
+    "id": 245,
+    "projectSlug": "stomalina",
+    "group": "Сотрудники на белом фоне",
+    "originalRelative": "Стомалина/Сотрудники на белом фоне/stomalina-staff-light-brown-hair-folder-portrait-245.jpg",
+    "archiveRelative": "Стомалина/Сотрудники на белом фоне/stomalina-staff-light-brown-hair-folder-portrait-245.avif",
+    "alt": "Сотрудник «Стомалины» со светло-каштановыми волосами и бородой держит папку на светлом фоне",
+    "excluded": false
+  },
+  {
+    "id": 246,
+    "projectSlug": "stomalina",
+    "group": "Сотрудники на белом фоне",
+    "originalRelative": "Стомалина/Сотрудники на белом фоне/stomalina-staff-smiling-beard-clipboard-watch-portrait-246.jpg",
+    "archiveRelative": "Стомалина/Сотрудники на белом фоне/stomalina-staff-smiling-beard-clipboard-watch-portrait-246.avif",
+    "alt": "Улыбающийся сотрудник «Стомалины» с бородой и часами держит папку двумя руками на светлом фоне",
+    "excluded": false
+  },
+  {
+    "id": 247,
+    "projectSlug": "stomalina",
+    "group": "Сотрудники на белом фоне",
+    "originalRelative": "Стомалина/Сотрудники на белом фоне/stomalina-staff-short-dark-hair-clipboard-portrait-247.jpg",
+    "archiveRelative": "Стомалина/Сотрудники на белом фоне/stomalina-staff-short-dark-hair-clipboard-portrait-247.avif",
+    "alt": "Сотрудник «Стомалины» с короткими тёмными волосами и бородой держит папку перед собой на светлом фоне",
+    "excluded": false
+  },
+  {
+    "id": 248,
+    "projectSlug": "stomalina",
+    "group": "Сотрудники на белом фоне",
+    "originalRelative": "Стомалина/Сотрудники на белом фоне/stomalina-staff-glasses-folder-pen-light-background-248.jpg",
+    "archiveRelative": "Стомалина/Сотрудники на белом фоне/stomalina-staff-glasses-folder-pen-light-background-248.avif",
+    "alt": "Сотрудник «Стомалины» в очках с тёмной оправой держит папку у пояса и ручку в опущенной руке",
+    "excluded": false
+  },
+  {
+    "id": 249,
+    "projectSlug": "stomalina",
+    "group": "Сотрудники на белом фоне",
+    "originalRelative": "Стомалина/Сотрудники на белом фоне/stomalina-staff-blonde-hair-writing-clipboard-portrait-249.jpg",
+    "archiveRelative": "Стомалина/Сотрудники на белом фоне/stomalina-staff-blonde-hair-writing-clipboard-portrait-249.avif",
+    "alt": "Улыбающаяся сотрудница «Стомалины» с прямыми светлыми волосами держит открытую папку и ручку",
+    "excluded": false
+  },
+  {
+    "id": 250,
+    "projectSlug": "stomalina",
+    "group": "Сотрудники на белом фоне",
+    "originalRelative": "Стомалина/Сотрудники на белом фоне/stomalina-staff-orange-stethoscope-clipboard-portrait-250.jpg",
+    "archiveRelative": "Стомалина/Сотрудники на белом фоне/stomalina-staff-orange-stethoscope-clipboard-portrait-250.avif",
+    "alt": "Сотрудник «Стомалины» в очках с оранжевым стетоскопом держит папку и ручку на светлом фоне",
+    "excluded": false
+  },
+  {
+    "id": 251,
+    "projectSlug": "stomalina",
+    "group": "Сотрудники на белом фоне",
+    "originalRelative": "Стомалина/Сотрудники на белом фоне/stomalina-staff-shoulder-length-hair-folder-bracelets-251.jpg",
+    "archiveRelative": "Стомалина/Сотрудники на белом фоне/stomalina-staff-shoulder-length-hair-folder-bracelets-251.avif",
+    "alt": "Сотрудница «Стомалины» с волосами до плеч и браслетами держит чёрную папку на светлом фоне",
+    "excluded": false
+  },
+  {
+    "id": 252,
+    "projectSlug": "stomalina",
+    "group": "Сотрудники на белом фоне",
+    "originalRelative": "Стомалина/Сотрудники на белом фоне/stomalina-staff-dark-curly-hair-smiling-portrait-252.jpg",
+    "archiveRelative": "Стомалина/Сотрудники на белом фоне/stomalina-staff-dark-curly-hair-smiling-portrait-252.avif",
+    "alt": "Улыбающийся сотрудник «Стомалины» с короткими тёмными кудрявыми волосами позирует в серой форме",
+    "excluded": false
+  }
+]

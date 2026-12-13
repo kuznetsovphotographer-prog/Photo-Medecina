@@ -1,0 +1,36 @@
+.preparation-section {
+  margin-top: clamp(56px, 5vw, 84px);
+  padding-top: 0;
+  border-top: 0;
+}
+
+.preparation-section .faq-heading {
+  width: min(100%, 840px);
+}
+
+.preparation-section .preparation-topic {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.preparation-section .preparation-topic-text {
+  display: grid;
+  gap: 5px;
+  min-width: 0;
+}
+
+.preparation-section .preparation-number {
+  display: block;
+  color: var(--blue);
+  font-size: 11px;
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+.preparation-section .preparation-title { min-width: 0; }
+.preparation-section .faq-list summary > svg { flex: 0 0 auto; }
+
+@media (max-width: 767px) {
+  .preparation-section .preparation-topic { gap: 13px; }
+}

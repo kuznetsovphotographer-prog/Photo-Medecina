@@ -1,0 +1,127 @@
+---
+interface Props { onHomepage: boolean }
+const { onHomepage } = Astro.props;
+---
+
+<aside class:list={['browser-storage-notice', { 'notice-on-homepage': onHomepage }]} aria-label="Данные в браузере" hidden>
+  <div class="notice-copy">
+    <p>Для работы сайта мы сохраняем технические данные в вашем браузере.</p>
+    <a href="/privacy/#section-11">Политика обработки персональных данных</a>
+  </div>
+  <button type="button">Понятно</button>
+</aside>
+
+<script>
+  const notice = document.querySelector<HTMLElement>('.browser-storage-notice');
+  const dismiss = notice?.querySelector('button');
+  const key = 'promedphoto:browser-storage-notice';
+  const preview = import.meta.env.DEV && new URLSearchParams(location.search).get('show-notice') === '1';
+
+  if (notice && dismiss) {
+    let dismissed = false;
+    const rememberDismissal = () => {
+      try {
+        localStorage.setItem(key, 'dismissed');
+        return;
+      } catch { /* Fall back to storage for this tab. */ }
+      try {
+        sessionStorage.setItem(key, 'dismissed');
+      } catch { /* The notice can still be dismissed on this page. */ }
+    };
+    const update = () => {
+      if (!preview && !dismissed) {
+        try {
+          dismissed = localStorage.getItem(key) === 'dismissed';
+        } catch { /* Try the tab's storage next. */ }
+        if (!dismissed) {
+          try {
+            dismissed = sessionStorage.getItem(key) === 'dismissed';
+            if (dismissed) rememberDismissal();
+          } catch { /* The notice can still be dismissed on this page. */ }
+        }
+      }
+      notice.hidden = dismissed;
+    };
+
+    dismiss.addEventListener('click', () => {
+      dismissed = true;
+      notice.hidden = true;
+      if (!preview) rememberDismissal();
+    });
+
+    update();
+    window.addEventListener('pageshow', update);
+    window.addEventListener('storage', event => {
+      if (event.key === key && event.newValue === 'dismissed') update();
+    });
+  }
+</script>
+
+<style>
+  .browser-storage-notice {
+    --notice-left: max(12px, env(safe-area-inset-left, 0px));
+    --notice-right: max(12px, env(safe-area-inset-right, 0px));
+    position: fixed;
+    left: var(--notice-left);
+    bottom: max(12px, env(safe-area-inset-bottom, 0px));
+    z-index: 5;
+    width: min(440px, calc(100% - var(--notice-left) - var(--notice-right)));
+    padding: 10px 12px;
+    border: 1px solid #d7e2f3;
+    border-radius: 8px;
+    background: #f7faff;
+    color: #233550;
+    box-shadow: 0 5px 18px rgb(12 34 89 / 12%);
+    font-size: 13px;
+    line-height: 1.45;
+  }
+
+  .browser-storage-notice:not([hidden]) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 12px;
+  }
+
+  @media (min-width: 1200px) {
+    .notice-on-homepage {
+      left: auto;
+      right: 25%;
+    }
+  }
+
+  @media (min-width: 1200px) and (max-height: 799px) {
+    .notice-on-homepage { right: 35%; }
+  }
+
+  .notice-copy p {
+    margin: 0;
+  }
+
+  .notice-copy a {
+    display: inline-block;
+    padding-block: 5px;
+    color: #1749c5;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+
+  .browser-storage-notice button {
+    min-height: 44px;
+    padding-inline: 12px;
+    border: 1px solid transparent;
+    border-radius: 6px;
+    background: var(--blue);
+    color: #fff;
+    font-weight: 650;
+  }
+
+  .browser-storage-notice button:hover {
+    background: #1749c5;
+  }
+
+  .browser-storage-notice :focus-visible {
+    outline: 2px solid #1749c5;
+    outline-offset: 2px;
+  }
+</style>

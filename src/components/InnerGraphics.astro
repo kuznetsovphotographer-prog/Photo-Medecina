@@ -1,0 +1,11 @@
+---
+import ExposureField from './ExposureField';
+import SectionPulse from './SectionPulse.astro';
+import '../styles/inner-graphics.css';
+interface Props { phase?: number; }
+const { phase = .25 } = Astro.props;
+---
+<div class="inner-graphics" aria-hidden="true">
+  <ExposureField tone="light" client:visible />
+  <SectionPulse phase={phase} />
+</div>

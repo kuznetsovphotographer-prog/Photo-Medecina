@@ -1,0 +1,32 @@
+---
+import ContactLinks from './ContactLinks';
+import FooterSocialLinks from './FooterSocialLinks.astro';
+import Icon from './Icon.astro';
+import ExposureField from './ExposureField';
+import MedicalMorph from './MedicalMorph';
+import '../styles/medical-morph.css';
+const inquiryHref = /^\/(privacy|consent)\/?$/.test(Astro.url.pathname) ? '/#zayavka' : '#zayavka';
+import { LEAD_PRIVACY_URL, LEAD_CONSENT_URL } from '../lib/lead';
+---
+<footer class="site-footer" id="kontakty">
+  <ExposureField client:visible />
+  <div class="footer-top container">
+    <div><span class="section-label"><span class="status-dot"></span> Следующий кадр — ваш</span><h2>Покажем клинику<br />с вашей стороны.</h2><p>Расскажите, что хотите снять. <span data-medical-caption-anchor>Предложу формат,</span> обсудим идеи и рассчитаем стоимость.</p><a href={inquiryHref} data-lead class="button button-blue"><span class="button-label">Обсудить съёмку</span><Icon name="diagonal" size={21} /></a></div>
+    <div class="footer-medical-slot"><MedicalMorph client:visible /></div>
+    <div class="footer-contacts"><a href="tel:+79658502552" class="footer-number">+7 965 850-25-52</a><a href="mailto:thealexmay@yandex.ru" class="footer-email">thealexmay@yandex.ru</a><ContactLinks client:idle /><div class="footer-geography"><p class="footer-location">Москва и Московская область<br />Выезд в другие города России</p><FooterSocialLinks /></div></div>
+  </div>
+  <div class="footer-bottom container"><a href="/">Александр Кузнецов © {new Date().getFullYear()}</a><div><a href={LEAD_PRIVACY_URL}>Политика обработки данных</a><a href={LEAD_CONSENT_URL}>Согласие на обработку</a></div><a href="#main-content" class="back-top">Наверх ↑</a></div>
+</footer>
+
+<style>
+  .footer-geography{display:flex;flex-direction:column;align-items:flex-start}
+  .site-footer .footer-geography .footer-location{margin:22px 0 0;color:#aeb7c7}
+  @media(min-width:1200px) and (hover:hover) and (pointer:fine){
+    .footer-geography{flex-direction:row;align-items:center;gap:24px;margin-top:22px}
+    .site-footer .footer-geography .footer-location{margin:0}
+  }
+  @media(max-width:767px){
+    .footer-geography{align-items:center;gap:var(--footer-stack-gap,25px)}
+    .site-footer .footer-geography .footer-location{margin:0}
+  }
+</style>

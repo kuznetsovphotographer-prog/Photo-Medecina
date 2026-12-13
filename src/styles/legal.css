@@ -1,0 +1,58 @@
+.legal-page{padding-block:30px clamp(72px,8vw,130px)}
+.legal-breadcrumbs{display:flex;flex-wrap:wrap;gap:8px 12px;color:#65707e;font-size:13px;line-height:1.6}
+.legal-breadcrumbs a{color:inherit;text-underline-offset:4px}
+.legal-breadcrumbs a:hover{color:var(--blue);text-decoration:underline}
+.legal-heading{max-width:1000px;padding-block:clamp(40px,6vw,82px) 48px}
+.legal-heading h1{font-family:var(--font-heading);font-size:clamp(32px,4.2vw,64px);line-height:1.12;letter-spacing:-.045em;overflow-wrap:break-word}
+.legal-summary{max-width:56ch;margin-top:24px;font-size:18px;line-height:1.65;color:#56616f}
+.legal-edition{display:flex;flex-wrap:wrap;gap:6px 24px;margin-top:24px;color:#65707e;font-size:13px;line-height:1.65}
+.legal-layout{display:grid;grid-template-columns:minmax(220px,280px) minmax(0,760px);gap:clamp(36px,6vw,100px);align-items:start;border-top:1px solid var(--line);padding-top:40px}
+.legal-sidebar{position:sticky;top:28px;min-width:0}
+.legal-documents{display:grid;gap:8px}
+.legal-documents>a{display:flex;align-items:center;min-height:48px;padding:14px 16px;border:1px solid #d6dfed;border-radius:6px;color:#526da6;background:#f5f8ff;font-size:14px;line-height:1.45}
+.legal-documents>a[aria-current]{border-color:var(--blue);background:var(--blue);color:#fff}
+.legal-documents>a:hover{border-color:var(--blue)}
+.legal-toc{margin-top:24px;border-block:1px solid var(--line)}
+.legal-toc summary{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:52px;cursor:pointer;font-size:15px;list-style:none}
+.legal-toc summary::-webkit-details-marker{display:none}
+.legal-toc summary svg{color:var(--blue)}
+.legal-toc[open] summary svg{transform:rotate(45deg)}
+.legal-toc nav{display:grid;padding-bottom:14px}
+.legal-toc nav a{padding-block:9px;color:#56616f;font-size:14px;line-height:1.5}
+.legal-toc nav a:hover{color:var(--blue)}
+.legal-question{margin-top:24px;color:#65707e;font-size:13px;line-height:1.7}
+.legal-question a{display:block;overflow-wrap:anywhere;color:var(--blue);text-decoration:underline;text-underline-offset:4px}
+.legal-body{min-width:0;font-size:16px;line-height:1.8}
+.legal-body>p{margin-bottom:28px}
+.legal-section{scroll-margin-top:32px;padding-block:28px;border-bottom:1px solid var(--line)}
+.legal-section:first-child{padding-top:0}
+.legal-section h2{font-family:var(--font-body);font-size:24px;line-height:1.35;letter-spacing:-.025em;margin-bottom:18px}
+.legal-section p+p,.legal-section p+ul,.legal-section ul+p{margin-top:16px}
+.legal-body ul{list-style:disc;padding-left:22px}
+.legal-body li+li{margin-top:8px}
+.legal-body a{color:var(--blue);text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere}
+.legal-body a:hover{color:#174ac7}
+.legal-storage-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px 20px;
+  margin-bottom: 18px;
+}
+.legal-storage-heading h2 { margin-bottom: 0; }
+.legal-body .legal-home-link {
+  min-height: 44px;
+  gap: 8px;
+  padding: 8px 13px;
+  color: var(--blue);
+  border-color: #cfddfc;
+  background: #f5f8ff;
+  text-decoration: none;
+  font-size: 14px;
+}
+.legal-body .legal-home-link:hover { border-color: var(--blue); }
+.legal-home-link svg { transform: rotate(180deg); }
+.legal-bottom-nav{display:flex;flex-wrap:wrap;gap:20px 32px;padding-top:32px}
+.legal-bottom-nav .text-link{min-height:44px;font-size:15px;text-decoration:none}
+@media(max-width:767px){.legal-page{padding-top:20px}.legal-breadcrumbs{font-size:12px;gap:5px 9px}.legal-heading{padding-block:36px 30px}.legal-heading .section-label{margin-bottom:16px}.legal-heading h1{font-size:32px}.legal-summary{font-size:16px;margin-top:20px}.legal-edition{display:grid;margin-top:20px;font-size:12px}.legal-layout{grid-template-columns:minmax(0,1fr);gap:32px;padding-top:24px}.legal-sidebar{position:static}.legal-documents{grid-template-columns:1fr 1fr;gap:8px}.legal-documents>a{font-size:13px;padding:12px;min-height:66px}.legal-toc{margin-top:16px}.legal-question{margin-top:16px}.legal-body{font-size:16px;line-height:1.75}.legal-section{padding-block:24px}.legal-section h2{font-size:22px}.legal-bottom-nav{display:grid;justify-items:start}}

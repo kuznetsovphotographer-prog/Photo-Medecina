@@ -1,0 +1,45 @@
+---
+import '../styles/section-pulse.css';
+interface Props { phase?: number; }
+const { phase = .25 } = Astro.props;
+const fallback = 'M0 14H246l8-4 6 9 7-15 7 14 8-4H610l8-4 6 9 7-15 7 14 8-4H942l8-4 6 9 7-15 7 14 8-4H1200';
+---
+<div class="section-pulse" data-section-pulse data-phase={phase} aria-hidden="true">
+  <svg viewBox="0 0 1200 28" preserveAspectRatio="none" fill="none" focusable="false">
+    <path class="section-pulse-base" d={fallback} vector-effect="non-scaling-stroke" />
+    <path class="section-pulse-runner" d={fallback} pathLength="1000" vector-effect="non-scaling-stroke" />
+  </svg>
+</div>
+
+<script>
+  document.querySelectorAll<HTMLElement>('[data-section-pulse]').forEach(pulse => {
+    if (pulse.dataset.ready) return;
+    const svg = pulse.querySelector('svg')!;
+    let visible = false;
+    function layout() {
+      const width = pulse.getBoundingClientRect().width;
+      if (width < 1) return;
+      const baseline = 14, beats = width < 720 ? [.5] : [.24, .53, .8];
+      const d = ['M0 ' + baseline];
+      for (const fraction of beats) {
+        const x = width * fraction;
+        d.push(`H${x - 18}L${x - 10} ${baseline - 4}L${x - 4} ${baseline + 5}L${x + 3} ${baseline - 9}L${x + 10} ${baseline + 5}L${x + 18} ${baseline}`);
+      }
+      d.push('H' + width);
+      svg.setAttribute('viewBox', `0 0 ${width} 28`);
+      pulse.querySelectorAll('path').forEach(path => path.setAttribute('d', d.join('')));
+      const length = svg.querySelector('path')!.getTotalLength();
+      const dash = Math.max(32, Math.min(160, 135 / length * 1000));
+      const duration = Math.max(28, length / 58);
+      pulse.style.setProperty('--section-pulse-dash', `${dash} ${1000 - dash}`);
+      pulse.style.setProperty('--section-pulse-duration', `${duration}s`);
+      pulse.style.setProperty('--section-pulse-delay', `${-duration * Number(pulse.dataset.phase || .25)}s`);
+      pulse.dataset.ready = 'true';
+    }
+    const sync = () => pulse.toggleAttribute('data-active', visible && !document.hidden);
+    new ResizeObserver(layout).observe(pulse);
+    new IntersectionObserver(([entry]) => { visible = entry.isIntersecting; sync(); }).observe(pulse);
+    document.addEventListener('visibilitychange', sync);
+    layout();
+  });
+</script>

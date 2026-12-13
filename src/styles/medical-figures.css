@@ -1,0 +1,50 @@
+.medical-figure {
+  --anatomy-paper: #f5f7fa;
+  --anatomy-top: #fff;
+  --anatomy-shade-0: #aeb9c7;
+  --anatomy-shade-1: #c6ced8;
+  --anatomy-shade-2: #dce2e9;
+  --anatomy-shade-3: #edf1f6;
+  --anatomy-hi: #293547;
+  --anatomy-mid: #6e7d91;
+  --anatomy-lo: #9cabc0;
+  --anatomy-faint: #c1cad7;
+  --anatomy-blue: #245ef0;
+  display: block;
+  flex: 0 0 auto;
+  width: 160px;
+  height: 130px;
+  position: relative;
+  isolation: isolate;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.medical-figure-svg { display: block; width: 100%; height: 100%; overflow: visible; }
+.medical-figure-fallback { display:block; width:100%; height:100%; object-fit:contain; }
+.medical-figure-live { position:absolute; inset:0; display:none; }
+.medical-figure[data-state="live"]>.medical-figure-live { display:block; }
+.medical-figure[data-state="live"]>.medical-figure-fallback { visibility:hidden; }
+.medical-figure .iso-fill { fill: var(--anatomy-paper); stroke: none; }
+.medical-figure .iso-top { fill: var(--anatomy-top); stroke: none; }
+.medical-figure .iso-shade { stroke: none; }
+.medical-figure .iso-shade[data-shade="0"] { fill: var(--anatomy-shade-0); }
+.medical-figure .iso-shade[data-shade="1"] { fill: var(--anatomy-shade-1); }
+.medical-figure .iso-shade[data-shade="2"] { fill: var(--anatomy-shade-2); }
+.medical-figure .iso-shade[data-shade="3"] { fill: var(--anatomy-shade-3); }
+.medical-figure .iso-line { fill: none; stroke: var(--anatomy-lo); stroke-width: .6; stroke-linecap: round; stroke-linejoin: round; }
+.medical-figure .iso-line[data-tone="hi"] { stroke: var(--anatomy-hi); }
+.medical-figure .iso-line[data-tone="mid"] { stroke: var(--anatomy-mid); }
+.medical-figure .iso-line[data-tone="faint"] { stroke: var(--anatomy-faint); }
+.medical-figure .iso-line[data-tone="blue"] { stroke: var(--anatomy-blue); }
+.medical-figure .iso-edge { stroke-width: .8; }
+.medical-figure .mf-material--metal { --anatomy-paper:#c4cdd9; --anatomy-top:#eef3fa; --anatomy-shade-0:#8593a6; --anatomy-shade-1:#a2afc0; --anatomy-shade-2:#bac6d6; --anatomy-shade-3:#dce4ef; }
+.medical-figure .mf-material--ink { --anatomy-paper:#243043; --anatomy-top:#445064; --anatomy-shade-0:#121b29; --anatomy-shade-1:#202d40; --anatomy-shade-2:#2a384d; --anatomy-shade-3:#354358; --anatomy-hi:#152135; --anatomy-mid:#4f617c; --anatomy-faint:#61738c; }
+.medical-figure .mf-material--blue { --anatomy-paper:#245ef0; --anatomy-top:#7199ff; --anatomy-shade-0:#173d9c; --anatomy-shade-1:#204ab9; --anatomy-shade-2:#2f65e7; --anatomy-shade-3:#4b7df4; --anatomy-mid:#244fbb; --anatomy-faint:#94b0ff; }
+.medical-figure .mf-material--glass { --anatomy-paper:#263f68; --anatomy-top:#6b8bb5; --anatomy-shade-0:#162a49; --anatomy-shade-1:#243e64; --anatomy-shade-2:#365981; --anatomy-shade-3:#5179a8; --anatomy-mid:#264466; }
+.medical-figure .iso-solid[data-seamless]>.iso-shade,.medical-figure .iso-solid[data-seamless]>.iso-top { stroke-width:.25; stroke-linejoin:round; }
+.medical-figure .iso-solid[data-seamless]>.iso-shade[data-shade="0"] { stroke:var(--anatomy-shade-0); }
+.medical-figure .iso-solid[data-seamless]>.iso-shade[data-shade="1"] { stroke:var(--anatomy-shade-1); }
+.medical-figure .iso-solid[data-seamless]>.iso-shade[data-shade="2"] { stroke:var(--anatomy-shade-2); }
+.medical-figure .iso-solid[data-seamless]>.iso-shade[data-shade="3"] { stroke:var(--anatomy-shade-3); }
+.medical-figure .iso-solid[data-seamless]>.iso-top { stroke:var(--anatomy-top); }
+@media(max-width:767px) { .medical-figure { width:100px; height:90px; } }

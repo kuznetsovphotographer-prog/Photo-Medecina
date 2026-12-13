@@ -1,0 +1,36 @@
+---
+import { faq as mainFaq } from '../data/content';
+import Icon from './Icon.astro';
+import ExposureField from './ExposureField';
+import SectionPulse from './SectionPulse.astro';
+import '../styles/faq.css';
+interface Props { items?: { question: string; answer: string }[]; title?: string; }
+const { items = mainFaq, title = 'До съёмки всё обсудим.' } = Astro.props;
+---
+<section class="faq-section section-space light-graphics-section section-with-pulse" id="voprosy">
+  <SectionPulse phase={.6} />
+  <ExposureField tone="light" client:visible />
+  <div class="container faq-grid">
+    <header class="faq-heading">
+      <span class="section-label">Вопросы и ответы</span>
+      <h2>{title}</h2>
+      <p>Если вашей задачи нет в списке — напишите. Обсудим её отдельно.</p>
+    </header>
+    <div class="faq-list">
+      {items.map((item, index) => <details class="faq-item" data-faq-item>
+        <summary id={`faq-question-${index + 1}`} aria-controls={`faq-answer-${index + 1}`}>
+          <span>{item.question}</span><Icon name="plus" size={22} />
+        </summary>
+        <div class="faq-answer" id={`faq-answer-${index + 1}`} aria-labelledby={`faq-question-${index + 1}`}>
+          <div class="faq-answer-inner"><p>{item.answer}</p></div>
+        </div>
+      </details>)}
+    </div>
+  </div>
+</section>
+
+<script>
+  import { initFaq } from '../scripts/faq';
+  initFaq();
+</script>
+

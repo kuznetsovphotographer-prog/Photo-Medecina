@@ -1,0 +1,6 @@
+/* Official messenger silhouettes inherit the current light or dark contact color. */
+.header-contact-icon{display:block;flex:none}
+.quick-contact-mark>.header-contact-icon{width:22px;height:22px}
+.quick-contact-panel .quick-contact-order{color:var(--blue,#245ef0);font-weight:550}
+.navigation-contacts a{gap:9px}
+.navigation-contacts>div{flex-wrap:wrap;gap:12px 20px}

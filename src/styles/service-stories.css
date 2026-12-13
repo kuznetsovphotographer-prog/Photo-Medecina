@@ -1,0 +1,210 @@
+.service-stories-section {
+  font-family: 'Golos Text', var(--font-body), sans-serif;
+}
+
+.service-stories-section .section-intro h2 { font-family: inherit; }
+.service-stories-section .section-intro { grid-template-columns: minmax(0, 53fr) minmax(0, 42fr); column-gap: 5%; }
+.service-stories-section .section-intro > p { width: 100%; max-width: 620px; justify-self: center; }
+
+.service-stories {
+  --service-story-gap: clamp(64px, 6.325vw, 106px);
+  display: grid;
+  gap: 0;
+}
+
+.service-story {
+  display: grid;
+  grid-template-columns: minmax(0, 53fr) minmax(0, 42fr);
+  grid-template-areas: 'image copy';
+  align-items: center;
+  column-gap: 5%;
+  min-width: 0;
+}
+
+.service-story-reverse {
+  grid-template-columns: minmax(0, 42fr) minmax(0, 53fr);
+  grid-template-areas: 'copy image';
+}
+
+.service-story-photo.service-photo {
+  grid-area: image;
+  width: 100%;
+  height: auto;
+  min-width: 0;
+  aspect-ratio: 3 / 2;
+  border-radius: 8px;
+  background: var(--surface);
+}
+
+.service-story-photo > img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  aspect-ratio: 3 / 2 !important;
+  object-fit: cover;
+  object-position: 50% 35%;
+}
+
+.service-story-photo:focus-visible { outline-offset: 5px; }
+
+.service-story-copy {
+  grid-area: copy;
+  min-width: 0;
+  width: 100%;
+  max-width: 620px;
+  justify-self: center;
+}
+
+.service-story-heading {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 16px;
+  margin-bottom: 14px;
+}
+
+.service-story-heading h3 {
+  flex: 0 1 auto;
+  min-width: 0;
+  font-family: inherit;
+  font-size: clamp(30px, 2.6vw, 44px);
+  font-weight: 450;
+  line-height: 1.12;
+  letter-spacing: -.04em;
+  text-wrap: balance;
+}
+
+.service-story-heading .medical-figure {
+  width: 112px;
+  height: auto;
+  aspect-ratio: 320 / 260;
+  flex: 0 0 112px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: default;
+}
+
+.service-story-intro {
+  max-width: 52ch;
+  color: #56616f;
+  font-size: clamp(16px, 1.2vw, 18px);
+  line-height: 1.65;
+}
+
+.service-story-points { margin-top: 22px; }
+.service-story-point { border-bottom: 1px solid rgba(173, 187, 208, .48); }
+.service-story-point:first-child { border-top: 1px solid rgba(173, 187, 208, .48); }
+
+.service-story-point summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  min-height: 54px;
+  padding: 14px 2px;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.45;
+  list-style: none;
+  cursor: pointer;
+  border-radius: 3px;
+  transition: color 180ms;
+}
+
+.service-story-point summary::-webkit-details-marker { display: none; }
+.service-story-point summary::marker { content: ''; }
+.service-story-point summary > span { min-width: 0; }
+.service-story-point summary > svg {
+  color: var(--blue);
+  flex: 0 0 auto;
+  transition: transform 420ms cubic-bezier(.22, .61, .36, 1);
+}
+.service-story-point[open] summary > svg,
+.service-story-point[data-faq-open='true'] summary > svg { transform: rotate(45deg); }
+.service-story-point[data-faq-open='false'] summary > svg { transform: none; }
+.service-story-point summary:hover { color: var(--blue); }
+.service-story-point summary:focus-visible { outline-offset: 3px; }
+
+.service-story-point .faq-answer {
+  padding: 0;
+  color: #65707e;
+  font-size: 14px;
+  line-height: 1.65;
+}
+.service-story-point .faq-answer-inner { padding: 0 26px 17px 2px; }
+.service-story-point .faq-answer p { max-width: 55ch; }
+.service-story-copy .service-story-link { margin-top: 24px; font-size: 15px; }
+
+@media (max-width: 767px), (min-width: 768px) and (pointer: fine) {
+  .service-story-link-label { display: inline-block; transform-origin: left center; }
+  .service-story-link > svg { flex: none; color: var(--blue); }
+  .service-story-link[data-link-cue='playing'] .service-story-link-label {
+    animation: service-link-label-cue 5s cubic-bezier(.22, .61, .36, 1) var(--service-link-cue-delay, 0ms) infinite;
+  }
+  .service-story-link[data-link-cue='playing'] > svg {
+    animation: service-link-arrow-cue 5s cubic-bezier(.22, .61, .36, 1) var(--service-link-cue-delay, 0ms) infinite;
+  }
+}
+@media (min-width: 768px) and (pointer: fine) {
+  .service-story-copy .service-story-link { position: relative; border-bottom-color: transparent; }
+  .service-story-link::after {
+    content: ''; position: absolute; left: 0; bottom: -1px;
+    width: 100%; height: 1px; background: currentColor; opacity: .65;
+    transform: scaleX(.78); transform-origin: left center;
+  }
+  .service-story-link[data-link-cue='playing']::after {
+    animation: service-link-line-cue 5s cubic-bezier(.22, .61, .36, 1) var(--service-link-cue-delay, 0ms) infinite;
+  }
+}
+@keyframes service-link-label-cue {
+  0%, 27.6%, 100% { transform: scale(1); color: inherit; }
+  11.592% { transform: scale(1.035); color: var(--blue); }
+}
+@keyframes service-link-arrow-cue {
+  0%, 27.6%, 100% { transform: translate(0, 0) scale(1); }
+  11.592% { transform: translate(3px, -3px) scale(1.16); }
+}
+@keyframes service-link-line-cue {
+  0%, 27.6%, 100% { transform: scaleX(.78); background: currentColor; opacity: .65; }
+  11.592% { transform: scaleX(1); background: var(--blue); opacity: 1; }
+}
+
+@media (max-width: 959px) {
+  .service-stories-section .section-intro { grid-template-columns: minmax(0, 1fr); gap: 21px; }
+  .service-stories-section .section-intro > p { max-width: none; justify-self: start; }
+  .service-story,
+  .service-story-reverse {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: 'image' 'copy';
+    row-gap: 24px;
+  }
+  .service-story-copy { max-width: none; }
+  .service-story-heading h3 { font-size: 34px; }
+  .service-story-heading .medical-figure { width: 104px; height: auto; flex-basis: 104px; }
+  .service-story-intro { max-width: 60ch; }
+}
+
+@media (max-width: 600px) {
+  .service-stories { --service-story-gap: 60px; }
+  .service-story { row-gap: 18px; }
+  .service-story-photo.service-photo { border-radius: 6px; }
+  .service-story-heading { gap: 12px; margin-bottom: 10px; }
+  .service-story-heading h3 { font-size: 29px; }
+  .service-story-heading .medical-figure { width: 86px; height: auto; flex-basis: 86px; }
+  .service-story-intro { font-size: 16px; line-height: 1.6; }
+  .service-story-points { margin-top: 19px; }
+  .service-story-point summary { gap: 14px; min-height: 54px; font-size: 14px; }
+  .service-story-point .faq-answer { font-size: 14px; }
+  .service-story-copy .service-story-link { margin-top: 22px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .service-story-link[data-link-cue='playing'] .service-story-link-label,
+  .service-story-link[data-link-cue='playing'] > svg,
+  .service-story-link[data-link-cue='playing']::after { animation: none; }
+  .service-story-point summary,
+  .service-story-point summary > svg { transition: none; }
+}

@@ -1,0 +1,15 @@
+/* Shared circular feedback follows the interaction on prointeriors.ru. */
+.motion-control{position:relative;isolation:isolate;overflow:visible}
+.motion-control>.motion-ring{position:absolute;inset:0;width:100%!important;height:100%!important;transform:rotate(-90deg);pointer-events:none;flex:none}
+.motion-ring circle{fill:none;opacity:0;stroke:currentColor;stroke-dasharray:1;stroke-dashoffset:1;stroke-linecap:butt;stroke-width:1.2;transition:opacity 100ms ease,stroke-dashoffset 650ms cubic-bezier(.2,.75,.2,1)}
+.motion-control:not(.floating-contact):is(:focus-visible,:active) .motion-ring circle{opacity:1;stroke-dashoffset:0}
+@media(hover:hover){.motion-control:not(.floating-contact):hover .motion-ring circle{opacity:1;stroke-dashoffset:0}}
+.floating-contact[aria-expanded="true"]{color:var(--blue)}
+.floating-contact[aria-expanded="true"] .motion-ring circle{opacity:1;stroke-dashoffset:0}
+.quick-contact__phone-mark{transform-box:view-box;transform-origin:50% 66%}
+.quick-contact__phone-mark *{vector-effect:non-scaling-stroke}
+.quick-contact__phone-mark.is-ringing{animation:quick-contact-phone-ring 680ms cubic-bezier(.2,.75,.2,1) 1}
+.phone-motion:focus-visible .quick-contact__phone-mark{animation:quick-contact-phone-ring 1180ms cubic-bezier(.2,.75,.2,1) infinite}
+@media(hover:hover) and (pointer:fine){.phone-motion:hover .quick-contact__phone-mark{animation:quick-contact-phone-ring 1180ms cubic-bezier(.2,.75,.2,1) infinite}}
+@keyframes quick-contact-phone-ring{0%,55%,100%{transform:rotate(0deg) translateX(0)}8.7%{transform:rotate(-12deg) translateX(-.7px)}17.4%{transform:rotate(11deg) translateX(.7px)}26.1%{transform:rotate(-8deg) translateX(-.45px)}34.8%{transform:rotate(6deg) translateX(.35px)}43.5%{transform:rotate(-3deg) translateX(-.2px)}}
+@media(prefers-reduced-motion:reduce){.motion-ring circle{transition:none}.quick-contact__phone-mark,.phone-motion:hover .quick-contact__phone-mark,.phone-motion:focus-visible .quick-contact__phone-mark{animation:none!important;transform:none!important}}

@@ -1,0 +1,9 @@
+---
+import Icon from './Icon.astro';
+import '../styles/inner-graphics.css';
+interface Props { name: string; size?: number; class?: string; }
+const { name, size = 25, class: className } = Astro.props;
+---
+<span class:list={['animated-glyph', className]} data-glyph={name} style={`--glyph-size:${size}px`} aria-hidden="true">
+  <Icon name={name} size={size} />
+</span>

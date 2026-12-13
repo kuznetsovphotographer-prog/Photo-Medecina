@@ -1,0 +1,55 @@
+.pricing-section .price-grid{align-items:start}
+.pricing-section .price-card{position:relative;isolation:isolate;padding:28px;min-width:0;cursor:pointer;transform-origin:top left;transition:transform .36s cubic-bezier(.2,.7,.2,1),border-color .25s,box-shadow .25s}
+.pricing-section .price-card::before{content:'';position:absolute;inset:-1px;padding:1px;border-radius:inherit;background:linear-gradient(125deg,#245ef0 2%,#8daaff 38%,#72cbd8 68%,#3468f3 98%);mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);mask-composite:exclude;opacity:0;pointer-events:none;transition:opacity .3s}
+.pricing-section .price-card:focus-within::before,.pricing-section .price-card:has([data-faq-open=true])::before{opacity:1}
+.pricing-section .price-card::after{content:'';position:absolute;z-index:-1;inset:0;border-radius:inherit;background:linear-gradient(125deg,rgba(36,94,240,.01) 12%,rgba(36,94,240,.065));opacity:0;pointer-events:none;transition:opacity .3s}
+.pricing-section .price-card:focus-within::after,.pricing-section .price-card:has([data-faq-open=true])::after{opacity:1}
+@media(hover:hover){.pricing-section .price-card:hover::before,.pricing-section .price-card:hover::after{opacity:1}.pricing-section .price-card:hover{z-index:1;transform:scale(1.025);border-color:transparent;box-shadow:0 8px 32px #245ef00c}}
+.pricing-section .price-card-top h3{font-size:22px;font-weight:550}
+.pricing-section .price-card-top>span{display:inline-flex;align-items:center;gap:7px;white-space:nowrap;font-size:15px;color:#56616f}
+.pricing-section .price-card-top>span svg{color:var(--blue)}
+.pricing-section .price-value{font-size:clamp(36px,2.8vw,50px);font-weight:550;margin-top:28px}
+.pricing-section .price-description{min-height:3.3em;margin-top:16px;color:#56616f;font-size:17px;line-height:1.6}
+.price-deliverables{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:12px;margin-block:28px;border-block:1px solid #dce1e7;padding-block:22px}
+.price-deliverables>div{display:flex;flex-direction:column;gap:8px;min-width:0}
+.price-deliverables>div+div{padding-left:16px;border-left:1px solid #dce1e7}
+.price-deliverables dt{color:#56616f;font-size:14px;line-height:1.45}
+.price-deliverables dd{font-size:15px;white-space:nowrap;line-height:1.2}
+.price-deliverables strong{font-size:30px;font-weight:550;font-variant-numeric:tabular-nums;letter-spacing:-.035em}
+.pricing-section .price-card .button{font-size:16px;min-height:54px;background:transparent;color:#101b2d;border-color:#dce1e7}
+.pricing-section .price-card .button:is(:hover,:focus-visible,:active){background:#245ef0;color:#fff;border-color:#245ef0}
+.price-disclosure{margin:0 0 20px;border:0}
+.price-disclosure summary{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:44px;padding:8px 0;color:#245ef0;font-size:16px;font-weight:550;line-height:1.45;list-style:none;cursor:pointer}
+.price-disclosure summary::-webkit-details-marker{display:none}
+.price-disclosure summary::marker{content:''}
+.price-disclosure summary>svg{flex:none;transition:transform .42s cubic-bezier(.22,.61,.36,1)}
+.price-disclosure summary:focus-visible{outline:2px solid #245ef0;outline-offset:4px;border-radius:3px}
+.price-disclosure-close{display:none}
+.price-disclosure[open] .price-disclosure-open{display:none}
+.price-disclosure[open] .price-disclosure-close{display:inline}
+.price-disclosure[open] summary>svg{transform:rotate(45deg)}
+.price-disclosure[data-faq-open=false] .price-disclosure-open{display:inline}
+.price-disclosure[data-faq-open=false] .price-disclosure-close{display:none}
+.price-disclosure[data-faq-open=false] summary>svg{transform:none}
+.pricing-section .price-expanded{padding:0;color:#56616f;font-size:15px;line-height:1.65}
+.price-expanded-content{padding-top:16px}
+.pricing-section .price-expanded ul{display:grid;gap:20px;margin:0}
+.pricing-section .price-expanded li{display:grid;grid-template-columns:21px minmax(0,1fr);align-items:start;gap:11px;font-size:15px;line-height:1.65}
+.pricing-section .price-expanded li>svg{color:#245ef0;margin-top:3px}
+.price-expanded h4{font-size:15px;font-weight:550;line-height:1.45;color:#101b2d;margin:0 0 6px}
+.price-expanded p{font-size:15px;line-height:1.65}
+.price-expanded .price-extra-note{font-size:13px;color:#65707e;border-top:1px solid #dce1e7;margin-top:20px;padding-top:14px}
+.price-included{display:flex;flex-wrap:wrap;align-items:center;gap:14px 32px;margin-top:24px;padding:20px 0;border-bottom:1px solid #dce1e7}
+.price-included>p{color:#65707e;font-size:14px}
+.price-included>span{display:flex;align-items:center;gap:10px;font-size:16px;line-height:1.5}
+.price-included svg,.pricing-section .price-details h3 svg{color:var(--blue);flex:none}
+.pricing-section .price-details{gap:32px;margin-top:30px}
+.pricing-section .price-details h3{display:flex;align-items:center;gap:10px;font-size:17px;font-weight:550;margin-bottom:12px}
+.pricing-section .price-details p{font-size:16px;line-height:1.7;color:#56616f}
+.pricing-section .price-card.price-featured,.pricing-section .price-card.price-featured:hover{border-color:#245ef0;box-shadow:.85px .85px 0 #759bff,1.7px 1.7px 0 #4d7df5,2.55px 2.55px 0 #245ef0,5px 7px 16px #245ef00d}
+.pricing-section .price-card.price-featured{background:linear-gradient(135deg,#fff 38%,#f4f7ff 100%)}
+.pricing-section .price-featured .button{background:#245ef0;color:#fff;border-color:#245ef0}
+.pricing-section .price-featured .button:is(:hover,:focus-visible,:active){background:#e8efff;color:#526da6;border-color:#d5e1fc}
+@media(min-width:768px) and (max-width:1050px){.pricing-section .price-card{padding:20px}.pricing-section .price-card-top{flex-wrap:wrap}.pricing-section .price-description{min-height:5em}.price-deliverables{grid-template-columns:1fr;gap:16px}.price-deliverables>div+div{padding:0;border-left:0}}
+@media(max-width:767px){.pricing-section .price-card{padding:26px 24px}.pricing-section .price-description{min-height:0;font-size:17px}.price-included{display:grid;gap:15px}.pricing-section .price-details{gap:26px}.pricing-section .price-card-top>span{font-size:14px}.price-deliverables{margin-block:24px}.pricing-section .price-details p{font-size:16px}}
+@media(prefers-reduced-motion:reduce){.pricing-section .price-card,.pricing-section .price-card::before,.pricing-section .price-card::after,.price-disclosure summary>svg{transition:none}.pricing-section .price-card:hover{transform:none}}

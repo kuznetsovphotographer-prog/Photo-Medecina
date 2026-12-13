@@ -8,7 +8,7 @@ import {
 } from 'libphonenumber-js/min';
 import countryNames from '../data/country-names.json' with { type: 'json' };
 
-export const LEAD_ENDPOINT = 'https://functions.yandexcloud.net/d4efp1mug81s92flsuep';
+export const LEAD_ENDPOINT = 'https://api.photoprobiz.ru/lead-medical';
 export const LEAD_CONSENT_VERSION = '2026-11-18-medical-postbox-1';
 export const LEAD_SUCCESS_KEY = 'photoprobiz:lead-success';
 export const LEAD_PRIVACY_URL = '/privacy/';

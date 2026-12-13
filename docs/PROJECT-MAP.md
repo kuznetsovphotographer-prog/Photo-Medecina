@@ -4,6 +4,17 @@
 файлы для конкретной задачи, не перечитывая весь проект. Подробности передачи:
 `../ПЕРЕДАЧА_ПРОЕКТА_АГЕНТУ.md`.
 
+## Рабочий хостинг и публикация
+
+С 21 ноября 2026 года promedphoto.ru обслуживает Yandex Object Storage, DNS —
+Yandex Cloud DNS. Сборку готовят из `D:\Antigravity\Sites\Medecina` командой
+`npm.cmd run build` с `SEO_MODE=production` и `SITE_URL=https://promedphoto.ru`.
+Содержимое `dist/` загружают в корень [бакета promedphoto.ru](https://console.yandex.cloud/folders/b1glondcnskhinn14pk3/storage/buckets/promedphoto.ru).
+Путь формы — `https://api.photoprobiz.ru/lead-medical`. GitHub Pages относится к
+истории выпусков. [Текущий порядок публикации](../README.md#публикация-promedphotoru-в-яндекс-облаке).
+
+## История проекта
+
 27.10.2026 сайт опубликован на `https://promedphoto.ru/` с HTTPS. Форма → отдельная
 медицинская YDB → общая CRM и уведомление Telegram проверены реальной отправкой
 вымышленных данных. Текущие версии, подтверждения и состояние мониторинга:
@@ -27,8 +38,8 @@
 03.11.2026 Яндекс Вебмастер подтвердил права владельца по метатегу. 10 из 14
 поисковых страниц поставлены в очередь переобхода. Статус карты и оставшиеся
 адреса указаны в [плане индексации](SEARCH-INDEXING.md#статус-яндекс-вебмастера-на-3-ноября-2026).
-[Проверка HTTPS и случая Билайна](HTTPS-AND-BEELINE.md): Enforce HTTPS включён,
-сертификат действителен; причина ERR_CONNECTION_CLOSED в мобильной сети не установлена.
+[Историческая проверка HTTPS и случая Билайна](HTTPS-AND-BEELINE.md) относится
+к хостингу GitHub Pages.
 
 ## Страницы сайта
 
@@ -88,7 +99,7 @@ Commit `f9945f2` от 07.11.2026 убирает подсказку со стре
 | Лёгкая тень на фотографиях, опубликована 28.10 | `src/styles/media-previews.css`; выбрана из отдельного локального `output/photo-depth-lab/index.html`. История и резервная копия: `docs/LOCAL-PHOTO-DEPTH.md`. |
 | Четыре вращающихся медицинских объекта у заголовка подвала | `src/components/MedicalMorph.tsx`, `src/lib/medical-morph.ts`, `src/styles/medical-morph.css`; подключение и якорь подписи в `Footer.astro`. Компьютерные подписи, компактный iPad без подписей и удаление остановки опубликованы: `docs/RELEASE-2026-10-28-FOOTER-POLISH.md`. Скрыты ниже 1024 px. |
 | Подготовка изображений | `scripts/prepare-assets.py`, `refresh-project-photos.py`, `migrate-photo-seo.py` |
-| Подготовка GitHub Pages | `scripts/prepare-github-pages.mjs` — выходные копии в `output/` |
+| Публикация сайта | [README.md](../README.md#публикация-promedphotoru-в-яндекс-облаке); корневая сборка `dist/` для Yandex Object Storage |
 | Индексация и подтверждение домена | `docs/SEARCH-INDEXING.md`, `scripts/audit-search-readiness.mjs`, `prepare-site-verification.mjs`; подготовленный архив в output. Файлы подтверждения выдаются кабинетами владельца. |
 
 Оригиналы находятся в `Оригинальные фото/`, промежуточные AVIF — в `Avif/` и
@@ -101,7 +112,8 @@ Commit `f9945f2` от 07.11.2026 убирает подсказку со стре
 ```mermaid
 flowchart LR
   Form[LeadForm / LeadDialog] --> Client[src/lib/lead.ts]
-  Client --> New[Yandex Function d4efp1mug81s92flsuep]
+  Client --> Gateway[Yandex API Gateway /lead-medical]
+  Gateway --> New[Yandex Function d4efp1mug81s92flsuep]
   New -->|Атомарно: lead, consent, задание| DB[(Отдельная медицинская YDB)]
   CRM[Существующая CRM d4e5ur2fo156lrcve6id] --> DB
   DB --> Sender[Закрытая функция postbox.drain]
@@ -115,7 +127,7 @@ flowchart LR
 commit `779804138834a06901194cd3cf3c38f92f311a3b`, Pages run `44308344468` success.
 Синтетическая заявка `317e6faa-7511-46e1-944d-9b5e6aa31277` сохранена с согласием
 и outbox; Delivery в 15:57:48 МСК, письмо и открытие защищённой CRM-карточки подтверждены.
-[Текущее состояние выпуска](POSTBOX-RELEASE-2026-11-18.md).
+[Отчёт о выпуске Postbox](POSTBOX-RELEASE-2026-11-18.md).
 Секреты и персональные данные не входят в Graphify.
 
 | Подсистема | Код | Документ / проверка |
@@ -129,8 +141,9 @@ commit `779804138834a06901194cd3cf3c38f92f311a3b`, Pages run `44308344468` succe
 | Локальный стенд CRM | `integration/crm/preview-server.cjs` | `npm.cmd run preview` из `integration/crm`; вымышленные данные |
 | Ресурсы и результаты диагностики | `docs/DOMAIN-AND-LEADS.md`, `integration/README.md` | Исторические сведения сверять перед выпуском |
 
-В `src/lib/lead.ts` отдельный endpoint `d4efp1mug81s92flsuep`, опубликованная версия
-согласия — `2026-11-18-medical-postbox-1`; сервер принимает также
+В `src/lib/lead.ts` публичный адрес формы `https://api.photoprobiz.ru/lead-medical`.
+Он ведёт через API Gateway к функции `d4efp1mug81s92flsuep`. Версия
+согласия в форме — `2026-11-18-medical-postbox-1`, сервер принимает также
 `2026-10-27-medical-1` для уже открытых форм. Результаты — в отчёте Postbox.
 Исторические тайм-ауты YDB при повторной проверке не
 воспроизвелись. После будущих изменений проверять фактический production заново.

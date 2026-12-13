@@ -1,0 +1,73 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Photo from '../../components/Photo.astro';
+import Icon from '../../components/Icon.astro';
+import Pricing from '../../components/Pricing.astro';
+import Inquiry from '../../components/Inquiry.astro';
+import Faq from '../../components/Faq.astro';
+import Preparation from '../../components/Preparation.astro';
+import MedicalFigure from '../../components/MedicalFigure';
+import InnerGraphics from '../../components/InnerGraphics.astro';
+import AnimatedGlyph from '../../components/AnimatedGlyph.astro';
+import { services, projects, type Service } from '../../data/content';
+import { imageUrl, pairedGalleryItems, photoById, photoSrcset, projectGalleryPhotos, photoFraming } from '../../lib/photos';
+export function getStaticPaths() { return services.map(service => ({ params: { slug: service.slug }, props: { service } })); }
+interface Props { service: Service; }
+const { service } = Astro.props;
+const matchingProjects = projects.filter(project => service.projectSlugs.includes(project.slug));
+const related = (matchingProjects.length === 1 ? matchingProjects : pairedGalleryItems(matchingProjects)).map(project => ({
+  ...project,
+  collectionKey: `project-${project.slug}`,
+  collectionPhotos: projectGalleryPhotos(project.slug),
+})).filter(project => project.collectionPhotos.length > 0);
+const galleryCollections = Object.fromEntries(related.map(project => [project.collectionKey, project.collectionPhotos.map(photo => ({
+  src: imageUrl(photo.src),
+  srcset: photoSrcset(photo, false),
+  thumb: imageUrl(photo.thumbSrc),
+  caption: photo.alt,
+  width: photo.width,
+  height: photo.height,
+  position: photoFraming(photo)?.position,
+  previewFit: photoFraming(photo)?.fit,
+}))]));
+const galleryPhotos = pairedGalleryItems(service.imageIds.slice(1).map(photoById));
+const description = `${service.title} в Москве. ${service.lead} Примеры работ, подготовка, стоимость и ответы на вопросы. Александр Кузнецов.`;
+const detailGlyphs: Record<string, string[]> = {
+  'portrety-vrachey': ['focus', 'camera', 'planning'],
+  'komandnaya-semka': ['focus', 'discussion', 'retouch'],
+  'reklamnaya-semka': ['discussion', 'focus', 'screen'],
+  'oborudovanie': ['focus', 'camera', 'hand'],
+  'interery': ['screen', 'focus', 'camera'],
+  'studiynaya-semka': ['discussion', 'focus', 'document'],
+};
+---
+<BaseLayout title={`${service.title} в Москве — Александр Кузнецов`} description={description} breadcrumbs={[{ name: service.shortTitle, href: `/uslugi/${service.slug}/` }]} schema={{ '@type': 'Service', name: service.title, description: service.lead, areaServed: ['Москва', 'Московская область', 'Россия'], provider: { '@type': 'Person', name: 'Александр Кузнецов' } }}>
+  <section class="inner-hero container"><nav class="breadcrumbs" aria-label="Хлебные крошки"><a href="/">Главная</a><span aria-hidden="true">/</span><a href="/#uslugi">Услуги</a><span aria-hidden="true">/</span><span>{service.shortTitle}</span></nav><div class="inner-hero-grid"><div><div class="service-hero-label"><span class="section-label">Фотосъёмка для клиник</span><MedicalFigure service={service.slug} client:visible /></div><h1>{service.title}</h1><p class="inner-lead">{service.lead}</p><a href="#zayavka" data-lead class="button button-blue"><span class="button-label">Заказать съёмку</span><Icon name="diagonal" size={21} /></a></div><Photo id={service.imageIds[0]} class="hero-photo-link" imageClass="inner-cover" gallery={`service-${service.slug}`} eager sizes="(min-width: 1024px) 50vw, 100vw" /></div></section>
+  <section class="service-description section-space container"><div class="editorial-grid"><h2>Какую задачу<br />решают фотографии</h2><div class="service-description-content"><p class="large-copy">{service.description}</p><ul class="uses-list">{service.uses.map(use => <li><Icon name="check" size={20} />{use}</li>)}</ul></div></div></section>
+  <section class="service-gallery-section container"><div class="service-gallery-title glyph-trigger"><AnimatedGlyph name="camera" /><h2 class="gallery-heading">В кадре</h2></div><div class="service-gallery">{galleryPhotos.map(photo => <Photo photo={photo} class={photo.id === 177 ? 'service-photo-skull' : ''} gallery={`service-${service.slug}`} sizes="(min-width: 768px) 46vw, 100vw" />)}</div></section>
+  <section class="service-detail-section section-space inner-graphic-section">
+    <InnerGraphics phase={.38} />
+    <div class="container">
+      <div class="detail-grid">{service.details.map((detail, i) => <article class="glyph-trigger"><div class="service-detail-heading"><AnimatedGlyph name={detailGlyphs[service.slug]?.[i] || 'focus'} /><h2>{detail.title}</h2></div><p>{detail.text}</p></article>)}</div>
+      <Preparation items={service.preparation} />
+    </div>
+  </section>
+  {related.length > 0 && <section class="related-section section-space container"><div class="section-intro"><h2>Посмотреть<br />полные серии</h2><p>Больше фотографий и разные задачи в рамках одной съёмки.</p></div>{related.length === 1 ? related.map(project => <a class="related-collection-link glyph-trigger" href={imageUrl(project.collectionPhotos[0].src)} data-gallery-collection={project.collectionKey} aria-label={`Открыть полную фотосерию «${project.name}»`}><AnimatedGlyph name="camera" size={23} /><span><strong>Полная серия «{project.name}»</strong><small>{project.collectionPhotos.length} фото</small></span><Icon name="diagonal" size={20} /></a>) : <div class="related-grid">{related.map(project => <a class="related-card" href={imageUrl(project.collectionPhotos[0].src)} data-gallery-collection={project.collectionKey} aria-label={`Открыть полную фотосерию «${project.name}»`}><span class="related-photo"><Photo id={project.coverId} card sizes="(min-width: 768px) 45vw, 100vw" /><span class="image-corner"><Icon name="diagonal" size={24} /></span></span><span class="related-caption"><strong>{project.name}</strong></span><p>{project.subtitle}</p></a>)}</div>}<script type="application/json" data-gallery-collections set:html={JSON.stringify(galleryCollections).replace(/</g, '\\u003c')} /></section>}
+  <Pricing compact />
+  <Inquiry />
+  <Faq items={service.faq} title="Об этом формате" />
+  <section class="other-services container"><h2>Другие направления съёмки</h2><div>{services.filter(item => item.slug !== service.slug).map(item => <a href={`/uslugi/${item.slug}/`}>{item.shortTitle}<Icon name="diagonal" size={18} /></a>)}</div></section>
+</BaseLayout>
+<style>
+  .related-collection-link { display: flex; align-items: center; gap: 18px; width: 100%; padding: 22px 24px; border: 1px solid var(--line); border-radius: 6px; background: linear-gradient(110deg, rgba(225, 234, 255, .22), rgba(255, 255, 255, .5) 60%); transition: border-color .2s, background-color .2s; }
+  .related-collection-link > span { display: flex; align-items: baseline; flex: 1; min-width: 0; gap: 18px; }
+  .related-collection-link strong { font-size: 20px; font-weight: 400; }
+  .related-collection-link small { color: var(--muted); font-size: 13px; white-space: nowrap; }
+  .related-collection-link:hover, .related-collection-link:focus-visible { border-color: var(--blue); background-color: rgba(225, 234, 255, .2); }
+  @media (max-width: 600px) {
+    .related-collection-link { gap: 14px; padding: 18px; }
+    .related-collection-link > span { display: grid; gap: 4px; }
+    .related-collection-link strong { font-size: 17px; }
+  }
+  @media (prefers-reduced-motion: reduce) { .related-collection-link { transition: none; } }
+</style>

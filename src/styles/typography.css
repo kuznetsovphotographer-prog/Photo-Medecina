@@ -1,0 +1,67 @@
+/* Readable Cyrillic: Manrope display forms, Golos Text for continuous reading. */
+:root{--font-heading:Manrope,'Golos Text',sans-serif;--font-body:'Golos Text',sans-serif;--type-reading:clamp(18px,1.08vw,21px);--type-support:clamp(16px,.94vw,18px);--type-caption:clamp(14px,.84vw,16px)}
+body{font-size:18px;font-weight:425}
+h1,h2{font-weight:550;letter-spacing:-.035em}
+h3{font-weight:550}
+.hero h1{font-weight:550}
+.hero .hero-city{font-weight:500}
+.service-stories-section .service-story-heading h3{font-weight:550;letter-spacing:-.035em}
+.section-label{font-size:clamp(15px,.9vw,17px);font-weight:450}
+.hero .hero-intro{font-size:clamp(15px,.95vw,19px);font-weight:450}
+.hero .hero-description{font-size:var(--type-reading);line-height:1.65}
+.hero .hero-location{font-size:var(--type-caption)}
+.section-intro>p,.studio-heading>div>p,.benefit p,.process-grid p,.service-story-copy .service-story-intro,.price-description,.price-card li,.price-details p,.detail-grid p,.project-description p,.inquiry-copy>p{font-size:var(--type-reading);line-height:1.65}
+.benefit h3,.process-grid h3{font-weight:550}
+.benefit p{color:#bdc7d8}
+.studio-frame figcaption,.project-caption p,.related-card>p,.project-count,.gallery-chapters,.project-description dd,.hero-caption{font-size:var(--type-caption);line-height:1.6}
+.service-stories-section .service-story-points summary{font-size:var(--type-support);font-weight:550}
+.service-stories-section .service-story-point .faq-answer{font-size:var(--type-support);line-height:1.7}
+.faq-section .faq-heading p{font-size:var(--type-reading)}
+.faq-section .faq-list summary{font-size:clamp(18px,1.05vw,20px);font-weight:550}
+.faq-section .faq-answer{font-size:var(--type-support);line-height:1.7}
+.tether-flow{font-size:var(--type-caption)}
+main .text-link{font-size:var(--type-support);font-weight:500;min-height:44px}
+.button{font-size:17px;font-weight:550}
+.breadcrumbs{font-size:14px;line-height:1.6}
+.project-description dt{font-size:14px}
+.project-total>span,.project-open{font-size:14px}
+.site-footer .footer-top>div>p{font-size:var(--type-support)}
+.site-footer .footer-top .footer-location{font-size:var(--type-caption)!important}
+.footer-bottom{font-size:13px;line-height:1.7}
+.footer-bottom a{padding-block:6px}
+.lead-label{font-size:15px;font-weight:550}
+.lead-method{font-size:15px;min-height:50px}
+.lead-consent span{font-size:14px;line-height:1.65}
+.lead-response-note{font-size:13px;line-height:1.65}
+.lead-dialog-description{font-size:16px;line-height:1.65}
+.lead-dialog-eyebrow{font-size:13px}
+.lead-dialog-title{font-weight:550}
+.lead-field-error,.lead-error-summary,.lead-contact-status{font-size:14px}
+.lead-contact{font-size:15px}
+.legal-page .legal-body{font-size:18px}
+.legal-heading h1{font-weight:550}
+.legal-heading .legal-summary{font-size:var(--type-reading)}
+.gallery-viewer-subtitle{font-size:13px}
+.gallery-viewer-counter{font-size:13px}
+.gallery-viewer-story-heading>p,.gallery-viewer-story-copy p{font-size:15px}
+@media(max-width:767px){
+ :root{--type-reading:17px;--type-support:16px;--type-caption:14px}
+ body{font-size:17px}
+ .section-label{font-size:14px}
+ .tether-flow{display:grid;grid-template-columns:minmax(0,1fr) minmax(16px,.4fr) minmax(0,1.5fr) minmax(16px,.4fr) minmax(0,1fr);gap:10px;max-width:none;text-align:center}
+ .tether-flow>span{text-wrap:balance}
+ .tether-flow>i{width:100%;min-width:0}
+ .hero .hero-intro{font-size:13px}
+ .hero .hero-description{font-size:17px}
+ .hero .hero-location{font-size:13px;line-height:1.6}
+ .button{font-size:16px}
+ .faq-section .faq-list summary{font-size:17px}
+ .breadcrumbs{font-size:12px}
+ .project-description dt{font-size:13px}
+ .footer-bottom{font-size:12px}
+ .lead-dialog-title{font-size:28px}
+ .lead-label{font-size:14px}
+ .lead-consent span{font-size:13px}
+ .legal-page .legal-body{font-size:17px}
+ .gallery-viewer-story-heading>p,.gallery-viewer-story-copy p{font-size:14px}
+}

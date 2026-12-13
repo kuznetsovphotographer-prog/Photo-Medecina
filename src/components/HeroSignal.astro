@@ -1,0 +1,86 @@
+---
+import '../styles/hero-signal.css';
+---
+<div class="hero-signal hero-signal-connected" aria-hidden="true"><svg fill="none" focusable="false"><path class="signal-base" vector-effect="non-scaling-stroke"/><path class="signal-runner" pathLength="1000" stroke-width="1.3" vector-effect="non-scaling-stroke"/><circle class="signal-mark" r="2.5"/></svg></div>
+<script>
+ document.querySelectorAll<HTMLElement>('.hero-signal').forEach(signal=>{
+  const copy=signal.closest<HTMLElement>('.hero-copy')!,hero=copy.closest<HTMLElement>('.hero')!,svg=signal.querySelector('svg')!;
+  const cue=hero.querySelector<HTMLElement>('.hero-scroll')!,arrow=cue.querySelector<SVGSVGElement>('svg')!,runner=signal.querySelector<SVGPathElement>('.signal-runner')!;
+  const motion=matchMedia('(prefers-reduced-motion: reduce)');
+  let visible=false,frame=0,duration=28000,cueMotion:Animation|null=null;
+  // Use hero coordinates so the same uninterrupted path reaches the lower cue.
+  hero.append(signal);cue.setAttribute('data-signal-cue','');
+  function layout(){
+   const oldAnimation=runner.getAnimations()[0],phase=oldAnimation?Number(oldAnimation.currentTime||0)/duration%1:0;
+   const box=copy.getBoundingClientRect(),heroBox=hero.getBoundingClientRect(),title=copy.querySelector('h1')!.getBoundingClientRect(),description=copy.querySelector('.hero-description')!.getBoundingClientRect(),location=copy.querySelector('.hero-location')!.getBoundingClientRect(),arrowBox=arrow.getBoundingClientRect();
+   const tablet=heroBox.width>=768&&heroBox.width<1200;
+   const left=Math.max(12,title.left-heroBox.left-14),top=title.top-heroBox.top-14,right=Math.min(heroBox.width-12,title.right-heroBox.left+12),bottom=title.bottom-heroBox.top+12;
+   // In the two-column tablet layout, keep the left return below the heading.
+   const turn=Math.max(description.top-heroBox.top+description.height*.48,tablet?bottom+26:-Infinity);
+   const last=Math.max(location.bottom-heroBox.top+17,tablet?turn+32:-Infinity);
+   const oldEnd=Math.min(box.right-heroBox.left-20,location.right-heroBox.left+30);
+   const rail=arrowBox.left-heroBox.left+arrowBox.width/2,endY=arrowBox.top-heroBox.top+arrowBox.height*.1;
+   const radius=Math.max(3,Math.min(12,(endY-last)/5));
+   const end=Math.min(oldEnd,rail-radius-2),upperBeat=left+(right-left)*.38,rightBeat=top+(bottom-top)*.52,lowerBeat=left+(end-left)*.63;
+   const prefix=[
+    'M'+left+' '+(top+27)+'V'+(top+8)+'Q'+left+' '+top+' '+(left+9)+' '+top,
+    'H'+(upperBeat-18)+'L'+(upperBeat-10)+' '+(top-4)+'L'+(upperBeat-4)+' '+(top+7)+'L'+(upperBeat+2)+' '+(top-9)+'L'+(upperBeat+8)+' '+(top+4)+'L'+(upperBeat+18)+' '+top,
+    'H'+(right-10)+'Q'+right+' '+top+' '+right+' '+(top+10),
+    'V'+(rightBeat-18)+'L'+(right+4)+' '+(rightBeat-10)+'L'+(right-7)+' '+(rightBeat-4)+'L'+(right+9)+' '+(rightBeat+2)+'L'+(right-4)+' '+(rightBeat+8)+'L'+right+' '+(rightBeat+18),
+    'V'+(bottom-10)+'Q'+right+' '+bottom+' '+(right-10)+' '+bottom+'H'+(left+10)+'Q'+left+' '+bottom+' '+left+' '+(bottom+10),
+    'V'+(turn-18)+'L'+(left-5)+' '+(turn-10)+'L'+(left+7)+' '+(turn-4)+'L'+(left-9)+' '+(turn+2)+'L'+(left+4)+' '+(turn+8)+'L'+left+' '+(turn+18),
+    'V'+(last-12)+'Q'+left+' '+last+' '+(left+14)+' '+last,
+    'H'+(lowerBeat-18)+'L'+(lowerBeat-10)+' '+(last+4)+'L'+(lowerBeat-4)+' '+(last-7)+'L'+(lowerBeat+2)+' '+(last+9)+'L'+(lowerBeat+8)+' '+(last-4)+'L'+(lowerBeat+18)+' '+last,
+   ].join('');
+   const middle=(last+radius+endY)/2,beatSize=Math.max(5,Math.min(16,(endY-last-radius)*.24));
+   const d=prefix+'H'+(rail-radius)+'Q'+rail+' '+last+' '+rail+' '+(last+radius)+
+    'V'+(middle-beatSize)+'L'+(rail+4)+' '+(middle-beatSize*.6)+'L'+(rail-6)+' '+(middle-beatSize*.2)+
+    'L'+(rail+7)+' '+(middle+beatSize*.2)+'L'+(rail-4)+' '+(middle+beatSize*.6)+'L'+rail+' '+(middle+beatSize)+'V'+endY;
+   svg.setAttribute('viewBox','0 0 '+heroBox.width+' '+heroBox.height);
+   signal.querySelector('.signal-base')!.setAttribute('d',d);
+   // One physical SVG path carries the pulse through the shaft to the arrow apex.
+   // Keeping the base short leaves the stationary shaft gradient visible between pulses.
+   const tipY=arrowBox.top-heroBox.top+arrowBox.height*.8;
+   runner.setAttribute('d',d+'V'+tipY);
+   const dot=signal.querySelector('circle')!;dot.setAttribute('cx',String(left));dot.setAttribute('cy',String(top+27));
+   // The longer route must retain the previous physical travel speed and dash size.
+   const reference=document.createElementNS('http://www.w3.org/2000/svg','path');reference.setAttribute('d',prefix+'H'+oldEnd);
+   const totalLength=runner.getTotalLength(),shaftLength=tipY-endY,lineLength=totalLength-shaftLength;
+   const ratio=Math.max(1,totalLength/reference.getTotalLength()),join=1000*lineLength/totalLength,dash=55/ratio;
+   duration=28000*ratio;hero.style.setProperty('--hero-signal-duration',duration+'ms');
+   runner.setAttribute('pathLength','1000');
+   runner.style.strokeDasharray=dash+' '+(500-dash);
+   cueMotion?.cancel();cueMotion=null;
+   if(!motion.matches){
+    const keyframes:Keyframe[]=[{offset:0,'--hero-cue-energy':'0'}],ramp=Math.min(.003,dash/10000);
+    // An accent starts only when the leading edge reaches the actual shaft tip.
+    for(let pass=1;pass<=4;pass++){
+     const end=pass/4,start=end-dash/2000;
+     keyframes.push({offset:start,'--hero-cue-energy':'0'},{offset:start+ramp,'--hero-cue-energy':'1'},{offset:end-ramp,'--hero-cue-energy':'1'},{offset:end,'--hero-cue-energy':'0'});
+    }
+    cueMotion=cue.animate(keyframes,{duration,iterations:Infinity,easing:'linear',fill:'both'});
+   }
+   const animations=[...runner.getAnimations(),...cue.getAnimations({subtree:true})];
+   animations.forEach(animation=>{animation.currentTime=phase*duration;});
+   const orbitStart=location.bottom-heroBox.top+26,available=heroBox.height-orbitStart;
+   hero.style.setProperty('--hero-orbit-center',String(orbitStart+available/2)+'px');
+   hero.style.setProperty('--hero-orbit-size',String(Math.min(620,Math.max(0,available-32)))+'px');
+   hero.style.setProperty('--hero-orbit-start',String(orbitStart)+'px');
+   signal.dataset.duration=String(duration);signal.dataset.endpoint=rail+','+endY;signal.dataset.jointDistance=String(join);signal.dataset.pathDistance=String(totalLength);
+   sync();
+  }
+  const requestLayout=()=>{if(!frame)frame=requestAnimationFrame(()=>{frame=0;layout();});};
+  const sync=()=>{
+   const active=visible&&!document.hidden&&!motion.matches;signal.toggleAttribute('data-active',active);hero.toggleAttribute('data-signal-active',active);
+   if(motion.matches){cueMotion?.cancel();cueMotion=null;return;}
+   const line=runner.getAnimations()[0];
+   if(cueMotion){if(line)cueMotion.currentTime=line.currentTime;active?cueMotion.play():cueMotion.pause();}
+  };
+  const changeMotion=()=>{sync();requestLayout();};
+  const intersection=new IntersectionObserver(entries=>{visible=entries[entries.length-1].isIntersecting;sync();});intersection.observe(hero);
+  const resize=new ResizeObserver(requestLayout);[copy,hero,cue,arrow].forEach(element=>resize.observe(element));
+  document.fonts.ready.then(requestLayout);document.addEventListener('visibilitychange',sync);motion.addEventListener('change',changeMotion);layout();
+  document.addEventListener('astro:before-swap',()=>{intersection.disconnect();resize.disconnect();cancelAnimationFrame(frame);cueMotion?.cancel();document.removeEventListener('visibilitychange',sync);motion.removeEventListener('change',changeMotion);},{once:true});
+ });
+</script>
+

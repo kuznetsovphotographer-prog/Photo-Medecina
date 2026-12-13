@@ -1,0 +1,87 @@
+/* A shared vertical rhythm for phones and touch tablets, including landscape.
+   Each neighbouring section contributes half the space between their content. */
+@media (max-width:767px), (pointer:coarse) {
+  :root{--rhythm-section:32px;--rhythm-heading:20px;--rhythm-group:28px;--rhythm-copy:12px}
+
+  main>.section-space{padding-block:var(--rhythm-section)}
+  main>.approach-section{padding-block:calc(var(--rhythm-section) + 16px)}
+  main>.service-detail-section{margin-top:0}
+  main>.studio-section{padding-block:var(--rhythm-section)}
+
+  /* The pulse baseline is 14px below the section boundary. Balance the visible
+     space on both sides of that line without clipping its upper stroke. */
+  main>.section-space.section-with-pulse,main>.service-detail-section{padding-top:calc(var(--rhythm-section) + 14px)}
+  main>section:has(+.section-with-pulse),main>section:has(+.service-detail-section),main>section:has(+.project-story-section){padding-bottom:calc(var(--rhythm-section) - 14px)}
+
+  main .section-intro{align-items:start;row-gap:var(--rhythm-heading);margin-bottom:var(--rhythm-group)}
+  main .section-label{margin-bottom:14px}
+  main .service-stories-section .section-intro{row-gap:var(--rhythm-heading)}
+  main .service-stories-section .service-story-heading{align-items:center;margin-bottom:var(--rhythm-copy)}
+  main .service-story-heading .medical-figure-fallback,main .service-story-heading .medical-figure-live{translate:0 var(--figure-center-y,0%)}
+  main .service-stories-section .service-story-points{margin-top:20px}
+  main .service-stories-section .service-story-link{margin-top:20px;border-bottom-color:transparent}
+
+  main .inner-hero-grid{margin-top:28px;row-gap:24px}
+  main .service-gallery-title{margin-bottom:24px}
+  main .detail-grid{row-gap:32px}
+  main .service-detail-heading{display:flex;align-items:center;gap:14px;margin-bottom:var(--rhythm-copy)}
+  main .detail-grid article>p{margin-top:0}
+  main .preparation-section{margin-top:36px}
+  main .faq-section .faq-heading{margin-bottom:var(--rhythm-group)}
+  main .faq-heading .section-label{margin-bottom:14px}
+  main .faq-section .faq-heading p{margin-top:16px}
+  main .faq-section .faq-list summary{min-height:88px;padding:20px}
+
+  main .project-caption{padding-top:12px}
+  main .project-caption p,main .related-card>p{margin-top:6px}
+  main .related-card>.related-caption{margin-top:12px}
+  main .pricing-section .price-included{padding-block:16px;row-gap:16px}
+  main .pricing-section .price-details{margin-top:24px;gap:24px}
+  main .pricing-section .price-details h3{margin-bottom:var(--rhythm-copy)}
+
+  main .process-grid{row-gap:24px}
+  main .process-grid h3{margin-bottom:var(--rhythm-copy)}
+  main .retouch-note{margin-top:28px;padding-top:24px;row-gap:12px}
+  main .benefit-grid{margin-top:32px;row-gap:24px}
+  main .benefit h3{margin-bottom:var(--rhythm-copy)}
+  main .approach-note{margin-top:24px;padding-top:24px}
+  main .studio-heading{row-gap:var(--rhythm-heading);margin-bottom:var(--rhythm-group)}
+  main .studio-heading .text-link{margin-top:16px}
+  main .inquiry-grid{row-gap:var(--rhythm-group)}
+
+  main .project-description{padding-block:var(--rhythm-section);row-gap:24px}
+  main>.project-story-section .project-description{padding-top:calc(var(--rhythm-section) + 14px)}
+  main .project-description .project-section-title{margin-bottom:var(--rhythm-copy)}
+  main .project-services,main .next-project{padding-block:var(--rhythm-section)}
+  main .other-services{padding-bottom:var(--rhythm-section)}
+}
+@media (max-width:767px) {
+  /* Keep the mobile masthead balanced beneath the photograph. */
+  .hero .hero-copy{text-align:center}
+  .hero .hero-intro{justify-content:center;margin-inline:auto}
+  .hero .hero-description,.hero .hero-location{margin-inline:auto}
+  .hero .hero-button{display:flex;width:fit-content;max-width:100%;margin-inline:auto}
+  .hero .hero-particles{
+    --hero-sphere-size:19.2456vw;--hero-sphere-inset:3.1vw;
+    top:calc(75px + 61.2vw - var(--hero-sphere-size) - var(--hero-sphere-inset));
+    right:var(--hero-sphere-inset);width:var(--hero-sphere-size);height:var(--hero-sphere-size);bottom:auto;
+  }
+  /* Category mastheads share one compact, optically centered label row. */
+  main .inner-hero-grid{margin-top:16px}
+  main .service-hero-label{gap:12px;margin-bottom:12px;align-items:center}
+  main .service-hero-label .section-label{margin:0}
+  main .service-hero-label .medical-figure{width:76px;height:62px;cursor:default}
+  main .service-hero-label .medical-figure-fallback,
+  main .service-hero-label .medical-figure-live{translate:0 var(--figure-center-y,0%)}
+  main .service-story-heading .medical-figure{width:76px;flex-basis:76px}
+}
+@media (min-width:768px) and (pointer:coarse) {
+  :root{--rhythm-section:40px;--rhythm-group:32px}
+  main .service-description .editorial-grid{grid-template-columns:minmax(0,1fr);gap:24px}
+  main .service-description .service-description-content{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:32px;align-items:start}
+  main .service-description .uses-list{margin-top:0;gap:16px}
+}
+
+@media (max-width:767px), (max-width:1023px) and (pointer:coarse) {
+  main .detail-grid article{display:block}
+}

@@ -1,0 +1,63 @@
+---
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import Lightbox from '../components/Lightbox.astro';
+import LeadDialog from '../components/LeadDialog';
+import LegalDialog from '../components/LegalDialog.astro';
+import BrowserStorageNotice from '../components/BrowserStorageNotice.astro';
+import ScientificBackdrop from '../components/ScientificBackdrop';
+import { author, defaultTitle, defaultDescription, absoluteUrl, indexable } from '../lib/site';
+import { cover, imageUrl } from '../lib/photos';
+import '../styles/global.css';
+import '../styles/hero.css';
+import '../styles/refinements.css';
+import '../styles/lead.css';
+import '../styles/icon-tooltips.css';
+import '../styles/typography.css';
+import '../styles/media-previews.css';
+import '../styles/mobile-rhythm.css';
+import '../styles/interactive-controls.css';
+interface Props { title?: string; description?: string; noindex?: boolean; overlayHeader?: boolean; breadcrumbs?: { name: string; href: string }[]; schema?: Record<string, unknown>; }
+const { title = defaultTitle, description = defaultDescription, noindex = false, overlayHeader = false, breadcrumbs = [], schema } = Astro.props;
+const canonical = indexable && !noindex ? absoluteUrl(Astro.url.pathname) : undefined;
+const jsonLd: Record<string, unknown>[] = [
+  { '@context': 'https://schema.org', '@type': 'WebSite', name: 'Александр Кузнецов — медицинский фотограф', url: absoluteUrl('/'), inLanguage: 'ru-RU' },
+  { '@context': 'https://schema.org', '@type': 'Person', name: author, jobTitle: 'Фотограф', url: absoluteUrl('/'), telephone: '+79658502552', email: 'thealexmay@yandex.ru' },
+];
+if (canonical && breadcrumbs.length) jsonLd.push({ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ name: 'Главная', href: '/' }, ...breadcrumbs].map((item, i) => ({ '@type': 'ListItem', position: i + 1, name: item.name, item: absoluteUrl(item.href) })) });
+if (schema) jsonLd.push({ '@context': 'https://schema.org', ...schema });
+---
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>{title}</title><meta name="description" content={description} />
+    <meta name="robots" content={indexable && !noindex ? 'index,follow,max-image-preview:large' : 'noindex,follow'} />
+    {canonical && <link rel="canonical" href={canonical} />}
+    {canonical && <meta name="yandex-verification" content="3e6a4c475825db71" />}
+    <meta name="theme-color" content="#FAFBFC" /><link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta property="og:type" content="website" /><meta property="og:locale" content="ru_RU" /><meta property="og:title" content={title} /><meta property="og:description" content={description} />
+    {canonical && <meta property="og:url" content={canonical} />}
+    <meta property="og:image" content={absoluteUrl(imageUrl(cover.ogSrc)) || imageUrl(cover.ogSrc)} /><meta property="og:image:width" content="1200" /><meta property="og:image:height" content="630" /><meta property="og:image:alt" content={cover.alt} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <slot name="head" />
+    <script is:inline>document.documentElement.classList.add('js');</script>
+    <script type="application/ld+json" set:html={JSON.stringify(jsonLd).replace(/</g, '\\u003c')} />
+  </head>
+  <body>
+    <ScientificBackdrop client:idle />
+    <a href="#main-content" class="skip-link">Перейти к содержанию</a>
+    <Header overlay={overlayHeader} />
+    <main id="main-content"><slot /></main>
+    <Footer />
+    <LeadDialog client:idle />
+    <LegalDialog />
+    <Lightbox />
+    <BrowserStorageNotice onHomepage={Astro.url.pathname === '/'} />
+    <script>
+      import '../scripts/home-return';
+      import '../scripts/icon-tooltips';
+      import '../scripts/media-preview-feedback';
+    </script>
+  </body>
+</html>

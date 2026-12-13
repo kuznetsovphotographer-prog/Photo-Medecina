@@ -1,0 +1,13 @@
+/* Local footer composition; iPad retains the compact model without captions. */
+.footer-medical-slot{display:none}
+@media(min-width:1024px){
+ .footer-top>.footer-medical-slot{display:block;position:absolute;left:var(--medical-left,35%);top:var(--medical-top,135px);width:var(--medical-size,130px);height:var(--medical-total-height,130px)}
+}
+.medical-morph{position:relative;display:block;width:100%;height:100%;margin:0;padding:0;background:transparent;color:#b9cef2;pointer-events:none}
+.medical-morph-canvas{display:block;width:100%;height:var(--medical-size,130px)}
+.medical-morph-caption{position:absolute;top:var(--medical-caption-top,100%);left:50%;transform:translateX(-50%);display:grid;visibility:hidden;width:var(--medical-caption-width,210px);margin:0;color:#bdcbea;font-size:clamp(12px,.84vw,15px);font-weight:400;line-height:1.45;text-align:center;text-wrap:balance}
+.footer-medical-slot[data-medical-sizing="heading-and-description"] .medical-morph-caption{visibility:visible}
+.medical-morph-caption>span{grid-area:1/1;opacity:var(--caption-presence,0);filter:blur(var(--caption-blur,0px));transform:translateY(var(--caption-offset,0px));transform-origin:center}
+.medical-morph-caption>.is-current{opacity:var(--caption-presence,1)}
+.footer-medical-slot[data-medical-sizing="heading"] .medical-morph-caption{display:none}
+@media(prefers-reduced-motion:reduce){.medical-morph-caption>span{filter:none;transform:none}}

@@ -1,0 +1,487 @@
+---
+import '../styles/gallery.css';
+import { cover, imageUrl } from '../lib/photos';
+import { projects, services } from '../data/content';
+import MotionRing from './MotionRing.astro';
+const stories = Object.fromEntries([
+  ...projects.map(project => [`project-${project.slug}`, { kind: 'Полная фотосерия', title: project.name, subtitle: project.subtitle, description: project.description, facts: project.facts }]),
+  ...services.map(service => [`service-${service.slug}`, { kind: 'Фотосъёмка для клиник', title: service.shortTitle, subtitle: service.lead, description: service.description, facts: [{ label: 'Формат', value: service.title }, { label: 'Для публикаций', value: service.uses.join(' · ') }] }]),
+  ['studio-preview', { kind: 'Студийная фотосъёмка', title: 'Команда «Зубфеи» в студии', subtitle: 'Одна команда, согласованная палитра и разные сюжеты.', description: projects.find(project => project.slug === 'zubfeya')!.description, facts: [{ label: 'Локация', value: 'Фотостудия' }, { label: 'В этой подборке', value: 'Команда целиком, небольшие группы и новый ракурс' }] }],
+]);
+---
+
+<dialog class="gallery-viewer" aria-label="Просмотр фотографий" data-gallery-viewer>
+  <div class="gallery-viewer-shell" data-viewer-shell>
+    <header class="gallery-viewer-header">
+      <div class="gallery-viewer-heading">
+        <span class="gallery-viewer-category" data-viewer-category>Полная фотосерия</span>
+        <span class="gallery-viewer-title" data-viewer-title>Медицинская фотосъёмка</span>
+        <span class="gallery-viewer-subtitle" data-viewer-subtitle></span>
+      </div>
+      <div class="gallery-viewer-tools" aria-label="Настройки просмотра">
+        <span class="gallery-viewer-count" data-tooltip="Номер кадра и количество фотографий"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="m8 6 2-3h5l2 3h4v14H3V6h5Z"/><circle cx="12" cy="12" r="4"/><path d="M18 9h1"/></svg><span class="gallery-viewer-counter" aria-live="polite" aria-atomic="true" data-viewer-counter>0 / 0</span></span>
+        <button class="gallery-viewer-tool gallery-viewer-tool--thumbnails motion-control" type="button" aria-label="Скрыть миниатюры" title="Скрыть миниатюры" data-tooltip="Скрыть миниатюры" aria-controls="gallery-viewer-thumbnails" aria-pressed="true" data-viewer-toggle-thumbnails>
+          <MotionRing />
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><rect class="gallery-viewer-tile gallery-viewer-tile--top-left" x="3" y="3" width="7" height="7" rx=".5"/><rect class="gallery-viewer-tile gallery-viewer-tile--top-right" x="14" y="3" width="7" height="7" rx=".5"/><rect class="gallery-viewer-tile gallery-viewer-tile--bottom-left" x="3" y="14" width="7" height="7" rx=".5"/><rect class="gallery-viewer-tile gallery-viewer-tile--bottom-right" x="14" y="14" width="7" height="7" rx=".5"/></svg>
+          <span class="gallery-viewer-sr-only">Миниатюры</span>
+        </button>
+        <button class="gallery-viewer-tool gallery-viewer-tool--info motion-control" type="button" aria-label="Показать описание съёмки" aria-controls="gallery-viewer-story" aria-expanded="false" aria-pressed="false" title="Показать описание съёмки" data-tooltip="Показать описание съёмки" data-viewer-toggle-info>
+          <MotionRing />
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4m0-4h.01"/></svg>
+          <span class="gallery-viewer-sr-only">О съёмке</span>
+        </button>
+        <button class="gallery-viewer-tool gallery-viewer-tool--fullscreen motion-control" type="button" aria-label="На весь экран" title="На весь экран · F / Alt + Enter" data-tooltip="На весь экран · F / Alt + Enter" aria-pressed="false" data-viewer-fullscreen>
+          <MotionRing />
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="m21 3-7 7"/><path d="m3 21 7-7"/><path d="M9 21H3v-6"/></svg>
+          <span class="gallery-viewer-sr-only" data-viewer-fullscreen-label>На весь экран</span>
+        </button>
+        <button class="gallery-viewer-close motion-control" type="button" aria-label="Закрыть просмотр фотографий" title="Закрыть просмотр фотографий · Esc" data-tooltip="Закрыть просмотр фотографий · Esc" data-viewer-close>
+          <MotionRing />
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" /></svg>
+        </button>
+      </div>
+    </header>
+    <div class="gallery-viewer-workspace" data-thumbnails="shown" data-viewer-workspace>
+      <div class="gallery-viewer-stage" data-info="hidden" data-viewer-layout>
+        <button class="gallery-viewer-arrow gallery-viewer-arrow--previous motion-control" type="button" aria-label="Предыдущая фотография" title="Предыдущая фотография · ←" data-tooltip="Предыдущая фотография · ←" data-viewer-previous><MotionRing /><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 19-7-7 7-7M19 12H5"/></svg></button>
+      <figure class="gallery-viewer-figure">
+        <div class="gallery-viewer-photo" aria-busy="false" data-viewer-stage>
+          <img class="gallery-viewer-image" src={imageUrl(cover.src)} width={cover.width} height={cover.height} loading="lazy" decoding="async" alt={cover.alt} draggable="false" data-viewer-image />
+          <span class="gallery-viewer-loading" role="status" hidden data-viewer-loading><span aria-hidden="true"></span><span class="gallery-viewer-sr-only">Загрузка фотографии</span></span>
+          <p class="gallery-viewer-error" role="status" hidden data-viewer-error>Фотография не загрузилась. <a href={imageUrl(cover.src)} target="_blank" rel="noopener noreferrer" data-viewer-original>Открыть отдельно</a></p>
+        </div>
+      </figure>
+        <aside class="gallery-viewer-story" id="gallery-viewer-story" aria-labelledby="gallery-viewer-story-title" tabindex="0" hidden data-viewer-info-panel><div class="gallery-viewer-story-heading"><span>О съёмке</span><h2 id="gallery-viewer-story-title" data-viewer-story-title></h2><p data-viewer-story-lead></p></div><div class="gallery-viewer-story-copy" data-viewer-story-copy></div><dl class="gallery-viewer-story-facts" data-viewer-story-facts></dl></aside>
+        <button class="gallery-viewer-arrow gallery-viewer-arrow--next motion-control" type="button" aria-label="Следующая фотография" title="Следующая фотография · →" data-tooltip="Следующая фотография · →" data-viewer-next><MotionRing /><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-7-7 7 7-7 7"/></svg></button>
+      </div>
+      <aside class="gallery-viewer-sidebar" id="gallery-viewer-thumbnails" aria-label="Миниатюры фотографий" data-viewer-sidebar>
+        <p class="gallery-viewer-sidebar-title"><span>Кадры</span><span data-viewer-sidebar-counter></span></p>
+        <ol class="gallery-viewer-thumbnails" data-viewer-thumbnails></ol>
+      </aside>
+    </div>
+    <footer class="gallery-viewer-footer"><span class="gallery-viewer-hint">← → &nbsp; · &nbsp; F / Alt + Enter &nbsp; · &nbsp; Esc</span></footer>
+    <span class="gallery-viewer-sr-only" role="status" aria-live="polite" data-viewer-status></span>
+  </div>
+</dialog>
+<script type="application/json" data-viewer-stories set:html={JSON.stringify(stories).replace(/</g, '\\u003c')} />
+
+<script>
+  import { enableGallerySwipe } from '../scripts/gallery-swipe';
+  const dialog = document.querySelector<HTMLDialogElement>('[data-gallery-viewer]');
+  if (dialog && !dialog.dataset.ready && typeof dialog.showModal === 'function') {
+    dialog.dataset.ready = 'true';
+    const shell = dialog.querySelector<HTMLElement>('[data-viewer-shell]')!;
+    const image = dialog.querySelector<HTMLImageElement>('[data-viewer-image]')!;
+    const stage = dialog.querySelector<HTMLElement>('[data-viewer-stage]')!;
+    const title = dialog.querySelector<HTMLElement>('[data-viewer-title]')!;
+    const category = dialog.querySelector<HTMLElement>('[data-viewer-category]')!;
+    const subtitle = dialog.querySelector<HTMLElement>('[data-viewer-subtitle]')!;
+    const counter = dialog.querySelector<HTMLElement>('[data-viewer-counter]')!;
+    const sidebarCounter = dialog.querySelector<HTMLElement>('[data-viewer-sidebar-counter]')!;
+    const workspace = dialog.querySelector<HTMLElement>('[data-viewer-workspace]')!;
+    const viewerLayout = dialog.querySelector<HTMLElement>('[data-viewer-layout]')!;
+    const sidebar = dialog.querySelector<HTMLElement>('[data-viewer-sidebar]')!;
+    const rail = dialog.querySelector<HTMLOListElement>('[data-viewer-thumbnails]')!;
+    const thumbnailsToggle = dialog.querySelector<HTMLButtonElement>('[data-viewer-toggle-thumbnails]')!;
+    const infoToggle = dialog.querySelector<HTMLButtonElement>('[data-viewer-toggle-info]')!;
+    const infoPanel = dialog.querySelector<HTMLElement>('[data-viewer-info-panel]')!;
+    const storyTitle = dialog.querySelector<HTMLElement>('[data-viewer-story-title]')!;
+    const storyLead = dialog.querySelector<HTMLElement>('[data-viewer-story-lead]')!;
+    const storyCopy = dialog.querySelector<HTMLElement>('[data-viewer-story-copy]')!;
+    const storyFacts = dialog.querySelector<HTMLElement>('[data-viewer-story-facts]')!;
+    const fullscreenButton = dialog.querySelector<HTMLButtonElement>('[data-viewer-fullscreen]')!;
+    const fullscreenLabel = dialog.querySelector<HTMLElement>('[data-viewer-fullscreen-label]')!;
+    const closeButton = dialog.querySelector<HTMLButtonElement>('[data-viewer-close]')!;
+    const previousButton = dialog.querySelector<HTMLButtonElement>('[data-viewer-previous]')!;
+    const nextButton = dialog.querySelector<HTMLButtonElement>('[data-viewer-next]')!;
+    const loading = dialog.querySelector<HTMLElement>('[data-viewer-loading]')!;
+    const errorMessage = dialog.querySelector<HTMLElement>('[data-viewer-error]')!;
+    const originalLink = dialog.querySelector<HTMLAnchorElement>('[data-viewer-original]')!;
+    const status = dialog.querySelector<HTMLElement>('[data-viewer-status]')!;
+    const listeners = new AbortController();
+    const listenerOptions = { signal: listeners.signal };
+    type Story = { kind: string; title: string; subtitle: string; description: string; facts: { label: string; value: string }[] };
+    type CollectionEntry = { src: string; srcset?: string; thumb?: string; caption?: string; width?: number; height?: number; position?: string; previewFit?: string };
+    const stories: Record<string, Story> = JSON.parse(document.querySelector('[data-viewer-stories]')?.textContent || '{}');
+    const collectionCache = new Map<string, HTMLAnchorElement[]>();
+    let links: HTMLAnchorElement[] = [];
+    let thumbnails: HTMLButtonElement[] = [];
+    let index = -1;
+    let trigger: HTMLElement | null = null;
+    let savedOverflow = '';
+    let thumbnailsVisible = true;
+    let infoVisible = false;
+    let restoreThumbnails = true;
+    let fullscreenWasActive = false;
+    let windowFullscreen = false;
+    let fullscreenPending = false;
+    let closing = false;
+    let viewerActive = false;
+    const nearbyImages = new Map<number, HTMLImageElement>();
+    let swipe: ReturnType<typeof enableGallerySwipe> | undefined;
+
+    function groupOf(link: HTMLAnchorElement): string { return link.dataset.gallerygroup ?? link.dataset.gallery ?? ''; }
+    function collectionLinks(key: string): HTMLAnchorElement[] {
+      const cached = collectionCache.get(key);
+      if (cached) return cached;
+      for (const script of document.querySelectorAll<HTMLScriptElement>('script[type="application/json"][data-gallery-collections]')) {
+        let collections: Record<string, CollectionEntry[]>;
+        try { collections = JSON.parse(script.textContent || '{}'); } catch { continue; }
+        const entries = collections?.[key];
+        if (!Array.isArray(entries)) continue;
+        // Detached anchors reuse the normal viewer without loading or inserting a second gallery.
+        const items = entries.filter(entry => entry && typeof entry.src === 'string' && entry.src.trim()).map(entry => {
+          const item = document.createElement('a');
+          item.href = entry.src;
+          item.dataset.gallerygroup = key;
+          item.dataset.srcset = typeof entry.srcset === 'string' ? entry.srcset : '';
+          item.dataset.thumb = typeof entry.thumb === 'string' ? entry.thumb : '';
+          item.dataset.caption = typeof entry.caption === 'string' ? entry.caption : '';
+          item.dataset.position = typeof entry.position === 'string' ? entry.position : '';
+          item.dataset.previewFit = entry.previewFit === 'contain' ? 'contain' : '';
+          if (entry.width) item.dataset.width = String(entry.width);
+          if (entry.height) item.dataset.height = String(entry.height);
+          return item;
+        });
+        collectionCache.set(key, items);
+        return items;
+      }
+      return [];
+    }
+    function captionOf(link: HTMLAnchorElement): string {
+      return link.dataset.caption?.trim() || link.querySelector('img')?.alt || 'Медицинская фотосъёмка';
+    }
+    function isOurFullscreen(): boolean { return windowFullscreen || document.fullscreenElement === shell; }
+    function supportsNativeFullscreen(): boolean { return document.fullscreenEnabled && typeof shell.requestFullscreen === 'function'; }
+    const touchScreen = matchMedia('(any-pointer: coarse)');
+    let touchLayout = touchScreen.matches;
+    function labelControl(control: HTMLElement, label: string, tooltip = label) {
+      control.setAttribute('aria-label', label); control.title = tooltip; control.dataset.tooltip = tooltip;
+    }
+    function setInfoVisible(visible: boolean) {
+      swipe?.reset();
+      infoVisible = visible;
+      infoPanel.hidden = !visible;
+      viewerLayout.dataset.info = visible ? 'shown' : 'hidden';
+      infoToggle.setAttribute('aria-expanded', String(visible));
+      infoToggle.setAttribute('aria-pressed', String(visible));
+      labelControl(infoToggle, visible ? 'Скрыть описание съёмки' : 'Показать описание съёмки');
+      if (visible) infoPanel.scrollTop = 0;
+      updateImageSizes();
+    }
+    function setStory(group: string) {
+      const story = stories[group] || { kind: 'Медицинская фотосъёмка', title: document.querySelector('h1')?.textContent?.trim() || 'Фотографии клиник', subtitle: '', description: 'Фотографии из портфолио Александра Кузнецова: клиники, сотрудники, оборудование и рабочие сцены.', facts: [] };
+      category.textContent = story.kind;
+      title.textContent = story.title; title.title = story.title;
+      subtitle.textContent = story.subtitle;
+      storyTitle.textContent = story.title;
+      storyLead.textContent = story.subtitle;
+      const sentences = story.description.match(/[^.!?]+[.!?]+(?:\s|$)|[^.!?]+$/g) || [story.description];
+      const paragraphs: HTMLParagraphElement[] = [];
+      for (let i = 0; i < sentences.length; i += 2) {
+        const paragraph = document.createElement('p');
+        paragraph.textContent = sentences.slice(i, i + 2).join('').trim();
+        paragraphs.push(paragraph);
+      }
+      storyCopy.replaceChildren(...paragraphs);
+      storyFacts.replaceChildren(...story.facts.map(fact => {
+        const item = document.createElement('div'),term = document.createElement('dt'),detail = document.createElement('dd');
+        term.textContent = fact.label === 'В серии' ? 'В галерее' : fact.label;
+        detail.textContent = fact.label === 'В серии' ? `${links.length} фото` : fact.value;
+        item.append(term, detail); return item;
+      }));
+    }
+    function updateFullscreenButton() {
+      const active = isOurFullscreen();
+      const supported = supportsNativeFullscreen() || touchScreen.matches;
+      shell.toggleAttribute('data-window-fullscreen', windowFullscreen);
+      fullscreenButton.setAttribute('aria-pressed', String(active));
+      fullscreenButton.setAttribute('aria-disabled', String(!supported));
+      fullscreenLabel.textContent = active ? 'Выйти из экрана' : 'На весь экран';
+      const fullscreenAction = active ? 'Выйти из полноэкранного режима' : supported ? 'На весь экран' : 'Полноэкранный режим браузера недоступен';
+      labelControl(fullscreenButton, fullscreenAction, active || supported ? `${fullscreenAction} · F / Alt + Enter` : fullscreenAction);
+      if (active && !fullscreenWasActive) { restoreThumbnails = thumbnailsVisible; setThumbnailsVisible(false); setInfoVisible(false); }
+      if (!active && fullscreenWasActive && viewerActive) setThumbnailsVisible(restoreThumbnails);
+      fullscreenWasActive = active;
+    }
+    async function exitOurFullscreen() {
+      windowFullscreen = false;
+      if (document.fullscreenElement === shell && typeof document.exitFullscreen === 'function') {
+        try { await document.exitFullscreen(); } catch { /* Closing the viewer must stay possible. */ }
+      }
+      updateFullscreenButton();
+    }
+    async function toggleFullscreen(fromTap = false) {
+      if (fullscreenPending || closing) return;
+      if (isOurFullscreen()) { await exitOurFullscreen(); return; }
+      if (fromTap || touchScreen.matches) {
+        // Keep the touch viewer in the page so browser chrome cannot interrupt the transition.
+        touchLayout = true;
+        windowFullscreen = true;
+        updateFullscreenButton();
+        status.textContent = 'Полноэкранный режим включён.';
+        return;
+      }
+      if (!supportsNativeFullscreen()) {
+        status.textContent = 'Просмотр уже занимает всё окно. Полноэкранный режим браузера недоступен.';
+        return;
+      }
+      fullscreenPending = true;
+      try {
+        // A native <dialog> cannot itself become a fullscreen element.
+        await shell.requestFullscreen();
+        if (!dialog?.open || closing) { await exitOurFullscreen(); return; }
+        status.textContent = 'Полноэкранный режим включён.';
+      } catch {
+        status.textContent = 'Браузер не разрешил полноэкранный режим. Просмотр фотографий остаётся доступен в окне.';
+      } finally {
+        fullscreenPending = false;
+        updateFullscreenButton();
+      }
+    }
+    function updateImageSizes(warmNeighbors = true) {
+      const nextSizes = `(max-width: 767px) calc(100vw - 40px), calc(100vw - ${160 + (thumbnailsVisible ? 230 : 0) + (infoVisible ? 350 : 0)}px)`;
+      if (image.sizes !== nextSizes) nearbyImages.clear();
+      image.sizes = nextSizes;
+      if (warmNeighbors && viewerActive && image.complete && image.naturalWidth) preloadNeighbors();
+    }
+    function scrollSelectedIntoView() {
+      if (thumbnailsVisible && thumbnails[index]) thumbnails[index].scrollIntoView({ block: 'nearest', inline: 'nearest', behavior: 'auto' });
+    }
+    function setThumbnailsVisible(visible: boolean) {
+      swipe?.reset();
+      thumbnailsVisible = visible;
+      touchLayout ||= touchScreen.matches;
+      workspace.toggleAttribute('data-touch-layout', touchLayout);
+      if (!visible && sidebar.contains(document.activeElement)) thumbnailsToggle.focus({ preventScroll: true });
+      sidebar.hidden = !visible && !touchLayout;
+      sidebar.inert = !visible;
+      workspace.dataset.thumbnails = visible ? 'shown' : 'hidden';
+      thumbnailsToggle.setAttribute('aria-pressed', String(visible));
+      labelControl(thumbnailsToggle, visible ? 'Скрыть миниатюры' : 'Показать миниатюры');
+      updateImageSizes();
+      if (visible) requestAnimationFrame(scrollSelectedIntoView);
+    }
+    function finishImageLoad() {
+      if (!dialog?.open || !image.naturalWidth) return;
+      stage.setAttribute('aria-busy', 'false');
+      stage.classList.remove('is-loading');
+      loading.hidden = true;
+      errorMessage.hidden = true;
+      preloadNeighbors();
+    }
+    function adjacentImage(next: number) {
+      const target = (next + links.length) % links.length;
+      const cached = nearbyImages.get(target);
+      if (cached) return cached;
+      const link = links[target];
+      const adjacent = new Image();
+      adjacent.decoding = 'async'; adjacent.loading = 'eager'; adjacent.fetchPriority = 'low';
+      adjacent.sizes = image.sizes;
+      adjacent.addEventListener('error', () => { if (nearbyImages.get(target) === adjacent) nearbyImages.delete(target); }, { once: true });
+      adjacent.srcset = link.dataset.srcset || '';
+      adjacent.src = link.href;
+      void adjacent.decode().catch(() => {});
+      nearbyImages.set(target, adjacent);
+      return adjacent;
+    }
+    function preloadNeighbors() {
+      if (!viewerActive || index < 0 || links.length < 2) return;
+      // Keep strong references to at most the current frame and its two neighbors.
+      const keep = new Set([index, (index + 1) % links.length, (index - 1 + links.length) % links.length]);
+      for (const key of nearbyImages.keys()) if (!keep.has(key)) nearbyImages.delete(key);
+      adjacentImage(index + 1); adjacentImage(index - 1);
+    }
+    function show(next: number, focusThumbnail = false, fromSwipe = false) {
+      if (!links.length) return;
+      if (!fromSwipe) swipe?.reset();
+      const previousThumbnail = thumbnails[index];
+      if (previousThumbnail) { previousThumbnail.removeAttribute('aria-current'); previousThumbnail.tabIndex = -1; }
+      index = (next + links.length) % links.length;
+      const link = links[index];
+      const text = captionOf(link);
+      const sourceImage = link.querySelector('img');
+      image.width = Number(link.dataset.width) || sourceImage?.width || 3433;
+      image.height = Number(link.dataset.height) || sourceImage?.height || 2100;
+      image.alt = text;
+      image.loading = 'eager';
+      image.fetchPriority = 'high';
+      stage.setAttribute('aria-busy', 'true');
+      stage.classList.add('is-loading');
+      loading.hidden = false;
+      errorMessage.hidden = true;
+      updateImageSizes(false);
+      image.srcset = link.dataset.srcset ?? '';
+      image.src = link.href;
+      originalLink.href = link.href;
+      counter.textContent = `${index + 1} / ${links.length}`;
+      sidebarCounter.textContent = `${index + 1} / ${links.length}`;
+      const currentThumbnail = thumbnails[index];
+      if (currentThumbnail) {
+        currentThumbnail.setAttribute('aria-current', 'true');
+        currentThumbnail.tabIndex = 0;
+        if (focusThumbnail) currentThumbnail.focus({ preventScroll: true });
+      }
+      previousButton.disabled = nextButton.disabled = links.length < 2;
+      requestAnimationFrame(scrollSelectedIntoView);
+      if (image.complete && image.naturalWidth) queueMicrotask(finishImageLoad);
+    }
+    function buildThumbnails() {
+      const fragment = document.createDocumentFragment();
+      thumbnails = links.map((link, itemIndex) => {
+        const item = document.createElement('li');
+        const button = document.createElement('button');
+        button.type = 'button';
+        button.className = 'gallery-viewer-thumbnail';
+        button.dataset.index = String(itemIndex);
+        button.tabIndex = -1;
+        button.setAttribute('aria-label', `Показать фотографию ${itemIndex + 1}: ${captionOf(link)}`);
+        button.title = `Показать фотографию ${itemIndex + 1} из ${links.length}`;
+        button.dataset.tooltip = button.title;
+        const thumbnail = document.createElement('img');
+        const sourceImage = link.querySelector('img');
+        thumbnail.src = link.dataset.thumb || sourceImage?.currentSrc || sourceImage?.src || link.href;
+        thumbnail.alt = '';
+        if (link.dataset.position) thumbnail.style.objectPosition = link.dataset.position;
+        if (link.dataset.previewFit === 'contain') thumbnail.style.objectFit = 'contain';
+        thumbnail.width = 154;
+        thumbnail.height = 110;
+        thumbnail.loading = 'lazy';
+        thumbnail.decoding = 'async';
+        thumbnail.setAttribute('fetchpriority', 'low');
+        const number = document.createElement('span');
+        number.className = 'gallery-viewer-thumbnail-number';
+        number.textContent = String(itemIndex + 1).padStart(2, '0');
+        number.setAttribute('aria-hidden', 'true');
+        button.append(thumbnail, number);
+        item.append(button);
+        fragment.append(item);
+        return button;
+      });
+      rail.replaceChildren(fragment);
+    }
+    function cleanupViewer() {
+      if (!viewerActive) return;
+      viewerActive = false;
+      void exitOurFullscreen();
+      document.body.style.overflow = savedOverflow;
+      swipe?.reset(); nearbyImages.clear();
+      loading.hidden = true;
+      stage.classList.remove('is-loading');
+      stage.setAttribute('aria-busy', 'false');
+      rail.replaceChildren();
+      thumbnails = [];
+      links = [];
+      index = -1;
+      if (trigger?.isConnected) { trigger.dataset.returnedFocus = ''; trigger.focus({ preventScroll: true }); }
+    }
+    async function closeViewer() {
+      if (closing) return;
+      closing = true;
+      await exitOurFullscreen();
+      dialog?.close();
+      cleanupViewer();
+      closing = false;
+    }
+    document.addEventListener('click', (event) => {
+      if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || !(event.target instanceof Element)) return;
+      const link = event.target.closest<HTMLAnchorElement>('a[data-gallery-collection], a[data-gallerygroup], a[data-gallery]');
+      if (!link || !dialog || dialog.open) return;
+      const collection = link.dataset.galleryCollection;
+      const group = collection || groupOf(link);
+      // The cover comes first in the DOM and can also appear in the visible grid.
+      // Keep one frame per image, while letting either link open that same frame.
+      const seen = new Set<string>();
+      const groupLinks = collection ? collectionLinks(collection) : Array.from(document.querySelectorAll<HTMLAnchorElement>('a[data-gallerygroup], a[data-gallery]')).filter((item) => {
+        if (groupOf(item) !== group || seen.has(item.href)) return false;
+        seen.add(item.href);
+        return true;
+      });
+      if (!groupLinks.length) return;
+      event.preventDefault();
+      links = groupLinks;
+      index = -1;
+      trigger = link;
+      viewerActive = true;
+      savedOverflow = document.body.style.overflow;
+      document.body.style.overflow = 'hidden';
+      status.textContent = '';
+      setStory(group);
+      buildThumbnails();
+      setThumbnailsVisible(true);
+      setInfoVisible(false);
+      show(collection ? 0 : links.findIndex(item => item.href === link.href));
+      dialog.showModal();
+      updateFullscreenButton();
+      closeButton.focus({ preventScroll: true });
+      if (image.complete && image.naturalWidth) queueMicrotask(finishImageLoad);
+    }, listenerOptions);
+    thumbnailsToggle.addEventListener('click', () => {
+      if (isOurFullscreen()) { void exitOurFullscreen().then(() => setThumbnailsVisible(true)); }
+      else setThumbnailsVisible(!thumbnailsVisible);
+    }, listenerOptions);
+    infoToggle.addEventListener('click', () => setInfoVisible(!infoVisible), listenerOptions);
+    fullscreenButton.addEventListener('click', () => { void toggleFullscreen(); }, listenerOptions);
+    closeButton.addEventListener('click', () => { void closeViewer(); }, listenerOptions);
+    previousButton.addEventListener('click', () => show(index - 1), listenerOptions);
+    nextButton.addEventListener('click', () => show(index + 1), listenerOptions);
+    rail.addEventListener('click', (event) => {
+      if (!(event.target instanceof Element)) return;
+      const button = event.target.closest<HTMLButtonElement>('button[data-index]');
+      if (button) show(Number(button.dataset.index));
+    }, listenerOptions);
+    dialog.addEventListener('keydown', (event) => {
+      const thumbnailFocused = event.target instanceof Element && Boolean(event.target.closest('[data-viewer-thumbnails]'));
+      if (event.key === 'Tab') {
+        const focusable = Array.from(shell.querySelectorAll<HTMLElement>('button:not([disabled]), a[href], [tabindex="0"]')).filter(element => element.tabIndex >= 0 && !element.closest('[hidden]') && element.getClientRects().length);
+        const first = focusable[0],last = focusable[focusable.length - 1];
+        if (event.shiftKey && document.activeElement === first) { event.preventDefault(); last?.focus(); }
+        else if (!event.shiftKey && document.activeElement === last) { event.preventDefault(); first?.focus(); }
+      } else if (!event.repeat && ((event.altKey && event.key === 'Enter') || (!event.altKey && !event.ctrlKey && !event.metaKey && event.code === 'KeyF'))) {
+        event.preventDefault(); void toggleFullscreen();
+      } else if (event.key === 'Escape' && isOurFullscreen()) {
+        event.preventDefault(); event.stopPropagation(); void exitOurFullscreen();
+      } else if (event.key === 'ArrowLeft') {
+        event.preventDefault(); show(index - 1, thumbnailFocused);
+      } else if (event.key === 'ArrowRight') {
+        event.preventDefault(); show(index + 1, thumbnailFocused);
+      } else if (thumbnailFocused && (event.key === 'ArrowUp' || event.key === 'ArrowDown')) {
+        event.preventDefault(); show(index + (event.key === 'ArrowUp' ? -1 : 1) * (matchMedia('(max-width: 767px)').matches ? 1 : 2), true);
+      } else if (event.key === 'Home' || event.key === 'End') {
+        event.preventDefault(); show(event.key === 'Home' ? 0 : links.length - 1, thumbnailFocused);
+      }
+    }, listenerOptions);
+    dialog.addEventListener('cancel', (event) => {
+      event.preventDefault();
+      if (isOurFullscreen()) void exitOurFullscreen();
+      else void closeViewer();
+    }, listenerOptions);
+    dialog.addEventListener('close', () => { if (!dialog.open) cleanupViewer(); }, listenerOptions);
+    image.addEventListener('load', finishImageLoad, listenerOptions);
+    image.addEventListener('error', () => {
+      if (!dialog.open) return;
+      stage.setAttribute('aria-busy', 'false');
+      loading.hidden = true;
+      stage.classList.add('is-loading');
+      errorMessage.hidden = false;
+    }, listenerOptions);
+    document.addEventListener('fullscreenchange', updateFullscreenButton, listenerOptions);
+    swipe = enableGallerySwipe(stage, image, {
+      canStart: () => Boolean(dialog.open && !closing && stage.getAttribute('aria-busy') !== 'true'),
+      canSwipe: () => links.length > 1,
+      tap: () => { void toggleFullscreen(true); },
+      preview: step => adjacentImage(index + step),
+      commit: async step => {
+        show(index + step, false, true);
+        await image.decode().catch(() => {});
+      },
+      waiting: waiting => { loading.hidden = !waiting && stage.getAttribute('aria-busy') !== 'true'; },
+    }, listeners.signal);
+    document.addEventListener('astro:before-swap', () => {
+      void exitOurFullscreen();
+      if (dialog.open) dialog.close();
+      cleanupViewer();
+      listeners.abort();
+    }, { ...listenerOptions, once: true });
+  }
+</script>

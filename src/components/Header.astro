@@ -1,0 +1,111 @@
+---
+import Icon from './Icon.astro';
+import MotionRing from './MotionRing.astro';
+import BrandMark from './BrandMark.astro';
+import ContactIcon from './ContactIcon';
+import { contacts } from './ContactLinks';
+import '../styles/header-controls.css';
+import '../styles/header-contact-logos.css';
+interface Props { overlay?: boolean; }
+const { overlay = false } = Astro.props;
+const isLegal = /^\/(privacy|consent)\/?$/.test(Astro.url.pathname);
+const inquiryHref = isLegal ? '/#zayavka' : '#zayavka';
+const isInner = /^\/(proekty|uslugi)\//.test(Astro.url.pathname);
+const sections=[['Услуги','/#uslugi'],['Подход','/#podhod'],['Студийная съёмка','/#studio'],['Стоимость','/#stoimost'],['Полные серии','/#serii'],['Вопросы','/#voprosy'],['Контакты','/#kontakty']];
+---
+<header class:list={['site-header',{'site-header-overlay':overlay}]} data-inner={isInner || undefined}>
+  <a class="brand" href="/">
+    <BrandMark />
+    <span>Александр<br/>Кузнецов<span class="brand-role">Медицинский фотограф</span></span>
+  </a>
+  <div class="masthead-right">
+    <nav class="site-nav" aria-label="Основная навигация"><a href="/#uslugi">Услуги</a><a href="/#podhod">Подход</a><a href="/#stoimost">Стоимость</a><a href="/#serii">Серии</a><a href="/#kontakty">Контакты</a></nav>
+    <div class="header-actions"><div class="header-contact-actions"><a class="header-phone phone-motion has-tooltip" href="tel:+79658502552" title="Позвонить Александру"><ContactIcon type="phone" size={20} className="header-contact-icon quick-contact__phone-mark"/><span>+7 965 850-25-52</span><small class="control-tooltip" aria-hidden="true">Позвонить Александру</small></a><a class="header-cta has-tooltip" href={inquiryHref} aria-label="Заказать съёмку" title="Заказать съёмку" data-lead><span>Заказать съёмку</span><Icon name="diagonal" size={20}/><small class="control-tooltip" aria-hidden="true">Заказать съёмку</small></a></div><div class="header-navigation-actions">{isInner && <a class="home-return header-home-return motion-control has-tooltip" href="/" data-home-return aria-label="Вернуться на главную" title="Вернуться на главную"><MotionRing/><Icon name="arrow" size={22}/><span class="control-tooltip" aria-hidden="true">Вернуться на главную</span></a>}<button class="menu-toggle" data-menu-open data-tooltip-disabled aria-label="Открыть меню" aria-controls="site-navigation" aria-expanded="false"><span></span><span></span></button></div></div>
+  </div>
+</header>
+<div class="floating-controls" aria-label="Быстрая навигация" data-inner={isInner || undefined} data-legal={isLegal || undefined}>
+  <button class="menu-toggle floating-menu motion-control" data-menu-open data-tooltip-disabled aria-label="Открыть меню" aria-controls="site-navigation" aria-expanded="false"><MotionRing/><span></span><span></span></button>
+  <button class="floating-contact motion-control phone-motion" data-tooltip-disabled aria-label="Открыть способы связи" aria-controls="quick-contacts" aria-expanded="false"><MotionRing/><ContactIcon type="phone" size={22} className="header-contact-icon quick-contact__phone-mark"/></button>
+  <a class="floating-top motion-control has-tooltip" href="#main-content" aria-label="Вернуться к началу страницы" title="Вернуться к началу страницы"><MotionRing/><Icon name="arrow" size={22}/><small class="control-tooltip" aria-hidden="true">Вернуться к началу страницы</small></a>
+  {(isInner || isLegal) && (
+    <a class="home-return floating-home-return motion-control has-tooltip"
+      href="/" data-home-return={isInner || undefined}
+      aria-label="Вернуться на главную" title="Вернуться на главную">
+      <MotionRing />
+      <Icon name="arrow" size={22} />
+      <span class="control-tooltip" aria-hidden="true">Вернуться на главную</span>
+    </a>
+  )}
+  <div id="quick-contacts" class="quick-contact-panel" hidden><p>Связаться с Александром</p>{contacts.filter(contact=>contact.type!=='email').map(contact=><a class:list={{'phone-motion':contact.type==='phone'}} href={contact.href} title={contact.title} data-tooltip={contact.title} target={['phone','email'].includes(contact.type)?undefined:'_blank'} rel={['phone','email'].includes(contact.type)?undefined:'noopener noreferrer'}><span class="quick-contact-mark" aria-hidden="true"><ContactIcon type={contact.type} size={22} className={`header-contact-icon${contact.type==='phone'?' quick-contact__phone-mark':''}`}/></span>{contact.label}</a>)}<a href={inquiryHref} data-lead class="quick-contact-order"><span class="quick-contact-mark" aria-hidden="true"><Icon name="camera" size={22}/></span>Заказать съёмку</a></div>
+</div>
+<dialog class="navigation-panel" id="site-navigation" aria-labelledby="navigation-title">
+  <div class="navigation-motion-tools" aria-label="Быстрые действия">
+    <a class="navigation-top navigation-tool motion-control" href="#main-content" data-tooltip-disabled aria-label="Вернуться к началу страницы"><MotionRing/><Icon name="arrow" size={22}/></a>
+    {isInner && <a class="navigation-home navigation-tool home-return motion-control has-tooltip" href="/" data-home-return aria-label="Вернуться на главную" title="Вернуться на главную"><MotionRing/><Icon name="arrow" size={22}/><span class="control-tooltip" aria-hidden="true">Вернуться на главную</span></a>}
+    <button class="menu-toggle navigation-close motion-control" type="button" data-tooltip-disabled aria-label="Закрыть меню"><MotionRing/><span></span><span></span></button>
+  </div>
+  <div class="navigation-content"><p id="navigation-title" class="navigation-title">Медицинская фотография</p>
+  <nav aria-label="Разделы сайта">{sections.map(([label,href],i)=><a href={href}><span aria-hidden="true">0{i+1}</span>{label}<Icon name="diagonal" size={24}/></a>)}</nav>
+  <a class="button button-blue navigation-inquiry" href={inquiryHref} data-lead><span class="button-label">Заказать съёмку</span><Icon name="diagonal" size={22}/></a>
+  <div class="navigation-contacts"><a class="phone-motion" href="tel:+79658502552" title="Позвонить Александру" data-tooltip="Позвонить Александру"><ContactIcon type="phone" size={22} className="header-contact-icon quick-contact__phone-mark"/>+7 965 850-25-52</a><div>{contacts.filter(contact=>!['phone','email'].includes(contact.type)).map(contact=><a href={contact.href} title={contact.title} data-tooltip={contact.title} target="_blank" rel="noopener noreferrer"><ContactIcon type={contact.type} size={22} className="header-contact-icon"/>{contact.label}</a>)}</div><span>Москва и область · Выезды по России</span></div></div>
+</dialog>
+<script>
+  const header=document.querySelector<HTMLElement>('.site-header')!;
+  const menu=document.querySelector<HTMLDialogElement>('.navigation-panel')!;
+  const brand=header.querySelector<HTMLElement>('.brand')!,logoMotion=matchMedia('(prefers-reduced-motion: reduce)');
+  function resetLogo(){brand.style.removeProperty('--globe-tilt-x');brand.style.removeProperty('--globe-tilt-y');}
+  brand.addEventListener('pointermove',event=>{if(logoMotion.matches||event.pointerType==='touch')return;const rect=brand.getBoundingClientRect();brand.style.setProperty('--globe-tilt-x',String((.5-(event.clientY-rect.top)/rect.height)*22)+'deg');brand.style.setProperty('--globe-tilt-y',String(((event.clientX-rect.left)/rect.width-.5)*28)+'deg');},{passive:true});
+  brand.addEventListener('pointerleave',resetLogo);brand.addEventListener('blur',resetLogo);logoMotion.addEventListener('change',resetLogo);
+  const syncLogoVisibility=()=>header.toggleAttribute('data-motion-paused',document.hidden);document.addEventListener('visibilitychange',syncLogoVisibility);syncLogoVisibility();
+  const floating=document.querySelector<HTMLElement>('.floating-controls')!;
+  const triggers=document.querySelectorAll<HTMLButtonElement>('[data-menu-open]');
+  const contactButton=document.querySelector<HTMLButtonElement>('.floating-contact')!;
+  const contactPanel=document.querySelector<HTMLElement>('.quick-contact-panel')!;
+  const menuClose=menu.querySelector<HTMLButtonElement>('.navigation-close')!;
+  let opener:HTMLElement|null=null,previousOverflow='',closeTimer=0;
+  function contactPopover(button:HTMLButtonElement,panel:HTMLElement){
+    let animation:Animation|null=null;
+    return(open:boolean)=>{
+      if(button.getAttribute('aria-expanded')===String(open))return;
+      const start=panel.hidden?{opacity:'0',transform:'translateY(-8px) scale(.97)'}:{opacity:getComputedStyle(panel).opacity,transform:getComputedStyle(panel).transform};
+      animation?.cancel();animation=null;button.setAttribute('aria-expanded',String(open));panel.inert=!open;
+      if(logoMotion.matches){panel.hidden=!open;return;}
+      panel.hidden=false;
+      const current=panel.animate([start,{opacity:open?'1':'0',transform:open?'translateY(0) scale(1)':'translateY(-6px) scale(.98)'}],{duration:open?360:220,easing:'cubic-bezier(.22,.61,.36,1)',fill:'both'});
+      animation=current;
+      current.finished.then(()=>{if(animation!==current)return;panel.hidden=!open;current.cancel();animation=null;}).catch(()=>{});
+    };
+  }
+  const setContacts=contactPopover(contactButton,contactPanel);
+  function closeContacts(restore=false){setContacts(false);if(restore)contactButton.focus({preventScroll:true});}
+  function openMenu(event:Event){
+    if(menu.open)return;closeContacts();clearTimeout(closeTimer);opener=event.currentTarget as HTMLElement;
+    const rect=opener.getBoundingClientRect(),size=rect.width,tools=Array.from(menu.querySelectorAll<HTMLElement>('.navigation-tool')),step=size+10;
+    const direction=rect.left>=tools.length*step+12?-1:1;
+    menu.style.setProperty('--menu-control-x',rect.left+'px');menu.style.setProperty('--menu-control-y',rect.top+'px');menu.style.setProperty('--menu-control-size',size+'px');
+    tools.forEach((tool,index)=>tool.style.setProperty('--tool-offset',String(direction*(tools.length-index)*step)+'px'));
+    previousOverflow=document.body.style.overflow;document.body.style.overflow='hidden';document.documentElement.classList.add('nav-is-open');triggers.forEach(button=>button.setAttribute('aria-expanded','true'));
+    menu.showModal();menuClose.focus({preventScroll:true});requestAnimationFrame(()=>requestAnimationFrame(()=>menu.classList.add('is-open')));
+  }
+  function closeMenu(immediate=false){if(!menu.open)return;menu.classList.remove('is-open');document.documentElement.classList.remove('nav-is-open');clearTimeout(closeTimer);if(immediate){menu.close();document.body.style.overflow=previousOverflow;}else closeTimer=window.setTimeout(()=>menu.close(),logoMotion.matches?0:380);}
+  triggers.forEach(button=>{button.addEventListener('click',openMenu);button.addEventListener('keydown',event=>{if(event.key==='ArrowDown'){event.preventDefault();openMenu(event);}});});
+  menuClose.addEventListener('click',()=>closeMenu());
+  menu.addEventListener('cancel',event=>{event.preventDefault();closeMenu();});
+  menu.addEventListener('keydown',event=>{if(event.key!=='Tab')return;const items=Array.from(menu.querySelectorAll<HTMLElement>('a,button')).filter(item=>item.getClientRects().length);const first=items[0],last=items.at(-1);if(event.shiftKey&&document.activeElement===first){event.preventDefault();last?.focus();}else if(!event.shiftKey&&document.activeElement===last){event.preventDefault();first?.focus();}});
+  menu.addEventListener('close',()=>{clearTimeout(closeTimer);menu.classList.remove('is-open');document.documentElement.classList.remove('nav-is-open');const anotherDialog=document.querySelector('dialog[open]');document.body.style.overflow=anotherDialog?'hidden':previousOverflow;triggers.forEach(button=>button.setAttribute('aria-expanded','false'));if(!anotherDialog){requestAnimationFrame(()=>{if(document.querySelector('dialog[open]'))return;const fallback=floating.classList.contains('is-visible')?floating.querySelector<HTMLElement>('[data-menu-open]'):header.querySelector<HTMLElement>('[data-menu-open]');const target=opener&&!opener.closest('[inert]')&&getComputedStyle(opener).visibility==='visible'?opener:fallback;target?.focus({preventScroll:true});});}});
+  menu.addEventListener('click',event=>{const link=(event.target as Element).closest('a');if(link)closeMenu(link.matches('[data-lead],[href="#zayavka"]'));if(event.target===menu){const rect=menu.getBoundingClientRect();const mouse=event as MouseEvent;if(mouse.clientX<rect.left||mouse.clientX>rect.right||mouse.clientY<rect.top||mouse.clientY>rect.bottom)closeMenu();}});
+  contactButton.addEventListener('click',event=>{event.stopPropagation();const open=contactButton.getAttribute('aria-expanded')!=='true';setContacts(open);if(open&&(event as MouseEvent).detail===0)contactPanel.querySelector('a')?.focus();});
+  document.addEventListener('pointerdown',event=>{const mark=(event.target as Element).closest('.phone-motion')?.querySelector('.quick-contact__phone-mark');if(!mark||logoMotion.matches)return;mark.classList.remove('is-ringing');void mark.getBoundingClientRect();mark.classList.add('is-ringing');},{passive:true});
+  document.addEventListener('animationend',event=>{if((event as AnimationEvent).animationName==='quick-contact-phone-ring')(event.target as Element).classList.remove('is-ringing');});
+  menu.querySelector('.navigation-top')!.addEventListener('click',event=>{event.preventDefault();closeMenu();window.scrollTo({top:0,behavior:logoMotion.matches?'instant':'smooth'});});
+  document.addEventListener('click',event=>{if(!floating.contains(event.target as Node))closeContacts();});
+  document.addEventListener('keydown',event=>{if(event.key==='Escape'&&!contactPanel.hidden)closeContacts(true);});
+  floating.addEventListener('focusout',event=>{if(event.relatedTarget instanceof Node&&!floating.contains(event.relatedTarget))closeContacts();});
+  floating.querySelector('.floating-top')!.addEventListener('click',event=>{event.preventDefault();closeContacts();window.scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});});
+  let queued=false;
+  function update(){const compact=window.scrollY>120;header.classList.toggle('is-scrolled',compact);header.inert=compact;floating.classList.toggle('is-visible',compact);floating.inert=!compact;if(!compact)closeContacts();}
+  window.addEventListener('scroll',()=>{if(!queued){queued=true;requestAnimationFrame(()=>{update();queued=false;});}},{passive:true});update();
+</script>
+
+
+

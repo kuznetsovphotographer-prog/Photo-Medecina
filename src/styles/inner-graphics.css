@@ -1,0 +1,190 @@
+.inner-graphic-section {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+}
+
+.inner-graphic-section > :not(.inner-graphics) {
+  position: relative;
+  z-index: 1;
+}
+
+.inner-graphics {
+  position: absolute;
+  z-index: 0;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.inner-graphics .exposure-field {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.animated-glyph {
+  --glyph-size: 25px;
+  display: inline-grid;
+  place-items: center;
+  position: relative;
+  flex: 0 0 auto;
+  width: calc(var(--glyph-size) + 24px);
+  height: calc(var(--glyph-size) + 24px);
+  border: 1px solid rgba(102, 131, 176, .24);
+  border-radius: 50%;
+  color: #5176bd;
+  background: rgba(250, 251, 252, .45);
+  vertical-align: middle;
+  transition: color 220ms ease, border-color 220ms ease, background-color 220ms ease;
+}
+
+.animated-glyph svg {
+  width: var(--glyph-size);
+  height: var(--glyph-size);
+  overflow: visible;
+}
+
+.animated-glyph svg path {
+  stroke-dasharray: 100;
+  stroke-dashoffset: 0;
+  animation: var(--glyph-trace, none);
+}
+
+.animated-glyph[data-glyph='camera'] svg circle,
+.animated-glyph[data-glyph='focus'] svg circle {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: var(--glyph-lens, none);
+}
+
+.animated-glyph[data-glyph='retouch'] svg circle {
+  animation: var(--glyph-adjust, none);
+}
+
+.animated-glyph[data-glyph='camera']::after,
+.animated-glyph[data-glyph='light']::after {
+  position: absolute;
+  inset: 4px;
+  content: '';
+  border: 1px solid rgba(81, 127, 225, .6);
+  border-radius: inherit;
+  opacity: 0;
+  pointer-events: none;
+  animation: var(--glyph-flash, none);
+}
+
+.glyph-trigger:focus-within .animated-glyph,
+a:focus-visible .animated-glyph,
+button:focus-visible .animated-glyph {
+  --glyph-trace: inner-glyph-trace 750ms ease both;
+  --glyph-lens: inner-glyph-lens 650ms ease both;
+  --glyph-adjust: inner-glyph-adjust 700ms ease both;
+  --glyph-flash: inner-glyph-flash 700ms ease both;
+  border-color: rgba(36, 94, 240, .48);
+  color: var(--blue);
+  background-color: rgba(36, 94, 240, .035);
+}
+
+@media (hover: hover) {
+  .animated-glyph:hover,
+  .glyph-trigger:hover .animated-glyph,
+  a:hover .animated-glyph,
+  button:hover .animated-glyph {
+    --glyph-trace: inner-glyph-trace 750ms ease both;
+    --glyph-lens: inner-glyph-lens 650ms ease both;
+    --glyph-adjust: inner-glyph-adjust 700ms ease both;
+    --glyph-flash: inner-glyph-flash 700ms ease both;
+    border-color: rgba(36, 94, 240, .48);
+    color: var(--blue);
+    background-color: rgba(36, 94, 240, .035);
+  }
+}
+
+@keyframes inner-glyph-trace {
+  from { stroke-dashoffset: 100; }
+  to { stroke-dashoffset: 0; }
+}
+@keyframes inner-glyph-lens {
+  0%, 100% { transform: scale(1); }
+  45% { transform: scale(.78); }
+}
+@keyframes inner-glyph-adjust {
+  0%, 100% { transform: translateY(0); }
+  45% { transform: translateY(-2px); }
+}
+@keyframes inner-glyph-flash {
+  0%, 100% { opacity: 0; transform: scale(.9); }
+  38% { opacity: .65; }
+  70% { opacity: 0; transform: scale(1.14); }
+}
+
+.service-hero-label {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  margin-bottom: 16px;
+}
+.service-hero-label .section-label { margin: 0; }
+.service-hero-label .medical-figure {
+  width: 140px;
+  height: 100px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+
+.service-gallery-title {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 30px;
+}
+.service-gallery-title .gallery-heading { margin: 0; }
+.service-gallery .service-photo-skull > img { object-position: 50% 15%; }
+
+.service-detail-section.inner-graphic-section { background: rgba(250, 251, 252, .92); }
+.service-detail-section .detail-grid article { min-width: 0; }
+.service-detail-heading { display: grid; gap: 22px; align-content: start; }
+.service-detail-heading h2 { margin: 0; }
+
+.service-preparation .preparation-step {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: 12px;
+}
+.service-preparation li { align-items: center; }
+.service-preparation .preparation-number { color: var(--blue); font-size: 12px; }
+.service-preparation .animated-glyph { --glyph-size: 21px; }
+
+@media (min-width: 1024px) {
+  .service-detail-heading { margin-bottom: 20px; }
+}
+
+@media (max-width: 767px) {
+  .service-hero-label { gap: 12px; margin-bottom: 18px; }
+  .service-hero-label .medical-figure { width: 112px; height: 82px; }
+  .service-gallery-title { gap: 14px; margin-bottom: 23px; }
+  .service-gallery-title .animated-glyph { --glyph-size: 22px; }
+  .service-detail-heading { display: flex; align-items: center; gap: 17px; }
+  .service-detail-heading .animated-glyph { --glyph-size: 22px; }
+  .service-preparation li { align-items: flex-start; gap: 15px; }
+  .service-preparation .preparation-step { flex-direction: column; gap: 7px; }
+  .service-preparation .animated-glyph { --glyph-size: 19px; }
+  .service-preparation .preparation-number { line-height: 1.2; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animated-glyph,
+  .animated-glyph svg path,
+  .animated-glyph svg circle,
+  .animated-glyph::after {
+    animation: none !important;
+    transition: none;
+  }
+}

@@ -1,0 +1,94 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Photo from '../components/Photo.astro';
+import Icon from '../components/Icon.astro';
+import ParticleField from '../components/ParticleField';
+import LiveViewCharacter from '../components/LiveViewCharacter';
+import MedicalFigure from '../components/MedicalFigure';
+import HeroSignal from '../components/HeroSignal.astro';
+import ServiceDivider from '../components/ServiceDivider.astro';
+import ExposureField from '../components/ExposureField';
+import Pricing from '../components/Pricing.astro';
+import Inquiry from '../components/Inquiry.astro';
+import Faq from '../components/Faq.astro';
+import { services, projects } from '../data/content';
+import { serviceStories } from '../data/service-stories';
+import { cover, imageUrl, projectGalleryPhotos } from '../lib/photos';
+import '../styles/service-stories.css';
+const benefits = [
+  { icon: 'screen', title: 'Кадры сразу на ноутбуке', text: 'Вы видите результат во время съёмки. Вместе оцениваем свет, позы и детали — и сразу корректируем.' },
+  { icon: 'focus', title: 'Помогаю в каждом кадре', text: 'Подсказываю положение рук, ракурс и действия. Врачам не нужно заранее учиться позировать.' },
+  { icon: 'hand', title: 'Бережно к вашей технике', text: 'Аккуратно работаю рядом с медицинским оборудованием. После съёмки возвращаю всё на место.' },
+  { icon: 'light', title: 'Свой профессиональный свет', text: 'Привожу оборудование с собой. Подбираю свет для портретов, помещений и рабочих сцен.' },
+];
+const orderedProjects = ['weeksmile', 'simpla-dental', 'dental-smile', 'satori-dent', 'zubfeya', 'pavel-anesteziolog', 'stomalina'].map(slug => projects.find(project => project.slug === slug)!);
+---
+<BaseLayout overlayHeader>
+  <Fragment slot="head"><link rel="preload" as="image" href={imageUrl(cover.src)} media="(min-width: 768px)" fetchpriority="high" /><link rel="preload" as="image" href={imageUrl(cover.mobileSrc)} media="(max-width: 767px)" fetchpriority="high" /></Fragment>
+  <section class="hero" aria-labelledby="hero-title">
+    <picture class="hero-picture"><source media="(max-width: 767px)" srcset={imageUrl(cover.mobileSrc)} width={cover.mobileWidth} height={cover.mobileHeight} /><img src={imageUrl(cover.src)} width={cover.width} height={cover.height} alt={cover.alt} fetchpriority="high" loading="eager" /></picture>
+    <div class="hero-copy"><HeroSignal />
+      <p class="hero-intro"><span class="status-dot"></span> Для клиник и частных врачей</p>
+      <div class="hero-headline"><h1 id="hero-title">Медицинская<br />фотосъёмка<br /><span class="hero-city">в Москве</span></h1></div>
+      <p class="hero-description">Доверие к клинике начинается до первого визита. Покажу ваши сильные стороны через фотографии врачей, их работы, интерьеров и оборудования.</p>
+      <a href="#zayavka" data-lead class="button button-blue hero-button"><span class="button-label">Заказать съёмку</span><Icon name="diagonal" size={22} /></a>
+      <p class="hero-location">Москва и область. Выезд по России.</p>
+    </div>
+    <div class="hero-particles"><ParticleField variant="sphere" client:idle /></div>
+    <a class="hero-scroll" href="#uslugi" data-signal-cue><span>Что снимаю</span><svg width="24" height="30" viewBox="0 0 24 30" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><defs><linearGradient id="hero-scroll-stem-gradient" x1="12" y1="3" x2="12" y2="24" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#245ef0" stop-opacity=".13"/><stop offset=".25" stop-color="#7185ac" stop-opacity=".38"/><stop offset=".65" stop-color="currentColor" stop-opacity=".82"/><stop offset="1" stop-color="currentColor"/></linearGradient><linearGradient id="hero-scroll-tip-gradient" x1="12" y1="24" x2="12" y2="18" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#245ef0"/><stop offset="1" stop-color="#245ef0" stop-opacity=".2"/></linearGradient></defs><path class="hero-scroll-stem" d="M12 3v21" stroke="url(#hero-scroll-stem-gradient)"/><path class="hero-scroll-tip" d="m6 18 6 6 6-6"/><path class="hero-scroll-tip-pulse" d="m6 18 6 6 6-6" stroke="url(#hero-scroll-tip-gradient)" vector-effect="non-scaling-stroke"/></svg></a>
+  </section>
+
+  <section class="services-section service-stories-section section-space" id="uslugi"><div class="container">
+    <div class="section-intro"><div><span class="section-label">От человека до пространства</span><h2>Всё, из чего<br />складывается клиника.</h2></div><p>Один визуальный язык для вашего сайта и рекламы. Можно снять отдельное направление или собрать несколько задач за один выезд.</p></div>
+    <div class="service-stories">{services.map((service, index) => <Fragment><article class:list={['service-story', { 'service-story-reverse': index % 2 === 1 }]} data-service-story={service.slug} aria-labelledby={`service-story-${service.slug}`}>
+      <a class="service-photo service-story-photo" href={`/uslugi/${service.slug}/`} data-tooltip-disabled aria-label={`Открыть раздел «${service.shortTitle}»`}><Photo id={service.imageIds[0]} card sizes="(min-width: 1760px) 848px, (min-width: 960px) 49vw, 100vw" /><span class="image-corner"><Icon name="diagonal" size={24} /></span></a>
+      <div class="service-story-copy">
+        <div class="service-story-heading"><h3 id={`service-story-${service.slug}`}>{service.shortTitle}</h3><MedicalFigure service={service.slug} client:visible /></div>
+        <p class="service-story-intro">{serviceStories[service.slug].intro}</p>
+        <div class="service-story-points">{serviceStories[service.slug].points.map((point, i) => <details class="service-story-point" data-faq-item data-service-story-item>
+          <summary id={`service-${service.slug}-question-${i + 1}`} aria-controls={`service-${service.slug}-answer-${i + 1}`}><span>{point.question}</span><Icon name="plus" size={18} /></summary>
+          <div class="faq-answer" id={`service-${service.slug}-answer-${i + 1}`} aria-labelledby={`service-${service.slug}-question-${i + 1}`}><div class="faq-answer-inner"><p>{point.answer}</p></div></div>
+        </details>)}</div>
+        <a href={`/uslugi/${service.slug}/`} class="text-link service-story-link"><span class="service-story-link-label">{serviceStories[service.slug].linkText}</span><Icon name="diagonal" size={20} /></a>
+      </div>
+    </article>{index < services.length - 1 && <ServiceDivider />}</Fragment>)}</div>
+  </div></section>
+  <script>
+    import { initFaq } from '../scripts/faq';
+    import { initServiceHeadings } from '../scripts/service-headings';
+    import { initServiceLinks } from '../scripts/service-links';
+    initFaq();
+    initServiceHeadings();
+    initServiceLinks();
+  </script>
+
+  <section class="approach-section section-space" id="podhod"><ExposureField client:visible /><div class="container">
+    <div class="approach-heading"><div><span class="section-label">Спокойный процесс. Точный результат.</span><h2>Вы видите кадр.<br />Пока мы его снимаем.</h2></div><div class="optical-cloud"><LiveViewCharacter client:visible /></div></div>
+    <div class="tether-flow"><span>Свой свет</span><i></i><span>Кадр на ноутбуке</span><i></i><span>Правки сразу</span></div>
+    <div class="benefit-grid">{benefits.map(item => <article class="benefit"><span class="benefit-icon"><Icon name={item.icon} size={28} /></span><h3>{item.title}</h3><p>{item.text}</p></article>)}</div>
+    <div class="approach-note"><Icon name="document" size={22} /><p>Работаю по договорённости с вашей командой: заранее обсуждаем график, участие сотрудников и доступ к помещениям. Возможен договор и соглашение о конфиденциальности.</p></div>
+  </div></section>
+
+  <section class="process-section section-space light-graphics-section"><ExposureField tone="light" client:visible /><div class="container">
+    <div class="section-intro"><div><span class="section-label">Как проходит съёмка</span><h2>От первой идеи<br />до готовой серии.</h2></div><p>Помогу придумать и организовать съёмку. От вас — пожелания, удобные даты и график врачей. Вместе составим план, который впишется в работу клиники.</p></div>
+    <div class="process-grid">{[
+      ['discussion', 'Обсуждаем задачу', 'Разберём, какие фотографии нужны для сайта и рекламы и что важно рассказать пациентам. Предложу сюжеты под ваши услуги и задачи.'],
+      ['planning', 'Готовим съёмку', 'Согласуем, какие услуги покажем и какие сцены снимем. Определим участников, помещения и расписание. При необходимости подберём студию под вашу идею.'],
+      ['camera', 'Снимаем и смотрим', 'Привезу свет, помогу с позами и действиями. Кадры выводятся на ноутбук — результат можно сразу обсудить.'],
+      ['retouch', 'Отбираем и обрабатываем', 'Вы получаете галерею в цветокоррекции, выбираете кадры для ретуши. Готовую серию передаю в полном и веб-разрешении.'],
+    ].map(([icon, title, text], i) => <article><div class="process-step-meta"><span class="process-icon" aria-hidden="true"><Icon name={icon} size={27} /></span><span class="process-number">0{i + 1}</span></div><h3>{title}</h3><p>{text}</p></article>)}</div>
+    <div class="retouch-note"><span class="section-label">После съёмки</span><p>Аккуратная ретушь портретов, чистый фон и внимание к деталям. Сложные доработки и использование нейросетей для идей обсуждаем отдельно.</p></div>
+  </div></section>
+
+  <section class="studio-section light-graphics-section" id="studio"><ExposureField tone="light" client:visible /><div class="container"><div class="studio-heading"><div><span class="section-label">Можно выйти за пределы кабинета</span><h2>У вашей команды<br />есть характер.</h2></div><div><p>Покажем его в студии. Придумаем концепцию, подберём пространство и образы. Снимем общую фотографию, небольшие группы и креативные портреты.</p><a href="/uslugi/studiynaya-semka/" class="text-link">О студийной съёмке <Icon name="diagonal" size={20} /></a></div></div><div class="studio-editorial"><figure class="studio-frame"><Photo id={188} gallery="studio-preview" sizes="(min-width: 768px) 31vw, 100vw" /><figcaption>Команда целиком</figcaption></figure><figure class="studio-frame"><Photo id={185} gallery="studio-preview" sizes="(min-width: 768px) 31vw, 100vw" /><figcaption>Небольшие группы</figcaption></figure><figure class="studio-frame"><Photo id={189} gallery="studio-preview" sizes="(min-width: 768px) 31vw, 100vw" /><figcaption>Новый ракурс</figcaption></figure></div></div></section>
+
+  <Pricing />
+  <Inquiry />
+
+  <section class="projects-section section-space" id="serii"><div class="container">
+    <div class="section-intro"><div><span class="section-label">Полные серии</span><h2>Одна клиника.<br />Много точек зрения.</h2></div><p>Посмотрите съёмки целиком: от портретов и рабочих сцен до оборудования и интерьеров. Здесь можно оценить, как фотографии работают вместе.</p></div>
+    <div class="projects-grid">{orderedProjects.map(project => <article class:list={['project-card', { 'project-card-wide': project.slug === 'weeksmile' }]} data-project={project.slug}><a href={`/proekty/${project.slug}/`} class="project-photo"><Photo id={project.coverId} card sizes={project.slug === 'weeksmile' ? '(min-width: 768px) 90vw, 100vw' : '(min-width: 768px) 45vw, 100vw'} /><span class="project-open"><span>Смотреть серию</span><Icon name="diagonal" size={23} /></span></a><div class="project-caption"><div><h3><a href={`/proekty/${project.slug}/`}>{project.name}</a></h3><p>{project.subtitle}</p></div><span class="project-count">{projectGalleryPhotos(project.slug).length} фото</span></div></article>)}</div>
+  </div></section>
+  <Faq />
+</BaseLayout>
+

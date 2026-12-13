@@ -1,0 +1,36 @@
+/* A shared opening cue for formats, full series and individual photographs. */
+/* The owner selected the close, soft shadow from the separate photo-depth lab. */
+:is(.hero,.service-photo,.service-story-photo,.project-photo,.related-photo,.photo-link,.inner-cover,.project-cover){box-shadow:0 2px 5px #1a2e4010,0 13px 22px -17px #1a2e403d}
+.service-story-photo>img,.project-photo>img,.related-photo>img,.photo-link>img{transform-origin:50% 0;transition:transform 600ms cubic-bezier(.2,.65,.3,1)}
+.image-corner,.project-open,.photo-zoom{transition:background-color 220ms,color 220ms,box-shadow 220ms}
+.photo-zoom{transition:background-color 220ms,color 220ms,box-shadow 220ms,transform 280ms cubic-bezier(.22,.61,.36,1)}
+.image-corner>svg,.project-open>svg{transition:transform 320ms cubic-bezier(.22,.61,.36,1)}
+.related-card>.related-photo{position:relative;display:block;aspect-ratio:3/2;margin:0;overflow:hidden;border-radius:8px;background:var(--surface)}
+.related-photo>img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.related-card>.related-photo>.image-corner{margin:0}
+/* Keep the cover's existing responsive crop on the image, with one shared shadow. */
+.hero-photo-link{min-width:0;border-radius:8px;background:transparent}
+.hero-photo-link>img{box-shadow:none}
+@media(hover:hover) and (pointer:fine){
+ .service-story-photo:hover>img,.project-photo:hover>img,.related-card:hover .related-photo>img,.photo-link:hover>img{transform:scale(1.025)}
+ .service-story-photo:hover .image-corner,.project-photo:hover .project-open,.related-card:hover .image-corner,.photo-link:hover .photo-zoom{background:#245ef0;color:#fff;box-shadow:0 4px 18px #245ef02e}
+ .photo-link:hover .photo-zoom{transform:scale(1.14)}
+ .service-story-photo:hover .image-corner>svg,.project-photo:hover .project-open>svg,.related-card:hover .image-corner>svg{transform:translate(2px,-2px)}
+}
+.service-story-photo:focus-visible>img,.project-photo:focus-visible>img,.related-card:focus-visible .related-photo>img,.photo-link:focus-visible>img{transform:scale(1.025)}
+.service-story-photo:focus-visible .image-corner,.project-photo:focus-visible .project-open,.related-card:focus-visible .image-corner,.photo-link:focus-visible .photo-zoom{background:#245ef0;color:#fff}
+.photo-link:focus-visible .photo-zoom{transform:scale(1.14)}
+.service-story-photo[data-preview-pressed]>img,.project-photo[data-preview-pressed]>img,.related-card[data-preview-pressed] .related-photo>img,.photo-link[data-preview-pressed]>img{transform:scale(1.025)}
+.service-story-photo[data-preview-pressed] .image-corner,.project-photo[data-preview-pressed] .project-open,.related-card[data-preview-pressed] .image-corner,.photo-link[data-preview-pressed] .photo-zoom{background:#245ef0;color:#fff}
+.service-story-photo[data-preview-pressed] .image-corner>svg,.project-photo[data-preview-pressed] .project-open>svg,.related-card[data-preview-pressed] .image-corner>svg{transform:translate(2px,-2px)}
+@media(hover:none),(pointer:coarse){
+ .service-story-photo:active>img,.project-photo:active>img,.related-card:active .related-photo>img,.photo-link:active>img{transform:scale(1.025)}
+ .service-story-photo:active .image-corner,.project-photo:active .project-open,.related-card:active .image-corner,.photo-link:active .photo-zoom{background:#245ef0;color:#fff}
+ .service-story-photo:active .image-corner>svg,.project-photo:active .project-open>svg,.related-card:active .image-corner>svg{transform:translate(2px,-2px)}
+}
+/* These portraits require their complete frame to keep every head visible. */
+.photo-link>img[style*="object-fit:contain"],.service-story-photo>img[style*="object-fit:contain"],.project-photo>img[style*="object-fit:contain"],.related-photo>img[style*="object-fit:contain"]{transform:none!important}
+@media(prefers-reduced-motion:reduce){
+ .service-story-photo>img,.project-photo>img,.related-photo>img,.photo-link>img,.image-corner>svg,.project-open>svg,.photo-zoom{transform:none!important;transition:none}
+ .image-corner,.project-open,.photo-zoom{transition:none}
+}

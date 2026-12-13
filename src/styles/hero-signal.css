@@ -1,0 +1,20 @@
+/* The title outline continues to the fixed top of the downward navigation cue. */
+@property --hero-cue-energy{syntax:'<number>';inherits:true;initial-value:0}
+.hero>.hero-signal.hero-signal-connected{position:absolute;inset:0;width:100%;height:100%;z-index:4;pointer-events:none}
+.hero>.hero-signal.hero-signal-connected svg{display:block;width:100%;height:100%;overflow:visible}
+.hero .hero-signal-connected .signal-runner{animation:hero-signal-travel var(--hero-signal-duration,28s) linear infinite;animation-play-state:paused}
+.hero[data-signal-active] .hero-signal-connected .signal-runner{animation-play-state:running}
+.hero .hero-scroll[data-signal-cue]{--hero-cue-energy:0;font-size:clamp(16px,.95vw,18px);line-height:1.3;min-height:36px;gap:13px;padding:0;color:color-mix(in srgb,#53627a,#245ef0 calc(var(--hero-cue-energy)*100%));filter:drop-shadow(0 0 calc(var(--hero-cue-energy)*5px) rgb(36 94 240/calc(var(--hero-cue-energy)*.15)))}
+.hero .hero-scroll[data-signal-cue]>svg{width:24px;height:30px;transform:none;overflow:visible}
+.hero .hero-scroll[data-signal-cue]>span{position:relative;transform:translateY(calc(var(--hero-cue-energy)*-1px))}
+.hero .hero-scroll[data-signal-cue]>span::after{content:'';position:absolute;left:0;right:0;bottom:-5px;height:1px;background:currentColor;transform:scaleX(calc(.65 + var(--hero-cue-energy)*.35));transform-origin:right;opacity:calc(.08 + var(--hero-cue-energy)*.57)}
+.hero .hero-scroll[data-signal-cue] .hero-scroll-tip,.hero .hero-scroll[data-signal-cue] .hero-scroll-tip-pulse{transform-box:view-box;transform-origin:12px 24px;transform:scale(calc(1 + var(--hero-cue-energy)*.05))}
+.hero .hero-scroll[data-signal-cue] .hero-scroll-tip-pulse{opacity:var(--hero-cue-energy);stroke-width:1.3}
+.hero .hero-scroll[data-signal-cue]:hover,.hero .hero-scroll[data-signal-cue]:focus-visible{color:#245ef0}
+.hero .hero-scroll[data-signal-cue]:focus-visible{outline:2px solid #245ef0;outline-offset:7px;border-radius:3px}
+@keyframes hero-signal-travel{from{stroke-dashoffset:1000}to{stroke-dashoffset:-1000}}
+@media(min-width:768px) and (max-width:1199px){.hero .hero-copy{padding-bottom:180px}}
+@media(max-width:767px){.hero .hero-copy{padding-bottom:120px}.hero .hero-scroll[data-signal-cue]{font-size:clamp(13px,3.5vw,14px);min-height:32px;gap:10px;right:23px;bottom:12px}.hero .hero-scroll[data-signal-cue]>svg{width:20px;height:25px}}
+@media(prefers-reduced-motion:reduce){.hero .hero-signal-connected .signal-runner{animation:none;stroke-dasharray:none!important;opacity:.15}.hero .hero-scroll[data-signal-cue]{--hero-cue-energy:0!important}.hero .hero-scroll[data-signal-cue],.hero .hero-scroll[data-signal-cue]>span,.hero .hero-scroll[data-signal-cue]>span::after,.hero .hero-scroll[data-signal-cue] .hero-scroll-tip{animation:none;transform:none;filter:none}.hero .hero-scroll[data-signal-cue] .hero-scroll-tip-pulse{display:none;animation:none}.hero .hero-scroll[data-signal-cue]>svg{transform:none}}
+/* The upper ECG peak rises 23px above the title, so reserve a clear lane. */
+@media(max-width:767px){.hero .hero-intro{margin-bottom:40px}}

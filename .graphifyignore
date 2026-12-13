@@ -1,0 +1,50 @@
+# Local source-code index only. No photos, release copies or dependencies.
+node_modules/
+.astro/
+dist/
+output/
+public/
+graphify-out/
+.codex-remote-attachments/
+.playwright-cli/
+.wrangler/
+.vercel/
+.netlify/
+.git/
+__pycache__/
+Оригинальные фото/
+Avif/
+Avif-mobile/
+
+# Documentation is covered by docs/PROJECT-MAP.md; no semantic/API extraction.
+*.md
+*.txt
+*.pdf
+*.svg
+*.avif
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.mp4
+*.zip
+*.lock
+package-lock.json
+
+# Secrets and local credentials must never become graph inputs.
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+*.dpapi
+.private*/
+secrets/
+credentials/
+
+# Generated inventories: keep import nodes, skip indexing every image record.
+src/data/photos.json
+src/data/photo-assets.json
+src/data/country-names.json
+src/lib/medical-figures/figures.json

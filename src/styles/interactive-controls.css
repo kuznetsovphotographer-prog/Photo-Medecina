@@ -1,0 +1,31 @@
+/* Layout stays fixed; blue call-to-action panels do not grow with their content. */
+.button-label,.lead-submit-label{display:inline-flex;align-items:center;gap:10px;transform-origin:left center}
+@media(hover:hover) and (pointer:fine){
+  .site-header .site-nav>a,.site-header .header-phone{
+    transition:transform 580ms cubic-bezier(.22,.61,.36,1),color 220ms;
+  }
+  .site-header .site-nav>a{transform-origin:center}
+  .site-header .header-phone{transform-origin:right center}
+  .site-header .site-nav>a:is(:hover,:focus-visible),.site-header .header-phone:is(:hover,:focus-visible){
+    color:var(--blue);transform:scale(1.06);
+  }
+  .site-header .header-phone:is(:hover,:focus-visible){transform:translateX(-2px) scale(1.06)}
+  .site-header .header-cta{transform-origin:left center;transition:transform 580ms cubic-bezier(.22,.61,.36,1),color 220ms}
+  .site-header .header-cta>svg>path{transform-box:fill-box;transform-origin:center;transition:transform 580ms cubic-bezier(.22,.61,.36,1)}
+  .site-header .header-cta:is(:hover,:focus-visible){color:var(--blue);transform:scale(1.06)}
+  .site-header .header-cta:is(:hover,:focus-visible)>svg>path{transform:scale(1.16)}
+  .button-blue[data-lead]>.button-label,.button-blue[data-lead]>svg,
+  .lead-form--modal .lead-submit-label,.lead-form--modal .lead-submit-arrow{
+    transition:transform 580ms cubic-bezier(.22,.61,.36,1);
+  }
+  .button-blue[data-lead]:is(:hover,:focus-visible)>.button-label,
+  .lead-form--modal .lead-submit:not(:disabled):is(:hover,:focus-visible)>.lead-submit-label{transform:scale(1.06)}
+  .button-blue[data-lead]:is(:hover,:focus-visible)>svg,
+  .lead-form--modal .lead-submit:not(:disabled):is(:hover,:focus-visible)>.lead-submit-arrow{transform:translate(2px,-2px) scale(1.16)}
+}
+@media(prefers-reduced-motion:reduce){
+  .site-header .site-nav>a,.site-header .header-phone,.site-header .header-cta,
+  .site-header .header-cta>span,.site-header .header-cta>svg>path,
+  .button-blue[data-lead]>.button-label,.button-blue[data-lead]>svg,
+  .lead-form--modal .lead-submit-label,.lead-form--modal .lead-submit-arrow{transition:none!important;transform:none!important}
+}
